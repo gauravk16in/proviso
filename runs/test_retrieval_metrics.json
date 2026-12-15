@@ -1,0 +1,33 @@
+{
+  "questions": 2091,
+  "with_evidence": 1188,
+  "without_evidence": 903,
+  "changed": 38,
+  "improved": 2,
+  "worsened": 1,
+  "methods": {
+    "Vector": {
+      "recall_at_5": 0.5142716851050184,
+      "all_found_at_5": 0.35269360269360267,
+      "multi_span_recall_at_5": 0.3661506157021852
+    },
+    "Forward": {
+      "recall_at_5": 0.48455854844743734,
+      "all_found_at_5": 0.3400673400673401,
+      "multi_span_recall_at_5": 0.3552399933565853
+    },
+    "Neighbors": {
+      "recall_at_5": 0.4607777510555288,
+      "all_found_at_5": 0.33585858585858586,
+      "multi_span_recall_at_5": 0.3399162455216267
+    },
+    "Proviso": {
+      "recall_at_5": 0.5144821228154561,
+      "all_found_at_5": 0.3543771043771044,
+      "multi_span_recall_at_5": 0.3665243077799132
+    }
+  },
+  "mean_vector_ms": 0.04473064994122945,
+  "mean_proviso_ms": 8.195533387380307,
+  "gain_pp": 0.021043771043771642
+}

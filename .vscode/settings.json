@@ -1,0 +1,10 @@
+{
+    "code-runner.executorMap": {
+        "python": "$pythonPath -u"
+    },
+    "code-runner.executorMapByFileExtension": {
+        ".py": "$pythonPath -u"
+    },
+    "code-runner.cwd": "/Users/kr/proviso",
+    "code-runner.runInTerminal": true
+}

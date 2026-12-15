@@ -1,0 +1,60 @@
+{
+  "configurations": [
+    {
+      "alpha": 0,
+      "recall": 0.518120831394447,
+      "all_found": 0.3583061889250814,
+      "multi_recall": 0.3581413210445468,
+      "improved": 0,
+      "worsened": 0
+    },
+    {
+      "alpha": 0.25,
+      "recall": 0.5199395067473244,
+      "all_found": 0.35993485342019543,
+      "multi_recall": 0.3614160033514872,
+      "improved": 5,
+      "worsened": 2
+    },
+    {
+      "alpha": 0.5,
+      "recall": 0.5200752287885838,
+      "all_found": 0.3583061889250814,
+      "multi_recall": 0.36459293394777265,
+      "improved": 7,
+      "worsened": 2
+    },
+    {
+      "alpha": 0.75,
+      "recall": 0.5138048704823949,
+      "all_found": 0.3517915309446254,
+      "multi_recall": 0.3591677140064237,
+      "improved": 10,
+      "worsened": 10
+    },
+    {
+      "alpha": 0.9,
+      "recall": 0.5128819606018303,
+      "all_found": 0.3534201954397394,
+      "multi_recall": 0.35750593492528976,
+      "improved": 11,
+      "worsened": 14
+    },
+    {
+      "alpha": 1.0,
+      "recall": 0.5094617651620909,
+      "all_found": 0.3517915309446254,
+      "multi_recall": 0.35428012847367685,
+      "improved": 12,
+      "worsened": 18
+    }
+  ],
+  "best": {
+    "alpha": 0.5,
+    "recall": 0.5200752287885838,
+    "all_found": 0.3583061889250814,
+    "multi_recall": 0.36459293394777265,
+    "improved": 7,
+    "worsened": 2
+  }
+}

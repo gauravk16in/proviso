@@ -1,0 +1,530 @@
+{
+  "3": {
+    "entities": 97,
+    "relationships": 60,
+    "types": {
+      "USES_DEFINITION": 60
+    },
+    "seconds": 0.3021651249982824
+  },
+  "7": {
+    "entities": 208,
+    "relationships": 85,
+    "types": {
+      "USES_DEFINITION": 4,
+      "HAS_LIST_ITEM": 28,
+      "HAS_SUBCLAUSE": 46,
+      "REFERENCES": 7
+    },
+    "seconds": 0.31899479099956807
+  },
+  "9": {
+    "entities": 144,
+    "relationships": 0,
+    "types": {},
+    "seconds": 0.27263187500102504
+  },
+  "10": {
+    "entities": 112,
+    "relationships": 54,
+    "types": {
+      "USES_DEFINITION": 18,
+      "HAS_SUBCLAUSE": 22,
+      "HAS_LIST_ITEM": 10,
+      "REFERENCES": 4
+    },
+    "seconds": 0.8171901660007279
+  },
+  "12": {
+    "entities": 61,
+    "relationships": 15,
+    "types": {
+      "HAS_SUBCLAUSE": 11,
+      "REFERENCES": 2,
+      "HAS_LIST_ITEM": 2
+    },
+    "seconds": 0.1932028330011235
+  },
+  "13": {
+    "entities": 149,
+    "relationships": 198,
+    "types": {
+      "USES_DEFINITION": 183,
+      "HAS_LIST_ITEM": 15
+    },
+    "seconds": 0.41455808299906494
+  },
+  "14": {
+    "entities": 23,
+    "relationships": 0,
+    "types": {},
+    "seconds": 0.0866078330000164
+  },
+  "15": {
+    "entities": 35,
+    "relationships": 0,
+    "types": {},
+    "seconds": 0.08030245900044974
+  },
+  "16": {
+    "entities": 52,
+    "relationships": 4,
+    "types": {
+      "HAS_LIST_ITEM": 4
+    },
+    "seconds": 0.1637133750009525
+  },
+  "17": {
+    "entities": 96,
+    "relationships": 14,
+    "types": {
+      "HAS_LIST_ITEM": 2,
+      "USES_DEFINITION": 12
+    },
+    "seconds": 0.2144085419986368
+  },
+  "19": {
+    "entities": 72,
+    "relationships": 71,
+    "types": {
+      "USES_DEFINITION": 70,
+      "HAS_LIST_ITEM": 1
+    },
+    "seconds": 0.24202483299995947
+  },
+  "20": {
+    "entities": 62,
+    "relationships": 28,
+    "types": {
+      "HAS_SUBCLAUSE": 12,
+      "USES_DEFINITION": 16
+    },
+    "seconds": 0.1660967919997347
+  },
+  "27": {
+    "entities": 97,
+    "relationships": 26,
+    "types": {
+      "USES_DEFINITION": 23,
+      "HAS_LIST_ITEM": 3
+    },
+    "seconds": 0.21864066699890827
+  },
+  "28": {
+    "entities": 76,
+    "relationships": 40,
+    "types": {
+      "REFERENCES": 4,
+      "USES_DEFINITION": 28,
+      "HAS_LIST_ITEM": 8
+    },
+    "seconds": 0.19323795899981633
+  },
+  "29": {
+    "entities": 57,
+    "relationships": 0,
+    "types": {},
+    "seconds": 0.12378620900017268
+  },
+  "32": {
+    "entities": 91,
+    "relationships": 30,
+    "types": {
+      "USES_DEFINITION": 23,
+      "HAS_LIST_ITEM": 5,
+      "HAS_SUBCLAUSE": 2
+    },
+    "seconds": 0.19944170800044958
+  },
+  "33": {
+    "entities": 108,
+    "relationships": 101,
+    "types": {
+      "HAS_LIST_ITEM": 5,
+      "USES_DEFINITION": 45,
+      "HAS_SUBCLAUSE": 37,
+      "REFERENCES": 14
+    },
+    "seconds": 0.2695632499999192
+  },
+  "35": {
+    "entities": 156,
+    "relationships": 20,
+    "types": {
+      "HAS_SUBCLAUSE": 19,
+      "USES_DEFINITION": 1
+    },
+    "seconds": 0.2580405829994561
+  },
+  "37": {
+    "entities": 147,
+    "relationships": 203,
+    "types": {
+      "HAS_LIST_ITEM": 12,
+      "REFERENCES": 11,
+      "USES_DEFINITION": 147,
+      "HAS_SUBCLAUSE": 33
+    },
+    "seconds": 0.5035354999999981
+  },
+  "39": {
+    "entities": 65,
+    "relationships": 1,
+    "types": {
+      "REFERENCES": 1
+    },
+    "seconds": 0.14709837500049616
+  },
+  "44": {
+    "entities": 32,
+    "relationships": 9,
+    "types": {
+      "USES_DEFINITION": 9
+    },
+    "seconds": 0.10982841700024437
+  },
+  "45": {
+    "entities": 47,
+    "relationships": 16,
+    "types": {
+      "USES_DEFINITION": 6,
+      "REFERENCES": 2,
+      "HAS_LIST_ITEM": 8
+    },
+    "seconds": 0.1358297089991538
+  },
+  "54": {
+    "entities": 61,
+    "relationships": 1,
+    "types": {
+      "REFERENCES": 1
+    },
+    "seconds": 0.13808795900149562
+  },
+  "56": {
+    "entities": 74,
+    "relationships": 71,
+    "types": {
+      "USES_DEFINITION": 71
+    },
+    "seconds": 0.21534087500003807
+  },
+  "61": {
+    "entities": 65,
+    "relationships": 4,
+    "types": {
+      "USES_DEFINITION": 1,
+      "HAS_LIST_ITEM": 3
+    },
+    "seconds": 0.13582750000023225
+  },
+  "63": {
+    "entities": 60,
+    "relationships": 31,
+    "types": {
+      "USES_DEFINITION": 21,
+      "HAS_LIST_ITEM": 10
+    },
+    "seconds": 0.25010137500066776
+  },
+  "64": {
+    "entities": 255,
+    "relationships": 20,
+    "types": {
+      "HAS_LIST_ITEM": 19,
+      "REFERENCES": 1
+    },
+    "seconds": 0.3156836250000197
+  },
+  "69": {
+    "entities": 115,
+    "relationships": 46,
+    "types": {
+      "USES_DEFINITION": 41,
+      "HAS_LIST_ITEM": 4,
+      "REFERENCES": 1
+    },
+    "seconds": 0.2221183330002532
+  },
+  "70": {
+    "entities": 37,
+    "relationships": 0,
+    "types": {},
+    "seconds": 0.0779579999998532
+  },
+  "71": {
+    "entities": 35,
+    "relationships": 0,
+    "types": {},
+    "seconds": 0.08833670899912249
+  },
+  "72": {
+    "entities": 100,
+    "relationships": 13,
+    "types": {
+      "HAS_LIST_ITEM": 13
+    },
+    "seconds": 0.1932187080001313
+  },
+  "73": {
+    "entities": 201,
+    "relationships": 65,
+    "types": {
+      "USES_DEFINITION": 37,
+      "REFERENCES": 5,
+      "HAS_LIST_ITEM": 23
+    },
+    "seconds": 0.3139844159995846
+  },
+  "75": {
+    "entities": 64,
+    "relationships": 3,
+    "types": {
+      "HAS_LIST_ITEM": 3
+    },
+    "seconds": 0.25192908299868577
+  },
+  "79": {
+    "entities": 65,
+    "relationships": 22,
+    "types": {
+      "USES_DEFINITION": 8,
+      "HAS_LIST_ITEM": 14
+    },
+    "seconds": 0.1573826250005368
+  },
+  "81": {
+    "entities": 59,
+    "relationships": 8,
+    "types": {
+      "REFERENCES": 1,
+      "HAS_LIST_ITEM": 7
+    },
+    "seconds": 0.13828187500075728
+  },
+  "82": {
+    "entities": 41,
+    "relationships": 14,
+    "types": {
+      "HAS_SUBCLAUSE": 13,
+      "REFERENCES": 1
+    },
+    "seconds": 0.12473879200115334
+  },
+  "152": {
+    "entities": 50,
+    "relationships": 4,
+    "types": {
+      "HAS_SUBCLAUSE": 4
+    },
+    "seconds": 0.1150541670012899
+  },
+  "205": {
+    "entities": 94,
+    "relationships": 49,
+    "types": {
+      "HAS_SUBCLAUSE": 23,
+      "USES_DEFINITION": 21,
+      "REFERENCES": 2,
+      "HAS_LIST_ITEM": 3
+    },
+    "seconds": 0.2146655409997038
+  },
+  "381": {
+    "entities": 115,
+    "relationships": 40,
+    "types": {
+      "USES_DEFINITION": 23,
+      "REFERENCES": 9,
+      "HAS_LIST_ITEM": 8
+    },
+    "seconds": 0.22423574999993434
+  },
+  "398": {
+    "entities": 99,
+    "relationships": 26,
+    "types": {
+      "USES_DEFINITION": 18,
+      "HAS_LIST_ITEM": 6,
+      "REFERENCES": 2
+    },
+    "seconds": 0.18988433300000906
+  },
+  "405": {
+    "entities": 89,
+    "relationships": 0,
+    "types": {},
+    "seconds": 0.12946704199930537
+  },
+  "406": {
+    "entities": 66,
+    "relationships": 16,
+    "types": {
+      "USES_DEFINITION": 14,
+      "HAS_LIST_ITEM": 2
+    },
+    "seconds": 0.19358954200106382
+  },
+  "411": {
+    "entities": 46,
+    "relationships": 8,
+    "types": {
+      "HAS_LIST_ITEM": 2,
+      "REFERENCES": 6
+    },
+    "seconds": 0.13670129099955375
+  },
+  "435": {
+    "entities": 55,
+    "relationships": 3,
+    "types": {
+      "HAS_LIST_ITEM": 2,
+      "USES_DEFINITION": 1
+    },
+    "seconds": 0.14369545800036576
+  },
+  "440": {
+    "entities": 78,
+    "relationships": 5,
+    "types": {
+      "HAS_LIST_ITEM": 4,
+      "REFERENCES": 1
+    },
+    "seconds": 0.17510391699943284
+  },
+  "456": {
+    "entities": 20,
+    "relationships": 0,
+    "types": {},
+    "seconds": 0.06696091599951615
+  },
+  "478": {
+    "entities": 82,
+    "relationships": 7,
+    "types": {
+      "HAS_LIST_ITEM": 6,
+      "REFERENCES": 1
+    },
+    "seconds": 0.15159583300010127
+  },
+  "482": {
+    "entities": 32,
+    "relationships": 17,
+    "types": {
+      "HAS_LIST_ITEM": 6,
+      "USES_DEFINITION": 11
+    },
+    "seconds": 0.11262183299913886
+  },
+  "486": {
+    "entities": 41,
+    "relationships": 0,
+    "types": {},
+    "seconds": 0.08918787500078906
+  },
+  "488": {
+    "entities": 21,
+    "relationships": 1,
+    "types": {
+      "REFERENCES": 1
+    },
+    "seconds": 0.1037955410010909
+  },
+  "507": {
+    "entities": 47,
+    "relationships": 18,
+    "types": {
+      "USES_DEFINITION": 14,
+      "HAS_LIST_ITEM": 4
+    },
+    "seconds": 0.1455237499994837
+  },
+  "547": {
+    "entities": 52,
+    "relationships": 14,
+    "types": {
+      "USES_DEFINITION": 14
+    },
+    "seconds": 0.1402036670006055
+  },
+  "563": {
+    "entities": 80,
+    "relationships": 38,
+    "types": {
+      "USES_DEFINITION": 29,
+      "HAS_LIST_ITEM": 7,
+      "REFERENCES": 2
+    },
+    "seconds": 0.18415729199841735
+  },
+  "575": {
+    "entities": 86,
+    "relationships": 5,
+    "types": {
+      "HAS_LIST_ITEM": 5
+    },
+    "seconds": 0.17179208299967286
+  },
+  "582": {
+    "entities": 78,
+    "relationships": 0,
+    "types": {},
+    "seconds": 0.11426354099967284
+  },
+  "586": {
+    "entities": 144,
+    "relationships": 101,
+    "types": {
+      "USES_DEFINITION": 91,
+      "HAS_LIST_ITEM": 4,
+      "REFERENCES": 6
+    },
+    "seconds": 0.6086873330004892
+  },
+  "590": {
+    "entities": 131,
+    "relationships": 82,
+    "types": {
+      "USES_DEFINITION": 53,
+      "HAS_SUBCLAUSE": 22,
+      "HAS_LIST_ITEM": 7
+    },
+    "seconds": 0.32058829100060393
+  },
+  "595": {
+    "entities": 145,
+    "relationships": 19,
+    "types": {
+      "USES_DEFINITION": 19
+    },
+    "seconds": 0.2327491670002928
+  },
+  "598": {
+    "entities": 65,
+    "relationships": 21,
+    "types": {
+      "USES_DEFINITION": 19,
+      "REFERENCES": 2
+    },
+    "seconds": 0.15708466700016288
+  },
+  "605": {
+    "entities": 67,
+    "relationships": 13,
+    "types": {
+      "USES_DEFINITION": 10,
+      "REFERENCES": 3
+    },
+    "seconds": 0.14913300000080199
+  },
+  "610": {
+    "entities": 100,
+    "relationships": 40,
+    "types": {
+      "USES_DEFINITION": 35,
+      "HAS_LIST_ITEM": 3,
+      "REFERENCES": 2
+    },
+    "seconds": 0.21951724999962607
+  }
+}

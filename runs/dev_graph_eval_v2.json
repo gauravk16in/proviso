@@ -1,0 +1,288 @@
+{
+  "baseline": {
+    "name": "Vector",
+    "types": [],
+    "alpha": 0,
+    "recall": 0.518120831394447,
+    "all_found": 0.3583061889250814,
+    "multi_recall": 0.3581413210445468,
+    "improved": 0,
+    "worsened": 0
+  },
+  "configurations": [
+    {
+      "name": "Vector",
+      "types": [],
+      "alpha": 0,
+      "recall": 0.518120831394447,
+      "all_found": 0.3583061889250814,
+      "multi_recall": 0.3581413210445468,
+      "improved": 0,
+      "worsened": 0
+    },
+    {
+      "name": "HAS_LIST_ITEM",
+      "types": [
+        "HAS_LIST_ITEM"
+      ],
+      "alpha": 0.25,
+      "recall": 0.5199395067473244,
+      "all_found": 0.35993485342019543,
+      "multi_recall": 0.3614160033514872,
+      "improved": 5,
+      "worsened": 2
+    },
+    {
+      "name": "HAS_LIST_ITEM",
+      "types": [
+        "HAS_LIST_ITEM"
+      ],
+      "alpha": 0.5,
+      "recall": 0.5200752287885838,
+      "all_found": 0.3583061889250814,
+      "multi_recall": 0.36459293394777265,
+      "improved": 7,
+      "worsened": 2
+    },
+    {
+      "name": "HAS_LIST_ITEM",
+      "types": [
+        "HAS_LIST_ITEM"
+      ],
+      "alpha": 0.75,
+      "recall": 0.5121762059872809,
+      "all_found": 0.3501628664495114,
+      "multi_recall": 0.3591677140064237,
+      "improved": 10,
+      "worsened": 11
+    },
+    {
+      "name": "HAS_LIST_ITEM",
+      "types": [
+        "HAS_LIST_ITEM"
+      ],
+      "alpha": 1.0,
+      "recall": 0.5055122537614394,
+      "all_found": 0.3501628664495114,
+      "multi_recall": 0.35303379416282643,
+      "improved": 11,
+      "worsened": 22
+    },
+    {
+      "name": "HAS_SUBCLAUSE",
+      "types": [
+        "HAS_SUBCLAUSE"
+      ],
+      "alpha": 0.25,
+      "recall": 0.519749495889561,
+      "all_found": 0.35993485342019543,
+      "multi_recall": 0.3581413210445468,
+      "improved": 1,
+      "worsened": 0
+    },
+    {
+      "name": "HAS_SUBCLAUSE",
+      "types": [
+        "HAS_SUBCLAUSE"
+      ],
+      "alpha": 0.5,
+      "recall": 0.519749495889561,
+      "all_found": 0.35993485342019543,
+      "multi_recall": 0.3581413210445468,
+      "improved": 1,
+      "worsened": 0
+    },
+    {
+      "name": "HAS_SUBCLAUSE",
+      "types": [
+        "HAS_SUBCLAUSE"
+      ],
+      "alpha": 0.75,
+      "recall": 0.522192492632232,
+      "all_found": 0.36156351791530944,
+      "multi_recall": 0.35960759670437087,
+      "improved": 3,
+      "worsened": 0
+    },
+    {
+      "name": "HAS_SUBCLAUSE",
+      "types": [
+        "HAS_SUBCLAUSE"
+      ],
+      "alpha": 1.0,
+      "recall": 0.5211067163021561,
+      "all_found": 0.36156351791530944,
+      "multi_recall": 0.35765256249127214,
+      "improved": 3,
+      "worsened": 1
+    },
+    {
+      "name": "REFERENCES",
+      "types": [
+        "REFERENCES"
+      ],
+      "alpha": 0.25,
+      "recall": 0.518935163642004,
+      "all_found": 0.35993485342019543,
+      "multi_recall": 0.35960759670437087,
+      "improved": 1,
+      "worsened": 0
+    },
+    {
+      "name": "REFERENCES",
+      "types": [
+        "REFERENCES"
+      ],
+      "alpha": 0.5,
+      "recall": 0.518935163642004,
+      "all_found": 0.35993485342019543,
+      "multi_recall": 0.35960759670437087,
+      "improved": 1,
+      "worsened": 0
+    },
+    {
+      "name": "REFERENCES",
+      "types": [
+        "REFERENCES"
+      ],
+      "alpha": 0.75,
+      "recall": 0.519749495889561,
+      "all_found": 0.35993485342019543,
+      "multi_recall": 0.3610738723641949,
+      "improved": 2,
+      "worsened": 0
+    },
+    {
+      "name": "REFERENCES",
+      "types": [
+        "REFERENCES"
+      ],
+      "alpha": 1.0,
+      "recall": 0.5204281060958585,
+      "all_found": 0.35993485342019543,
+      "multi_recall": 0.3622957687473817,
+      "improved": 4,
+      "worsened": 1
+    },
+    {
+      "name": "USES_DEFINITION",
+      "types": [
+        "USES_DEFINITION"
+      ],
+      "alpha": 0.25,
+      "recall": 0.5158814177136652,
+      "all_found": 0.3583061889250814,
+      "multi_recall": 0.3541090629800307,
+      "improved": 1,
+      "worsened": 5
+    },
+    {
+      "name": "USES_DEFINITION",
+      "types": [
+        "USES_DEFINITION"
+      ],
+      "alpha": 0.5,
+      "recall": 0.5164243058787034,
+      "all_found": 0.36156351791530944,
+      "multi_recall": 0.3492214774472839,
+      "improved": 7,
+      "worsened": 13
+    },
+    {
+      "name": "USES_DEFINITION",
+      "types": [
+        "USES_DEFINITION"
+      ],
+      "alpha": 0.75,
+      "recall": 0.516763610981852,
+      "all_found": 0.35993485342019543,
+      "multi_recall": 0.3527649769585254,
+      "improved": 14,
+      "worsened": 20
+    },
+    {
+      "name": "USES_DEFINITION",
+      "types": [
+        "USES_DEFINITION"
+      ],
+      "alpha": 1.0,
+      "recall": 0.5123778501628665,
+      "all_found": 0.3550488599348534,
+      "multi_recall": 0.3478005865102639,
+      "improved": 17,
+      "worsened": 27
+    },
+    {
+      "name": "ALL",
+      "types": [
+        "HAS_LIST_ITEM",
+        "HAS_SUBCLAUSE",
+        "REFERENCES",
+        "USES_DEFINITION"
+      ],
+      "alpha": 0.25,
+      "recall": 0.5206859779742515,
+      "all_found": 0.36319218241042345,
+      "multi_recall": 0.3598275380533445,
+      "improved": 8,
+      "worsened": 6
+    },
+    {
+      "name": "ALL",
+      "types": [
+        "HAS_LIST_ITEM",
+        "HAS_SUBCLAUSE",
+        "REFERENCES",
+        "USES_DEFINITION"
+      ],
+      "alpha": 0.5,
+      "recall": 0.5213645881805491,
+      "all_found": 0.36644951140065146,
+      "multi_recall": 0.3581168831168831,
+      "improved": 17,
+      "worsened": 15
+    },
+    {
+      "name": "ALL",
+      "types": [
+        "HAS_LIST_ITEM",
+        "HAS_SUBCLAUSE",
+        "REFERENCES",
+        "USES_DEFINITION"
+      ],
+      "alpha": 0.75,
+      "recall": 0.5180936869861952,
+      "all_found": 0.35993485342019543,
+      "multi_recall": 0.3580924451892194,
+      "improved": 29,
+      "worsened": 30
+    },
+    {
+      "name": "ALL",
+      "types": [
+        "HAS_LIST_ITEM",
+        "HAS_SUBCLAUSE",
+        "REFERENCES",
+        "USES_DEFINITION"
+      ],
+      "alpha": 1.0,
+      "recall": 0.5101112920738328,
+      "all_found": 0.3550488599348534,
+      "multi_recall": 0.3525171065493646,
+      "improved": 36,
+      "worsened": 44
+    }
+  ],
+  "best": {
+    "name": "HAS_SUBCLAUSE",
+    "types": [
+      "HAS_SUBCLAUSE"
+    ],
+    "alpha": 0.75,
+    "recall": 0.522192492632232,
+    "all_found": 0.36156351791530944,
+    "multi_recall": 0.35960759670437087,
+    "improved": 3,
+    "worsened": 0
+  }
+}

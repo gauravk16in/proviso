@@ -1,0 +1,7 @@
+{
+    "code-runner.executorMap": {
+        "python": "\"$workspaceRoot/.venv/bin/python\" -u"
+    },
+    "code-runner.fileDirectoryAsCwd": false,
+    "code-runner.saveFileBeforeRun": true
+}

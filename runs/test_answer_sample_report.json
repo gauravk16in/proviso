@@ -1,0 +1,44 @@
+{
+  "cohort": "sample",
+  "planned_questions": 80,
+  "complete_questions": 80,
+  "methods": {
+    "Vector": {
+      "accuracy": 0.775,
+      "citation_recall": 0.5429606625258799,
+      "evidence_recall": 0.5773809523809523,
+      "valid_citation_ids": 1,
+      "input_tokens": 361.2,
+      "mean_api_latency_s": 2.7621019067249106,
+      "median_api_latency_s": 1.3251482294999732,
+      "estimated_paid_cost_usd_per_question": 0.00025739125,
+      "mean_search_ms": 0.03856927510241803
+    },
+    "Proviso": {
+      "accuracy": 0.775,
+      "citation_recall": 0.5429606625258799,
+      "evidence_recall": 0.5773809523809523,
+      "valid_citation_ids": 1,
+      "input_tokens": 361.2,
+      "mean_api_latency_s": 2.7621019067249106,
+      "median_api_latency_s": 1.3251482294999732,
+      "estimated_paid_cost_usd_per_question": 0.00025739125,
+      "mean_search_ms": 7.902744325133426
+    },
+    "FullContext": {
+      "accuracy": 0.775,
+      "citation_recall": 0.7067805383022774,
+      "evidence_recall": 1.0,
+      "valid_citation_ids": 1,
+      "input_tokens": 3063.375,
+      "mean_api_latency_s": 3.268885883887242,
+      "median_api_latency_s": 1.4970133539991366,
+      "estimated_paid_cost_usd_per_question": 0.00108748125,
+      "mean_search_ms": 0
+    }
+  },
+  "graph_only_correct": 0,
+  "vector_only_correct": 0,
+  "budgeted_evidence_changed": 0,
+  "accuracy_gain_pp": 0.0
+}
