@@ -1,0 +1,77 @@
+{
+  "questions": 1258,
+  "evidence": 757,
+  "multi": 424,
+  "documents": 74,
+  "pool_oracle": 0.965372397307668,
+  "all_oracle": 0.9882918160659244,
+  "missing": 290,
+  "edge_recoverable": 104,
+  "window_recoverable": 173,
+  "reachable_in_pool": 75,
+  "control": "window_neighbor",
+  "methods": {
+    "own": {
+      "recall": 0.9007501415361387,
+      "all_gold": 0.7846763540290621,
+      "multi": 0.8369524932614555,
+      "improved": 25,
+      "worsened": 57,
+      "delta_ci": [
+        -0.02787733385912337,
+        -0.004869009195905828
+      ]
+    },
+    "window_neighbor": {
+      "recall": 0.9169901029544357,
+      "all_gold": 0.8229854689564069,
+      "multi": 0.8659469526804433,
+      "improved": 0,
+      "worsened": 0,
+      "delta_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "augmented": {
+      "recall": 0.9227438091044432,
+      "all_gold": 0.8348745046235139,
+      "multi": 0.8762194893680743,
+      "improved": 15,
+      "worsened": 6,
+      "delta_ci": [
+        0.001303652560432471,
+        0.011266164614309208
+      ]
+    },
+    "peer_graph": {
+      "recall": 0.9208304501897633,
+      "all_gold": 0.8322324966974901,
+      "multi": 0.8728034216831387,
+      "improved": 12,
+      "worsened": 7,
+      "delta_ci": [
+        -4.4672783643372254e-05,
+        0.00825099343754122
+      ]
+    }
+  },
+  "edges": {
+    "HAS_LIST_ITEM": 420,
+    "INTRODUCES_ITEM": 690,
+    "LIST_INTRO": 690,
+    "PART_OF": 569,
+    "CONTINUES_FRAGMENT": 135,
+    "CONTINUED_FROM": 135,
+    "HAS_SUBCLAUSE": 149,
+    "HAS_OVERRIDE": 3,
+    "REFERENCES": 130,
+    "OVERRIDES_REFERENCE": 3,
+    "SUBJECT_TO": 12,
+    "USES_DEFINITION": 770,
+    "HAS_CONDITION": 38,
+    "EXCEPTION_REF": 5,
+    "HAS_EXCEPTION": 26
+  },
+  "sparse_only": true
+}

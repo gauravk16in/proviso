@@ -1,0 +1,3597 @@
+{
+  "partition": "holdout",
+  "primary": {
+    "questions": 1802,
+    "evidence": 1114,
+    "multi": 575,
+    "documents": 106,
+    "pool_oracle": 0.9775668974950843,
+    "all_oracle": 0.9936522185175687,
+    "missing": 336,
+    "edge_recoverable": 105,
+    "window_recoverable": 183,
+    "reachable_in_pool": 81,
+    "control": "calibrated_plain",
+    "methods": {
+      "calibrated_plain": {
+        "recall": 0.9368516856173948,
+        "all_gold": 0.8590664272890485,
+        "multi": 0.8915700483091789,
+        "improved": 0,
+        "worsened": 0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "calibrated_graph": {
+        "recall": 0.9434488187854435,
+        "all_gold": 0.8716337522441652,
+        "multi": 0.9008730158730158,
+        "improved": 28,
+        "worsened": 12,
+        "delta_ci": [
+          0.0016819249928118414,
+          0.012080408003424565
+        ]
+      }
+    },
+    "paired_delta_ci95": {
+      "recall": [
+        0.0016819249928118414,
+        0.012080408003424565
+      ],
+      "all_gold": [
+        0.0026758848909008226,
+        0.023663852211574223
+      ],
+      "multi": [
+        0.001247771808296749,
+        0.01813047162521382
+      ]
+    },
+    "changes": {
+      "all_changed": 681,
+      "same": 1074,
+      "improved": 28,
+      "worsened": 12
+    },
+    "by_question": {
+      "nda-15": [
+        1,
+        0,
+        81
+      ],
+      "nda-2": [
+        1,
+        2,
+        82
+      ],
+      "nda-19": [
+        0,
+        0,
+        78
+      ],
+      "nda-20": [
+        2,
+        1,
+        77
+      ],
+      "nda-7": [
+        5,
+        3,
+        85
+      ],
+      "nda-8": [
+        2,
+        2,
+        67
+      ],
+      "nda-13": [
+        0,
+        1,
+        77
+      ],
+      "nda-5": [
+        3,
+        1,
+        89
+      ],
+      "nda-4": [
+        1,
+        0,
+        95
+      ],
+      "nda-10": [
+        2,
+        0,
+        36
+      ],
+      "nda-1": [
+        3,
+        1,
+        52
+      ],
+      "nda-12": [
+        0,
+        0,
+        66
+      ],
+      "nda-16": [
+        5,
+        0,
+        45
+      ],
+      "nda-3": [
+        1,
+        0,
+        72
+      ],
+      "nda-11": [
+        1,
+        0,
+        14
+      ],
+      "nda-17": [
+        1,
+        0,
+        35
+      ],
+      "nda-18": [
+        0,
+        1,
+        23
+      ]
+    },
+    "failures": [
+      {
+        "doc": 95,
+        "question": "nda-2",
+        "lost": [
+          30
+        ],
+        "added": [
+          35
+        ]
+      },
+      {
+        "doc": 95,
+        "question": "nda-20",
+        "lost": [
+          63
+        ],
+        "added": [
+          60
+        ]
+      },
+      {
+        "doc": 115,
+        "question": "nda-5",
+        "lost": [
+          30
+        ],
+        "added": [
+          42
+        ]
+      },
+      {
+        "doc": 121,
+        "question": "nda-7",
+        "lost": [
+          7
+        ],
+        "added": [
+          9
+        ]
+      },
+      {
+        "doc": 202,
+        "question": "nda-8",
+        "lost": [
+          24
+        ],
+        "added": [
+          17
+        ]
+      },
+      {
+        "doc": 224,
+        "question": "nda-2",
+        "lost": [
+          8
+        ],
+        "added": [
+          3
+        ]
+      },
+      {
+        "doc": 233,
+        "question": "nda-8",
+        "lost": [
+          8
+        ],
+        "added": [
+          15
+        ]
+      },
+      {
+        "doc": 474,
+        "question": "nda-7",
+        "lost": [
+          22
+        ],
+        "added": [
+          41
+        ]
+      },
+      {
+        "doc": 503,
+        "question": "nda-1",
+        "lost": [
+          24
+        ],
+        "added": [
+          8
+        ]
+      },
+      {
+        "doc": 513,
+        "question": "nda-13",
+        "lost": [
+          20
+        ],
+        "added": [
+          24
+        ]
+      },
+      {
+        "doc": 557,
+        "question": "nda-18",
+        "lost": [
+          37
+        ],
+        "added": [
+          17
+        ]
+      },
+      {
+        "doc": 616,
+        "question": "nda-7",
+        "lost": [
+          31
+        ],
+        "added": [
+          36
+        ]
+      }
+    ]
+  },
+  "strongest_control": {
+    "questions": 1802,
+    "evidence": 1114,
+    "multi": 575,
+    "documents": 106,
+    "pool_oracle": 0.9775668974950843,
+    "all_oracle": 0.9936522185175687,
+    "missing": 336,
+    "edge_recoverable": 105,
+    "window_recoverable": 183,
+    "reachable_in_pool": 81,
+    "control": "dense_calibrated_plain",
+    "methods": {
+      "dense_calibrated_plain": {
+        "recall": 0.9368516856173948,
+        "all_gold": 0.8590664272890485,
+        "multi": 0.8915700483091789,
+        "improved": 0,
+        "worsened": 0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "calibrated_graph": {
+        "recall": 0.9434488187854435,
+        "all_gold": 0.8716337522441652,
+        "multi": 0.9008730158730158,
+        "improved": 28,
+        "worsened": 12,
+        "delta_ci": [
+          0.0016819249928118414,
+          0.012080408003424565
+        ]
+      }
+    },
+    "paired_delta_ci95": {
+      "recall": [
+        0.0016819249928118414,
+        0.012080408003424565
+      ],
+      "all_gold": [
+        0.0026758848909008226,
+        0.023663852211574223
+      ],
+      "multi": [
+        0.001247771808296749,
+        0.01813047162521382
+      ]
+    },
+    "changes": {
+      "all_changed": 681,
+      "same": 1074,
+      "improved": 28,
+      "worsened": 12
+    },
+    "by_question": {
+      "nda-15": [
+        1,
+        0,
+        81
+      ],
+      "nda-2": [
+        1,
+        2,
+        82
+      ],
+      "nda-19": [
+        0,
+        0,
+        78
+      ],
+      "nda-20": [
+        2,
+        1,
+        77
+      ],
+      "nda-7": [
+        5,
+        3,
+        85
+      ],
+      "nda-8": [
+        2,
+        2,
+        67
+      ],
+      "nda-13": [
+        0,
+        1,
+        77
+      ],
+      "nda-5": [
+        3,
+        1,
+        89
+      ],
+      "nda-4": [
+        1,
+        0,
+        95
+      ],
+      "nda-10": [
+        2,
+        0,
+        36
+      ],
+      "nda-1": [
+        3,
+        1,
+        52
+      ],
+      "nda-12": [
+        0,
+        0,
+        66
+      ],
+      "nda-16": [
+        5,
+        0,
+        45
+      ],
+      "nda-3": [
+        1,
+        0,
+        72
+      ],
+      "nda-11": [
+        1,
+        0,
+        14
+      ],
+      "nda-17": [
+        1,
+        0,
+        35
+      ],
+      "nda-18": [
+        0,
+        1,
+        23
+      ]
+    },
+    "failures": [
+      {
+        "doc": 95,
+        "question": "nda-2",
+        "lost": [
+          30
+        ],
+        "added": [
+          35
+        ]
+      },
+      {
+        "doc": 95,
+        "question": "nda-20",
+        "lost": [
+          63
+        ],
+        "added": [
+          60
+        ]
+      },
+      {
+        "doc": 115,
+        "question": "nda-5",
+        "lost": [
+          30
+        ],
+        "added": [
+          42
+        ]
+      },
+      {
+        "doc": 121,
+        "question": "nda-7",
+        "lost": [
+          7
+        ],
+        "added": [
+          9
+        ]
+      },
+      {
+        "doc": 202,
+        "question": "nda-8",
+        "lost": [
+          24
+        ],
+        "added": [
+          17
+        ]
+      },
+      {
+        "doc": 224,
+        "question": "nda-2",
+        "lost": [
+          8
+        ],
+        "added": [
+          3
+        ]
+      },
+      {
+        "doc": 233,
+        "question": "nda-8",
+        "lost": [
+          8
+        ],
+        "added": [
+          15
+        ]
+      },
+      {
+        "doc": 474,
+        "question": "nda-7",
+        "lost": [
+          22
+        ],
+        "added": [
+          41
+        ]
+      },
+      {
+        "doc": 503,
+        "question": "nda-1",
+        "lost": [
+          24
+        ],
+        "added": [
+          8
+        ]
+      },
+      {
+        "doc": 513,
+        "question": "nda-13",
+        "lost": [
+          20
+        ],
+        "added": [
+          24
+        ]
+      },
+      {
+        "doc": 557,
+        "question": "nda-18",
+        "lost": [
+          37
+        ],
+        "added": [
+          17
+        ]
+      },
+      {
+        "doc": 616,
+        "question": "nda-7",
+        "lost": [
+          31
+        ],
+        "added": [
+          36
+        ]
+      }
+    ]
+  },
+  "versus_bge": {
+    "questions": 1802,
+    "evidence": 1114,
+    "multi": 575,
+    "documents": 106,
+    "pool_oracle": 0.9775668974950843,
+    "all_oracle": 0.9936522185175687,
+    "missing": 336,
+    "edge_recoverable": 105,
+    "window_recoverable": 183,
+    "reachable_in_pool": 81,
+    "control": "dense_bge",
+    "methods": {
+      "dense_bge": {
+        "recall": 0.5493153515146334,
+        "all_gold": 0.39676840215439857,
+        "multi": 0.4155431331953071,
+        "improved": 0,
+        "worsened": 0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "calibrated_graph": {
+        "recall": 0.9434488187854435,
+        "all_gold": 0.8716337522441652,
+        "multi": 0.9008730158730158,
+        "improved": 621,
+        "worsened": 8,
+        "delta_ci": [
+          0.3635707261846121,
+          0.4242743641225308
+        ]
+      }
+    },
+    "paired_delta_ci95": {
+      "recall": [
+        0.3635707261846121,
+        0.4242743641225308
+      ],
+      "all_gold": [
+        0.44122764531488035,
+        0.5078137647432932
+      ],
+      "multi": [
+        0.4536935698100259,
+        0.5175678859986446
+      ]
+    },
+    "changes": {
+      "all_changed": 1802,
+      "improved": 621,
+      "same": 485,
+      "worsened": 8
+    },
+    "by_question": {
+      "nda-15": [
+        60,
+        0,
+        22
+      ],
+      "nda-2": [
+        39,
+        1,
+        45
+      ],
+      "nda-19": [
+        28,
+        0,
+        50
+      ],
+      "nda-20": [
+        42,
+        0,
+        38
+      ],
+      "nda-7": [
+        49,
+        1,
+        43
+      ],
+      "nda-8": [
+        38,
+        1,
+        32
+      ],
+      "nda-13": [
+        71,
+        0,
+        7
+      ],
+      "nda-5": [
+        45,
+        1,
+        47
+      ],
+      "nda-4": [
+        46,
+        0,
+        50
+      ],
+      "nda-10": [
+        21,
+        1,
+        16
+      ],
+      "nda-1": [
+        31,
+        0,
+        25
+      ],
+      "nda-12": [
+        60,
+        0,
+        6
+      ],
+      "nda-16": [
+        24,
+        1,
+        25
+      ],
+      "nda-3": [
+        18,
+        2,
+        53
+      ],
+      "nda-11": [
+        5,
+        0,
+        10
+      ],
+      "nda-17": [
+        24,
+        0,
+        12
+      ],
+      "nda-18": [
+        20,
+        0,
+        4
+      ]
+    },
+    "failures": [
+      {
+        "doc": 96,
+        "question": "nda-10",
+        "lost": [
+          16
+        ],
+        "added": [
+          17,
+          19
+        ]
+      },
+      {
+        "doc": 139,
+        "question": "nda-3",
+        "lost": [
+          20
+        ],
+        "added": [
+          2,
+          19,
+          29,
+          30
+        ]
+      },
+      {
+        "doc": 145,
+        "question": "nda-16",
+        "lost": [
+          31
+        ],
+        "added": [
+          61,
+          62,
+          63,
+          64
+        ]
+      },
+      {
+        "doc": 202,
+        "question": "nda-8",
+        "lost": [
+          22,
+          24
+        ],
+        "added": [
+          27,
+          36,
+          38,
+          39
+        ]
+      },
+      {
+        "doc": 415,
+        "question": "nda-5",
+        "lost": [
+          11
+        ],
+        "added": [
+          13,
+          15,
+          16,
+          17
+        ]
+      },
+      {
+        "doc": 474,
+        "question": "nda-7",
+        "lost": [
+          22
+        ],
+        "added": [
+          20,
+          21,
+          41
+        ]
+      },
+      {
+        "doc": 481,
+        "question": "nda-3",
+        "lost": [
+          10
+        ],
+        "added": [
+          7
+        ]
+      },
+      {
+        "doc": 587,
+        "question": "nda-2",
+        "lost": [
+          42
+        ],
+        "added": [
+          7,
+          8,
+          9
+        ]
+      }
+    ]
+  },
+  "unsupervised_graph": {
+    "questions": 1802,
+    "evidence": 1114,
+    "multi": 575,
+    "documents": 106,
+    "pool_oracle": 0.9775668974950843,
+    "all_oracle": 0.9936522185175687,
+    "missing": 336,
+    "edge_recoverable": 105,
+    "window_recoverable": 183,
+    "reachable_in_pool": 81,
+    "control": "dense_unsup_neighbor",
+    "methods": {
+      "dense_unsup_neighbor": {
+        "recall": 0.6120832264683252,
+        "all_gold": 0.4542190305206463,
+        "multi": 0.45888819875776393,
+        "improved": 0,
+        "worsened": 0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "dense_unsup_graph": {
+        "recall": 0.6225111139608447,
+        "all_gold": 0.47666068222621183,
+        "multi": 0.4790910973084886,
+        "improved": 42,
+        "worsened": 21,
+        "delta_ci": [
+          0.003042925670937719,
+          0.018241771373228875
+        ]
+      }
+    },
+    "paired_delta_ci95": {
+      "recall": [
+        0.003042925670937719,
+        0.018241771373228875
+      ],
+      "all_gold": [
+        0.011453492430353044,
+        0.034424130139943915
+      ],
+      "multi": [
+        0.010695580417582692,
+        0.031005377631019012
+      ]
+    },
+    "changes": {
+      "same": 1051,
+      "all_changed": 436,
+      "worsened": 21,
+      "improved": 42
+    },
+    "by_question": {
+      "nda-15": [
+        0,
+        5,
+        77
+      ],
+      "nda-2": [
+        2,
+        1,
+        82
+      ],
+      "nda-19": [
+        1,
+        0,
+        77
+      ],
+      "nda-20": [
+        0,
+        2,
+        78
+      ],
+      "nda-7": [
+        1,
+        2,
+        90
+      ],
+      "nda-8": [
+        2,
+        1,
+        68
+      ],
+      "nda-13": [
+        8,
+        2,
+        68
+      ],
+      "nda-5": [
+        2,
+        1,
+        90
+      ],
+      "nda-4": [
+        3,
+        2,
+        91
+      ],
+      "nda-10": [
+        1,
+        0,
+        37
+      ],
+      "nda-1": [
+        6,
+        0,
+        50
+      ],
+      "nda-12": [
+        9,
+        1,
+        56
+      ],
+      "nda-16": [
+        2,
+        2,
+        46
+      ],
+      "nda-3": [
+        3,
+        1,
+        69
+      ],
+      "nda-11": [
+        0,
+        0,
+        15
+      ],
+      "nda-17": [
+        1,
+        1,
+        34
+      ],
+      "nda-18": [
+        1,
+        0,
+        23
+      ]
+    },
+    "failures": [
+      {
+        "doc": 88,
+        "question": "nda-15",
+        "lost": [
+          28
+        ],
+        "added": [
+          7
+        ]
+      },
+      {
+        "doc": 113,
+        "question": "nda-7",
+        "lost": [
+          17
+        ],
+        "added": [
+          3,
+          6
+        ]
+      },
+      {
+        "doc": 113,
+        "question": "nda-5",
+        "lost": [
+          17
+        ],
+        "added": [
+          3
+        ]
+      },
+      {
+        "doc": 130,
+        "question": "nda-12",
+        "lost": [
+          36
+        ],
+        "added": [
+          7
+        ]
+      },
+      {
+        "doc": 130,
+        "question": "nda-13",
+        "lost": [
+          12
+        ],
+        "added": [
+          7
+        ]
+      },
+      {
+        "doc": 145,
+        "question": "nda-4",
+        "lost": [
+          31
+        ],
+        "added": [
+          18
+        ]
+      },
+      {
+        "doc": 168,
+        "question": "nda-8",
+        "lost": [
+          28
+        ],
+        "added": [
+          19
+        ]
+      },
+      {
+        "doc": 197,
+        "question": "nda-16",
+        "lost": [
+          51
+        ],
+        "added": [
+          7
+        ]
+      },
+      {
+        "doc": 209,
+        "question": "nda-7",
+        "lost": [
+          13
+        ],
+        "added": [
+          8
+        ]
+      },
+      {
+        "doc": 219,
+        "question": "nda-15",
+        "lost": [
+          25
+        ],
+        "added": [
+          13,
+          15
+        ]
+      },
+      {
+        "doc": 239,
+        "question": "nda-20",
+        "lost": [
+          14
+        ],
+        "added": [
+          9
+        ]
+      },
+      {
+        "doc": 251,
+        "question": "nda-15",
+        "lost": [
+          27
+        ],
+        "added": [
+          16
+        ]
+      },
+      {
+        "doc": 258,
+        "question": "nda-20",
+        "lost": [
+          39
+        ],
+        "added": [
+          58
+        ]
+      },
+      {
+        "doc": 258,
+        "question": "nda-13",
+        "lost": [
+          64
+        ],
+        "added": [
+          47
+        ]
+      },
+      {
+        "doc": 268,
+        "question": "nda-3",
+        "lost": [
+          32
+        ],
+        "added": [
+          26
+        ]
+      },
+      {
+        "doc": 297,
+        "question": "nda-15",
+        "lost": [
+          47
+        ],
+        "added": [
+          21,
+          27
+        ]
+      },
+      {
+        "doc": 312,
+        "question": "nda-4",
+        "lost": [
+          35
+        ],
+        "added": [
+          43
+        ]
+      },
+      {
+        "doc": 345,
+        "question": "nda-2",
+        "lost": [
+          14
+        ],
+        "added": [
+          21,
+          23
+        ]
+      },
+      {
+        "doc": 422,
+        "question": "nda-16",
+        "lost": [
+          30
+        ],
+        "added": [
+          8
+        ]
+      },
+      {
+        "doc": 450,
+        "question": "nda-17",
+        "lost": [
+          34
+        ],
+        "added": [
+          19
+        ]
+      },
+      {
+        "doc": 530,
+        "question": "nda-15",
+        "lost": [
+          22
+        ],
+        "added": [
+          12,
+          15
+        ]
+      }
+    ]
+  },
+  "versus_bm25": {
+    "questions": 1802,
+    "evidence": 1114,
+    "multi": 575,
+    "documents": 106,
+    "pool_oracle": 0.9775668974950843,
+    "all_oracle": 0.9936522185175687,
+    "missing": 336,
+    "edge_recoverable": 105,
+    "window_recoverable": 183,
+    "reachable_in_pool": 81,
+    "control": "dense_bm25",
+    "methods": {
+      "dense_bm25": {
+        "recall": 0.548941680202901,
+        "all_gold": 0.3877917414721723,
+        "multi": 0.41134092477570733,
+        "improved": 0,
+        "worsened": 0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "calibrated_graph": {
+        "recall": 0.9434488187854435,
+        "all_gold": 0.8716337522441652,
+        "multi": 0.9008730158730158,
+        "improved": 628,
+        "worsened": 6,
+        "delta_ci": [
+          0.36745288857500935,
+          0.4213123646953677
+        ]
+      }
+    },
+    "paired_delta_ci95": {
+      "recall": [
+        0.3674528885750094,
+        0.4213123646953677
+      ],
+      "all_gold": [
+        0.4499024179522826,
+        0.5169039145907474
+      ],
+      "multi": [
+        0.4585594602317843,
+        0.5185091958133382
+      ]
+    },
+    "changes": {
+      "all_changed": 1793,
+      "same": 480,
+      "improved": 628,
+      "worsened": 6
+    },
+    "by_question": {
+      "nda-15": [
+        56,
+        1,
+        25
+      ],
+      "nda-2": [
+        49,
+        0,
+        36
+      ],
+      "nda-19": [
+        23,
+        0,
+        55
+      ],
+      "nda-20": [
+        42,
+        0,
+        38
+      ],
+      "nda-7": [
+        39,
+        1,
+        53
+      ],
+      "nda-8": [
+        38,
+        0,
+        33
+      ],
+      "nda-13": [
+        71,
+        0,
+        7
+      ],
+      "nda-5": [
+        46,
+        0,
+        47
+      ],
+      "nda-4": [
+        29,
+        2,
+        65
+      ],
+      "nda-10": [
+        19,
+        0,
+        19
+      ],
+      "nda-1": [
+        36,
+        1,
+        19
+      ],
+      "nda-12": [
+        60,
+        0,
+        6
+      ],
+      "nda-16": [
+        24,
+        0,
+        26
+      ],
+      "nda-3": [
+        56,
+        1,
+        16
+      ],
+      "nda-11": [
+        2,
+        0,
+        13
+      ],
+      "nda-17": [
+        23,
+        0,
+        13
+      ],
+      "nda-18": [
+        15,
+        0,
+        9
+      ]
+    },
+    "failures": [
+      {
+        "doc": 96,
+        "question": "nda-4",
+        "lost": [
+          30
+        ],
+        "added": [
+          8,
+          12
+        ]
+      },
+      {
+        "doc": 139,
+        "question": "nda-1",
+        "lost": [
+          33
+        ],
+        "added": [
+          19,
+          29,
+          32
+        ]
+      },
+      {
+        "doc": 139,
+        "question": "nda-3",
+        "lost": [
+          18
+        ],
+        "added": [
+          2,
+          19,
+          29,
+          30
+        ]
+      },
+      {
+        "doc": 297,
+        "question": "nda-15",
+        "lost": [
+          47
+        ],
+        "added": [
+          22,
+          31,
+          33,
+          55
+        ]
+      },
+      {
+        "doc": 474,
+        "question": "nda-7",
+        "lost": [
+          22
+        ],
+        "added": [
+          20,
+          21,
+          41
+        ]
+      },
+      {
+        "doc": 616,
+        "question": "nda-4",
+        "lost": [
+          36
+        ],
+        "added": [
+          51,
+          53,
+          54
+        ]
+      }
+    ]
+  },
+  "generic_graph": {
+    "questions": 1802,
+    "evidence": 1114,
+    "multi": 575,
+    "documents": 106,
+    "pool_oracle": 0.9775668974950843,
+    "all_oracle": 0.9936522185175687,
+    "missing": 336,
+    "edge_recoverable": 105,
+    "window_recoverable": 183,
+    "reachable_in_pool": 81,
+    "control": "dense_generic_plain",
+    "methods": {
+      "dense_generic_plain": {
+        "recall": 0.6472614060585336,
+        "all_gold": 0.48025134649910234,
+        "multi": 0.4696507936507936,
+        "improved": 0,
+        "worsened": 0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "dense_generic_graph": {
+        "recall": 0.6629776865863043,
+        "all_gold": 0.5134649910233393,
+        "multi": 0.5087950310559006,
+        "improved": 80,
+        "worsened": 38,
+        "delta_ci": [
+          0.0036756043560368817,
+          0.028379035718168532
+        ]
+      }
+    },
+    "paired_delta_ci95": {
+      "recall": [
+        0.0036756043560368813,
+        0.028379035718168532
+      ],
+      "all_gold": [
+        0.015774257622785497,
+        0.05219031318169249
+      ],
+      "multi": [
+        0.022056872598277447,
+        0.05803584125629773
+      ]
+    },
+    "changes": {
+      "same": 996,
+      "all_changed": 980,
+      "improved": 80,
+      "worsened": 38
+    },
+    "by_question": {
+      "nda-15": [
+        1,
+        5,
+        76
+      ],
+      "nda-2": [
+        3,
+        5,
+        77
+      ],
+      "nda-19": [
+        2,
+        3,
+        73
+      ],
+      "nda-20": [
+        4,
+        2,
+        74
+      ],
+      "nda-7": [
+        6,
+        5,
+        82
+      ],
+      "nda-8": [
+        3,
+        0,
+        68
+      ],
+      "nda-13": [
+        17,
+        2,
+        59
+      ],
+      "nda-5": [
+        6,
+        7,
+        80
+      ],
+      "nda-4": [
+        4,
+        2,
+        90
+      ],
+      "nda-10": [
+        2,
+        0,
+        36
+      ],
+      "nda-1": [
+        4,
+        1,
+        51
+      ],
+      "nda-12": [
+        12,
+        1,
+        53
+      ],
+      "nda-16": [
+        4,
+        0,
+        46
+      ],
+      "nda-3": [
+        7,
+        1,
+        65
+      ],
+      "nda-11": [
+        0,
+        0,
+        15
+      ],
+      "nda-17": [
+        4,
+        1,
+        31
+      ],
+      "nda-18": [
+        1,
+        3,
+        20
+      ]
+    },
+    "failures": [
+      {
+        "doc": 113,
+        "question": "nda-4",
+        "lost": [
+          47
+        ],
+        "added": [
+          17
+        ]
+      },
+      {
+        "doc": 115,
+        "question": "nda-15",
+        "lost": [
+          59
+        ],
+        "added": [
+          56
+        ]
+      },
+      {
+        "doc": 115,
+        "question": "nda-5",
+        "lost": [
+          30
+        ],
+        "added": [
+          50,
+          61
+        ]
+      },
+      {
+        "doc": 120,
+        "question": "nda-2",
+        "lost": [
+          10
+        ],
+        "added": [
+          12
+        ]
+      },
+      {
+        "doc": 130,
+        "question": "nda-15",
+        "lost": [
+          34
+        ],
+        "added": [
+          10
+        ]
+      },
+      {
+        "doc": 130,
+        "question": "nda-1",
+        "lost": [
+          7
+        ],
+        "added": [
+          16
+        ]
+      },
+      {
+        "doc": 133,
+        "question": "nda-2",
+        "lost": [
+          28
+        ],
+        "added": [
+          27
+        ]
+      },
+      {
+        "doc": 137,
+        "question": "nda-18",
+        "lost": [
+          32
+        ],
+        "added": [
+          22,
+          28
+        ]
+      },
+      {
+        "doc": 139,
+        "question": "nda-3",
+        "lost": [
+          20
+        ],
+        "added": [
+          7
+        ]
+      },
+      {
+        "doc": 145,
+        "question": "nda-12",
+        "lost": [
+          37
+        ],
+        "added": [
+          19
+        ]
+      },
+      {
+        "doc": 179,
+        "question": "nda-5",
+        "lost": [
+          9
+        ],
+        "added": [
+          8
+        ]
+      },
+      {
+        "doc": 188,
+        "question": "nda-2",
+        "lost": [
+          4
+        ],
+        "added": [
+          8
+        ]
+      },
+      {
+        "doc": 202,
+        "question": "nda-7",
+        "lost": [
+          24
+        ],
+        "added": [
+          17
+        ]
+      },
+      {
+        "doc": 204,
+        "question": "nda-5",
+        "lost": [
+          15
+        ],
+        "added": [
+          9
+        ]
+      },
+      {
+        "doc": 209,
+        "question": "nda-15",
+        "lost": [
+          41
+        ],
+        "added": [
+          17
+        ]
+      },
+      {
+        "doc": 219,
+        "question": "nda-4",
+        "lost": [
+          5
+        ],
+        "added": [
+          16,
+          18
+        ]
+      },
+      {
+        "doc": 258,
+        "question": "nda-2",
+        "lost": [
+          54
+        ],
+        "added": [
+          22
+        ]
+      },
+      {
+        "doc": 258,
+        "question": "nda-19",
+        "lost": [
+          42
+        ],
+        "added": [
+          106
+        ]
+      },
+      {
+        "doc": 260,
+        "question": "nda-7",
+        "lost": [
+          36
+        ],
+        "added": [
+          24
+        ]
+      },
+      {
+        "doc": 260,
+        "question": "nda-5",
+        "lost": [
+          34
+        ],
+        "added": [
+          31,
+          36
+        ]
+      },
+      {
+        "doc": 261,
+        "question": "nda-7",
+        "lost": [
+          26
+        ],
+        "added": [
+          21,
+          25
+        ]
+      },
+      {
+        "doc": 261,
+        "question": "nda-13",
+        "lost": [
+          17
+        ],
+        "added": [
+          21
+        ]
+      },
+      {
+        "doc": 280,
+        "question": "nda-5",
+        "lost": [
+          25
+        ],
+        "added": [
+          13
+        ]
+      },
+      {
+        "doc": 297,
+        "question": "nda-20",
+        "lost": [
+          62
+        ],
+        "added": [
+          56
+        ]
+      },
+      {
+        "doc": 332,
+        "question": "nda-20",
+        "lost": [
+          48
+        ],
+        "added": [
+          17
+        ]
+      },
+      {
+        "doc": 343,
+        "question": "nda-7",
+        "lost": [
+          53
+        ],
+        "added": [
+          43,
+          52
+        ]
+      },
+      {
+        "doc": 372,
+        "question": "nda-15",
+        "lost": [
+          24
+        ],
+        "added": [
+          8,
+          43
+        ]
+      },
+      {
+        "doc": 375,
+        "question": "nda-5",
+        "lost": [
+          15
+        ],
+        "added": [
+          7
+        ]
+      },
+      {
+        "doc": 402,
+        "question": "nda-15",
+        "lost": [
+          13
+        ],
+        "added": [
+          17
+        ]
+      },
+      {
+        "doc": 403,
+        "question": "nda-18",
+        "lost": [
+          14
+        ],
+        "added": [
+          54
+        ]
+      },
+      {
+        "doc": 421,
+        "question": "nda-2",
+        "lost": [
+          46
+        ],
+        "added": [
+          42
+        ]
+      },
+      {
+        "doc": 421,
+        "question": "nda-19",
+        "lost": [
+          63
+        ],
+        "added": [
+          105
+        ]
+      },
+      {
+        "doc": 464,
+        "question": "nda-18",
+        "lost": [
+          24
+        ],
+        "added": [
+          16
+        ]
+      },
+      {
+        "doc": 505,
+        "question": "nda-7",
+        "lost": [
+          57
+        ],
+        "added": [
+          151
+        ]
+      },
+      {
+        "doc": 505,
+        "question": "nda-5",
+        "lost": [
+          57
+        ],
+        "added": [
+          56,
+          136
+        ]
+      },
+      {
+        "doc": 530,
+        "question": "nda-17",
+        "lost": [
+          23
+        ],
+        "added": [
+          29
+        ]
+      },
+      {
+        "doc": 578,
+        "question": "nda-13",
+        "lost": [
+          26
+        ],
+        "added": [
+          48
+        ]
+      },
+      {
+        "doc": 593,
+        "question": "nda-19",
+        "lost": [
+          114
+        ],
+        "added": [
+          53,
+          76
+        ]
+      }
+    ]
+  },
+  "generic_vs_unsup": {
+    "questions": 1802,
+    "evidence": 1114,
+    "multi": 575,
+    "documents": 106,
+    "pool_oracle": 0.9775668974950843,
+    "all_oracle": 0.9936522185175687,
+    "missing": 336,
+    "edge_recoverable": 105,
+    "window_recoverable": 183,
+    "reachable_in_pool": 81,
+    "control": "dense_unsup_neighbor",
+    "methods": {
+      "dense_unsup_neighbor": {
+        "recall": 0.6120832264683252,
+        "all_gold": 0.4542190305206463,
+        "multi": 0.45888819875776393,
+        "improved": 0,
+        "worsened": 0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "dense_generic_graph": {
+        "recall": 0.6629776865863043,
+        "all_gold": 0.5134649910233393,
+        "multi": 0.5087950310559006,
+        "improved": 174,
+        "worsened": 88,
+        "delta_ci": [
+          0.03267243894680801,
+          0.06915931734591758
+        ]
+      }
+    },
+    "paired_delta_ci95": {
+      "recall": [
+        0.03267243894680801,
+        0.06915931734591758
+      ],
+      "all_gold": [
+        0.03593890386343217,
+        0.08409758957806851
+      ],
+      "multi": [
+        0.026112237927958065,
+        0.07327074415967798
+      ]
+    },
+    "changes": {
+      "all_changed": 1662,
+      "improved": 174,
+      "same": 852,
+      "worsened": 88
+    },
+    "by_question": {
+      "nda-15": [
+        15,
+        7,
+        60
+      ],
+      "nda-2": [
+        9,
+        6,
+        70
+      ],
+      "nda-19": [
+        7,
+        7,
+        64
+      ],
+      "nda-20": [
+        12,
+        1,
+        67
+      ],
+      "nda-7": [
+        17,
+        13,
+        63
+      ],
+      "nda-8": [
+        4,
+        10,
+        57
+      ],
+      "nda-13": [
+        28,
+        5,
+        45
+      ],
+      "nda-5": [
+        15,
+        8,
+        70
+      ],
+      "nda-4": [
+        12,
+        3,
+        81
+      ],
+      "nda-10": [
+        3,
+        2,
+        33
+      ],
+      "nda-1": [
+        10,
+        9,
+        37
+      ],
+      "nda-12": [
+        10,
+        9,
+        47
+      ],
+      "nda-16": [
+        4,
+        2,
+        44
+      ],
+      "nda-3": [
+        15,
+        2,
+        56
+      ],
+      "nda-11": [
+        2,
+        0,
+        13
+      ],
+      "nda-17": [
+        7,
+        2,
+        27
+      ],
+      "nda-18": [
+        4,
+        2,
+        18
+      ]
+    },
+    "failures": [
+      {
+        "doc": 88,
+        "question": "nda-15",
+        "lost": [
+          28
+        ],
+        "added": [
+          18,
+          19
+        ]
+      },
+      {
+        "doc": 93,
+        "question": "nda-16",
+        "lost": [
+          11
+        ],
+        "added": [
+          5
+        ]
+      },
+      {
+        "doc": 113,
+        "question": "nda-15",
+        "lost": [
+          30
+        ],
+        "added": [
+          16,
+          20
+        ]
+      },
+      {
+        "doc": 113,
+        "question": "nda-10",
+        "lost": [
+          21
+        ],
+        "added": [
+          15
+        ]
+      },
+      {
+        "doc": 115,
+        "question": "nda-7",
+        "lost": [
+          28
+        ],
+        "added": [
+          27,
+          61,
+          64
+        ]
+      },
+      {
+        "doc": 115,
+        "question": "nda-5",
+        "lost": [
+          28
+        ],
+        "added": [
+          27,
+          61,
+          64
+        ]
+      },
+      {
+        "doc": 119,
+        "question": "nda-7",
+        "lost": [
+          17
+        ],
+        "added": [
+          7
+        ]
+      },
+      {
+        "doc": 119,
+        "question": "nda-5",
+        "lost": [
+          17
+        ],
+        "added": [
+          9
+        ]
+      },
+      {
+        "doc": 121,
+        "question": "nda-2",
+        "lost": [
+          2
+        ],
+        "added": [
+          12,
+          14
+        ]
+      },
+      {
+        "doc": 121,
+        "question": "nda-1",
+        "lost": [
+          2
+        ],
+        "added": [
+          12,
+          14,
+          20,
+          21
+        ]
+      },
+      {
+        "doc": 121,
+        "question": "nda-4",
+        "lost": [
+          3
+        ],
+        "added": [
+          12
+        ]
+      },
+      {
+        "doc": 124,
+        "question": "nda-2",
+        "lost": [
+          4
+        ],
+        "added": [
+          7
+        ]
+      },
+      {
+        "doc": 124,
+        "question": "nda-1",
+        "lost": [
+          4
+        ],
+        "added": [
+          18,
+          21,
+          22
+        ]
+      },
+      {
+        "doc": 124,
+        "question": "nda-3",
+        "lost": [
+          4,
+          5
+        ],
+        "added": [
+          7,
+          18
+        ]
+      },
+      {
+        "doc": 130,
+        "question": "nda-12",
+        "lost": [
+          14
+        ],
+        "added": [
+          21,
+          22,
+          25
+        ]
+      },
+      {
+        "doc": 130,
+        "question": "nda-13",
+        "lost": [
+          12
+        ],
+        "added": [
+          19,
+          22,
+          31
+        ]
+      },
+      {
+        "doc": 133,
+        "question": "nda-1",
+        "lost": [
+          29
+        ],
+        "added": [
+          27,
+          88
+        ]
+      },
+      {
+        "doc": 133,
+        "question": "nda-19",
+        "lost": [
+          95
+        ],
+        "added": [
+          101
+        ]
+      },
+      {
+        "doc": 145,
+        "question": "nda-12",
+        "lost": [
+          37
+        ],
+        "added": [
+          18,
+          27
+        ]
+      },
+      {
+        "doc": 164,
+        "question": "nda-2",
+        "lost": [
+          17
+        ],
+        "added": [
+          13,
+          19,
+          49,
+          50
+        ]
+      },
+      {
+        "doc": 168,
+        "question": "nda-15",
+        "lost": [
+          13
+        ],
+        "added": [
+          11
+        ]
+      },
+      {
+        "doc": 168,
+        "question": "nda-8",
+        "lost": [
+          23
+        ],
+        "added": [
+          15,
+          25
+        ]
+      },
+      {
+        "doc": 168,
+        "question": "nda-13",
+        "lost": [
+          26
+        ],
+        "added": [
+          5,
+          16,
+          18
+        ]
+      },
+      {
+        "doc": 173,
+        "question": "nda-8",
+        "lost": [
+          27
+        ],
+        "added": [
+          13,
+          18
+        ]
+      },
+      {
+        "doc": 182,
+        "question": "nda-12",
+        "lost": [
+          23
+        ],
+        "added": [
+          8
+        ]
+      },
+      {
+        "doc": 188,
+        "question": "nda-2",
+        "lost": [
+          4
+        ],
+        "added": [
+          8
+        ]
+      },
+      {
+        "doc": 197,
+        "question": "nda-1",
+        "lost": [
+          12
+        ],
+        "added": [
+          67
+        ]
+      },
+      {
+        "doc": 207,
+        "question": "nda-3",
+        "lost": [
+          27
+        ],
+        "added": [
+          13,
+          29
+        ]
+      },
+      {
+        "doc": 209,
+        "question": "nda-7",
+        "lost": [
+          13
+        ],
+        "added": [
+          7
+        ]
+      },
+      {
+        "doc": 210,
+        "question": "nda-1",
+        "lost": [
+          18
+        ],
+        "added": [
+          32,
+          35
+        ]
+      },
+      {
+        "doc": 219,
+        "question": "nda-4",
+        "lost": [
+          5
+        ],
+        "added": [
+          16,
+          18
+        ]
+      },
+      {
+        "doc": 224,
+        "question": "nda-12",
+        "lost": [
+          9
+        ],
+        "added": [
+          6
+        ]
+      },
+      {
+        "doc": 224,
+        "question": "nda-13",
+        "lost": [
+          9
+        ],
+        "added": [
+          16,
+          26
+        ]
+      },
+      {
+        "doc": 247,
+        "question": "nda-12",
+        "lost": [
+          52
+        ],
+        "added": [
+          49,
+          58
+        ]
+      },
+      {
+        "doc": 258,
+        "question": "nda-19",
+        "lost": [
+          42
+        ],
+        "added": [
+          104,
+          106
+        ]
+      },
+      {
+        "doc": 260,
+        "question": "nda-5",
+        "lost": [
+          34
+        ],
+        "added": [
+          31,
+          36,
+          46
+        ]
+      },
+      {
+        "doc": 261,
+        "question": "nda-7",
+        "lost": [
+          26
+        ],
+        "added": [
+          15,
+          21
+        ]
+      },
+      {
+        "doc": 261,
+        "question": "nda-8",
+        "lost": [
+          26
+        ],
+        "added": [
+          27,
+          34
+        ]
+      },
+      {
+        "doc": 280,
+        "question": "nda-17",
+        "lost": [
+          25
+        ],
+        "added": [
+          13,
+          34
+        ]
+      },
+      {
+        "doc": 280,
+        "question": "nda-5",
+        "lost": [
+          25
+        ],
+        "added": [
+          13,
+          31
+        ]
+      },
+      {
+        "doc": 281,
+        "question": "nda-2",
+        "lost": [
+          13
+        ],
+        "added": [
+          29,
+          30
+        ]
+      },
+      {
+        "doc": 283,
+        "question": "nda-15",
+        "lost": [
+          50
+        ],
+        "added": [
+          26,
+          52
+        ]
+      },
+      {
+        "doc": 297,
+        "question": "nda-18",
+        "lost": [
+          77
+        ],
+        "added": [
+          41,
+          79,
+          93
+        ]
+      },
+      {
+        "doc": 303,
+        "question": "nda-12",
+        "lost": [
+          52
+        ],
+        "added": [
+          32,
+          58
+        ]
+      },
+      {
+        "doc": 306,
+        "question": "nda-19",
+        "lost": [
+          72
+        ],
+        "added": [
+          55
+        ]
+      },
+      {
+        "doc": 317,
+        "question": "nda-10",
+        "lost": [
+          100
+        ],
+        "added": [
+          38,
+          40,
+          42
+        ]
+      },
+      {
+        "doc": 325,
+        "question": "nda-13",
+        "lost": [
+          28
+        ],
+        "added": [
+          6,
+          43,
+          44
+        ]
+      },
+      {
+        "doc": 332,
+        "question": "nda-7",
+        "lost": [
+          52
+        ],
+        "added": [
+          17,
+          19,
+          20
+        ]
+      },
+      {
+        "doc": 332,
+        "question": "nda-8",
+        "lost": [
+          52
+        ],
+        "added": [
+          35
+        ]
+      },
+      {
+        "doc": 343,
+        "question": "nda-7",
+        "lost": [
+          53
+        ],
+        "added": [
+          43,
+          60
+        ]
+      },
+      {
+        "doc": 343,
+        "question": "nda-8",
+        "lost": [
+          53
+        ],
+        "added": [
+          45,
+          62
+        ]
+      },
+      {
+        "doc": 345,
+        "question": "nda-8",
+        "lost": [
+          33
+        ],
+        "added": [
+          19,
+          21
+        ]
+      },
+      {
+        "doc": 368,
+        "question": "nda-15",
+        "lost": [
+          42
+        ],
+        "added": [
+          26,
+          43
+        ]
+      },
+      {
+        "doc": 368,
+        "question": "nda-2",
+        "lost": [
+          4
+        ],
+        "added": [
+          7,
+          17
+        ]
+      },
+      {
+        "doc": 368,
+        "question": "nda-7",
+        "lost": [
+          22
+        ],
+        "added": [
+          17,
+          32
+        ]
+      },
+      {
+        "doc": 390,
+        "question": "nda-5",
+        "lost": [
+          11
+        ],
+        "added": [
+          10,
+          13
+        ]
+      },
+      {
+        "doc": 402,
+        "question": "nda-15",
+        "lost": [
+          13
+        ],
+        "added": [
+          10
+        ]
+      },
+      {
+        "doc": 402,
+        "question": "nda-1",
+        "lost": [
+          5
+        ],
+        "added": [
+          10,
+          14
+        ]
+      },
+      {
+        "doc": 409,
+        "question": "nda-12",
+        "lost": [
+          21
+        ],
+        "added": [
+          15
+        ]
+      },
+      {
+        "doc": 409,
+        "question": "nda-7",
+        "lost": [
+          24
+        ],
+        "added": [
+          15,
+          30
+        ]
+      },
+      {
+        "doc": 409,
+        "question": "nda-5",
+        "lost": [
+          24
+        ],
+        "added": [
+          15,
+          46
+        ]
+      },
+      {
+        "doc": 420,
+        "question": "nda-1",
+        "lost": [
+          7
+        ],
+        "added": [
+          10,
+          16,
+          17
+        ]
+      },
+      {
+        "doc": 423,
+        "question": "nda-12",
+        "lost": [
+          8
+        ],
+        "added": [
+          4,
+          12
+        ]
+      },
+      {
+        "doc": 427,
+        "question": "nda-12",
+        "lost": [
+          16
+        ],
+        "added": [
+          10,
+          12
+        ]
+      },
+      {
+        "doc": 427,
+        "question": "nda-7",
+        "lost": [
+          19
+        ],
+        "added": [
+          12
+        ]
+      },
+      {
+        "doc": 427,
+        "question": "nda-5",
+        "lost": [
+          19
+        ],
+        "added": [
+          10,
+          40
+        ]
+      },
+      {
+        "doc": 450,
+        "question": "nda-1",
+        "lost": [
+          19
+        ],
+        "added": [
+          26,
+          32,
+          34,
+          35,
+          44
+        ]
+      },
+      {
+        "doc": 464,
+        "question": "nda-18",
+        "lost": [
+          24
+        ],
+        "added": [
+          11,
+          16
+        ]
+      },
+      {
+        "doc": 503,
+        "question": "nda-17",
+        "lost": [
+          55
+        ],
+        "added": [
+          37,
+          56
+        ]
+      },
+      {
+        "doc": 505,
+        "question": "nda-7",
+        "lost": [
+          57
+        ],
+        "added": [
+          86
+        ]
+      },
+      {
+        "doc": 505,
+        "question": "nda-5",
+        "lost": [
+          57
+        ],
+        "added": [
+          56,
+          136
+        ]
+      },
+      {
+        "doc": 513,
+        "question": "nda-7",
+        "lost": [
+          5
+        ],
+        "added": [
+          35
+        ]
+      },
+      {
+        "doc": 513,
+        "question": "nda-8",
+        "lost": [
+          34
+        ],
+        "added": [
+          21,
+          22,
+          24
+        ]
+      },
+      {
+        "doc": 529,
+        "question": "nda-20",
+        "lost": [
+          20
+        ],
+        "added": [
+          8,
+          11
+        ]
+      },
+      {
+        "doc": 529,
+        "question": "nda-8",
+        "lost": [
+          12
+        ],
+        "added": [
+          7,
+          8
+        ]
+      },
+      {
+        "doc": 529,
+        "question": "nda-13",
+        "lost": [
+          12
+        ],
+        "added": [
+          9
+        ]
+      },
+      {
+        "doc": 557,
+        "question": "nda-8",
+        "lost": [
+          29
+        ],
+        "added": [
+          11,
+          24
+        ]
+      },
+      {
+        "doc": 578,
+        "question": "nda-15",
+        "lost": [
+          62
+        ],
+        "added": [
+          66
+        ]
+      },
+      {
+        "doc": 578,
+        "question": "nda-8",
+        "lost": [
+          42
+        ],
+        "added": [
+          27
+        ]
+      },
+      {
+        "doc": 581,
+        "question": "nda-19",
+        "lost": [
+          138
+        ],
+        "added": [
+          49
+        ]
+      },
+      {
+        "doc": 587,
+        "question": "nda-16",
+        "lost": [
+          46
+        ],
+        "added": [
+          38,
+          69,
+          70
+        ]
+      },
+      {
+        "doc": 587,
+        "question": "nda-19",
+        "lost": [
+          68
+        ],
+        "added": [
+          47,
+          55
+        ]
+      },
+      {
+        "doc": 587,
+        "question": "nda-7",
+        "lost": [
+          40
+        ],
+        "added": [
+          38,
+          41,
+          50
+        ]
+      },
+      {
+        "doc": 593,
+        "question": "nda-1",
+        "lost": [
+          21
+        ],
+        "added": [
+          25,
+          26
+        ]
+      },
+      {
+        "doc": 593,
+        "question": "nda-19",
+        "lost": [
+          114
+        ],
+        "added": [
+          39,
+          53
+        ]
+      },
+      {
+        "doc": 613,
+        "question": "nda-4",
+        "lost": [
+          11
+        ],
+        "added": [
+          27
+        ]
+      },
+      {
+        "doc": 616,
+        "question": "nda-19",
+        "lost": [
+          47
+        ],
+        "added": [
+          15,
+          108
+        ]
+      },
+      {
+        "doc": 616,
+        "question": "nda-7",
+        "lost": [
+          31
+        ],
+        "added": [
+          21,
+          23,
+          64
+        ]
+      }
+    ]
+  },
+  "generic_unseen_tasks_graph": {
+    "questions": 424,
+    "evidence": 289,
+    "multi": 183,
+    "documents": 106,
+    "pool_oracle": 0.9728579667160983,
+    "all_oracle": 0.9907933761739989,
+    "missing": 103,
+    "edge_recoverable": 35,
+    "window_recoverable": 49,
+    "reachable_in_pool": 26,
+    "control": "dense_generic_plain",
+    "methods": {
+      "dense_generic_plain": {
+        "recall": 0.6097888174877794,
+        "all_gold": 0.4013840830449827,
+        "multi": 0.47119654783589204,
+        "improved": 0,
+        "worsened": 0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "dense_generic_graph": {
+        "recall": 0.640546218487395,
+        "all_gold": 0.45674740484429066,
+        "multi": 0.5252341920374707,
+        "improved": 23,
+        "worsened": 4,
+        "delta_ci": [
+          0.012976303511731674,
+          0.048319575310944225
+        ]
+      }
+    },
+    "paired_delta_ci95": {
+      "recall": [
+        0.012976303511731674,
+        0.048319575310944225
+      ],
+      "all_gold": [
+        0.027679274549576423,
+        0.08450833678541837
+      ],
+      "multi": [
+        0.029189812622962896,
+        0.07886469692504174
+      ]
+    },
+    "changes": {
+      "all_changed": 226,
+      "same": 262,
+      "worsened": 4,
+      "improved": 23
+    },
+    "by_question": {
+      "nda-8": [
+        3,
+        0,
+        68
+      ],
+      "nda-4": [
+        4,
+        2,
+        90
+      ],
+      "nda-1": [
+        4,
+        1,
+        51
+      ],
+      "nda-12": [
+        12,
+        1,
+        53
+      ]
+    },
+    "failures": [
+      {
+        "doc": 113,
+        "question": "nda-4",
+        "lost": [
+          47
+        ],
+        "added": [
+          17
+        ]
+      },
+      {
+        "doc": 130,
+        "question": "nda-1",
+        "lost": [
+          7
+        ],
+        "added": [
+          16
+        ]
+      },
+      {
+        "doc": 145,
+        "question": "nda-12",
+        "lost": [
+          37
+        ],
+        "added": [
+          19
+        ]
+      },
+      {
+        "doc": 219,
+        "question": "nda-4",
+        "lost": [
+          5
+        ],
+        "added": [
+          16,
+          18
+        ]
+      }
+    ]
+  },
+  "generic_unseen_tasks_vs_bge": {
+    "questions": 424,
+    "evidence": 289,
+    "multi": 183,
+    "documents": 106,
+    "pool_oracle": 0.9728579667160983,
+    "all_oracle": 0.9907933761739989,
+    "missing": 103,
+    "edge_recoverable": 35,
+    "window_recoverable": 49,
+    "reachable_in_pool": 26,
+    "control": "dense_bge",
+    "methods": {
+      "dense_bge": {
+        "recall": 0.5449058054594386,
+        "all_gold": 0.3391003460207612,
+        "multi": 0.4561627200971463,
+        "improved": 0,
+        "worsened": 0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "dense_generic_graph": {
+        "recall": 0.640546218487395,
+        "all_gold": 0.45674740484429066,
+        "multi": 0.5252341920374707,
+        "improved": 72,
+        "worsened": 34,
+        "delta_ci": [
+          0.05331110621706718,
+          0.13815563075017692
+        ]
+      }
+    },
+    "paired_delta_ci95": {
+      "recall": [
+        0.05331110621706718,
+        0.13815563075017692
+      ],
+      "all_gold": [
+        0.06785426267281106,
+        0.1678327922077922
+      ],
+      "multi": [
+        0.024125329389997757,
+        0.11480568420550037
+      ]
+    },
+    "changes": {
+      "all_changed": 412,
+      "same": 183,
+      "improved": 72,
+      "worsened": 34
+    },
+    "by_question": {
+      "nda-8": [
+        11,
+        9,
+        51
+      ],
+      "nda-4": [
+        29,
+        5,
+        62
+      ],
+      "nda-1": [
+        12,
+        11,
+        33
+      ],
+      "nda-12": [
+        20,
+        9,
+        37
+      ]
+    },
+    "failures": [
+      {
+        "doc": 113,
+        "question": "nda-4",
+        "lost": [
+          47
+        ],
+        "added": [
+          17,
+          20
+        ]
+      },
+      {
+        "doc": 115,
+        "question": "nda-1",
+        "lost": [
+          16
+        ],
+        "added": [
+          48,
+          51,
+          61,
+          71,
+          87
+        ]
+      },
+      {
+        "doc": 121,
+        "question": "nda-4",
+        "lost": [
+          3
+        ],
+        "added": [
+          10,
+          12,
+          25
+        ]
+      },
+      {
+        "doc": 124,
+        "question": "nda-1",
+        "lost": [
+          4
+        ],
+        "added": [
+          21,
+          22
+        ]
+      },
+      {
+        "doc": 130,
+        "question": "nda-1",
+        "lost": [
+          7
+        ],
+        "added": [
+          30
+        ]
+      },
+      {
+        "doc": 133,
+        "question": "nda-1",
+        "lost": [
+          29
+        ],
+        "added": [
+          30,
+          34,
+          88
+        ]
+      },
+      {
+        "doc": 144,
+        "question": "nda-8",
+        "lost": [
+          20,
+          23
+        ],
+        "added": [
+          9,
+          22,
+          30
+        ]
+      },
+      {
+        "doc": 145,
+        "question": "nda-12",
+        "lost": [
+          37
+        ],
+        "added": [
+          19,
+          27
+        ]
+      },
+      {
+        "doc": 168,
+        "question": "nda-8",
+        "lost": [
+          23
+        ],
+        "added": [
+          7,
+          15,
+          25
+        ]
+      },
+      {
+        "doc": 182,
+        "question": "nda-12",
+        "lost": [
+          23
+        ],
+        "added": [
+          6
+        ]
+      },
+      {
+        "doc": 197,
+        "question": "nda-1",
+        "lost": [
+          12
+        ],
+        "added": [
+          32,
+          67
+        ]
+      },
+      {
+        "doc": 202,
+        "question": "nda-8",
+        "lost": [
+          22
+        ],
+        "added": [
+          16,
+          44
+        ]
+      },
+      {
+        "doc": 207,
+        "question": "nda-12",
+        "lost": [
+          26
+        ],
+        "added": [
+          14,
+          32
+        ]
+      },
+      {
+        "doc": 210,
+        "question": "nda-1",
+        "lost": [
+          18
+        ],
+        "added": [
+          32,
+          35
+        ]
+      },
+      {
+        "doc": 215,
+        "question": "nda-4",
+        "lost": [
+          20
+        ],
+        "added": [
+          5,
+          16,
+          22
+        ]
+      },
+      {
+        "doc": 219,
+        "question": "nda-4",
+        "lost": [
+          5
+        ],
+        "added": [
+          16,
+          18
+        ]
+      },
+      {
+        "doc": 224,
+        "question": "nda-12",
+        "lost": [
+          9
+        ],
+        "added": [
+          21,
+          22
+        ]
+      },
+      {
+        "doc": 232,
+        "question": "nda-1",
+        "lost": [
+          17
+        ],
+        "added": [
+          21,
+          43
+        ]
+      },
+      {
+        "doc": 247,
+        "question": "nda-12",
+        "lost": [
+          52
+        ],
+        "added": [
+          49,
+          58
+        ]
+      },
+      {
+        "doc": 261,
+        "question": "nda-8",
+        "lost": [
+          26
+        ],
+        "added": [
+          23,
+          27
+        ]
+      },
+      {
+        "doc": 283,
+        "question": "nda-1",
+        "lost": [
+          13
+        ],
+        "added": [
+          14,
+          16,
+          37,
+          39
+        ]
+      },
+      {
+        "doc": 303,
+        "question": "nda-12",
+        "lost": [
+          52
+        ],
+        "added": [
+          32,
+          49,
+          58
+        ]
+      },
+      {
+        "doc": 332,
+        "question": "nda-8",
+        "lost": [
+          52
+        ],
+        "added": [
+          34,
+          35
+        ]
+      },
+      {
+        "doc": 343,
+        "question": "nda-8",
+        "lost": [
+          53
+        ],
+        "added": [
+          45
+        ]
+      },
+      {
+        "doc": 345,
+        "question": "nda-8",
+        "lost": [
+          33
+        ],
+        "added": [
+          19,
+          21
+        ]
+      },
+      {
+        "doc": 368,
+        "question": "nda-1",
+        "lost": [
+          18
+        ],
+        "added": [
+          32,
+          38
+        ]
+      },
+      {
+        "doc": 402,
+        "question": "nda-1",
+        "lost": [
+          5
+        ],
+        "added": [
+          12,
+          14
+        ]
+      },
+      {
+        "doc": 409,
+        "question": "nda-12",
+        "lost": [
+          21
+        ],
+        "added": [
+          15
+        ]
+      },
+      {
+        "doc": 423,
+        "question": "nda-12",
+        "lost": [
+          5,
+          8
+        ],
+        "added": [
+          4,
+          12,
+          14,
+          16
+        ]
+      },
+      {
+        "doc": 427,
+        "question": "nda-12",
+        "lost": [
+          16
+        ],
+        "added": [
+          10,
+          12
+        ]
+      },
+      {
+        "doc": 450,
+        "question": "nda-1",
+        "lost": [
+          19
+        ],
+        "added": [
+          32,
+          34,
+          35,
+          44
+        ]
+      },
+      {
+        "doc": 529,
+        "question": "nda-8",
+        "lost": [
+          12
+        ],
+        "added": [
+          8,
+          21
+        ]
+      },
+      {
+        "doc": 557,
+        "question": "nda-8",
+        "lost": [
+          29
+        ],
+        "added": [
+          11,
+          24
+        ]
+      },
+      {
+        "doc": 613,
+        "question": "nda-4",
+        "lost": [
+          11
+        ],
+        "added": [
+          7,
+          27
+        ]
+      }
+    ]
+  }
+}

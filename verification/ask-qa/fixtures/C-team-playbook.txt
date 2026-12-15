@@ -1,0 +1,5 @@
+Policy only. This does not amend the contract.
+
+Before sharing source code:
+- Record the recipient and purpose.
+- Obtain internal security approval.

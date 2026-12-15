@@ -1,0 +1,140 @@
+{
+  "pair_audit": {
+    "cases": 8,
+    "complete": {
+      "bge": 0,
+      "calibrated_plain": 8,
+      "calibrated_graph": 7
+    },
+    "graph_only": 0,
+    "control_only": 1
+  },
+  "multispan_all_gold": {
+    "cases": 61,
+    "complete": {
+      "bge": 5,
+      "calibrated_plain": 38,
+      "calibrated_graph": 40
+    },
+    "graph_only": 3,
+    "control_only": 1
+  },
+  "pair_cases": [
+    {
+      "document": 16,
+      "question": "nda-7",
+      "rule": 10,
+      "qualification": 12,
+      "scope": "project disclosure with a confidentiality obligation",
+      "missing": {
+        "bge": [
+          12
+        ],
+        "calibrated_plain": [],
+        "calibrated_graph": [
+          12
+        ]
+      }
+    },
+    {
+      "document": 17,
+      "question": "nda-5",
+      "rule": 22,
+      "qualification": 23,
+      "scope": "access for contract performance with a need-to-know limit",
+      "missing": {
+        "bge": [
+          22,
+          23
+        ],
+        "calibrated_plain": [],
+        "calibrated_graph": []
+      }
+    },
+    {
+      "document": 28,
+      "question": "nda-7",
+      "rule": 12,
+      "qualification": 13,
+      "scope": "disclosure permission with recipient safeguards",
+      "missing": {
+        "bge": [
+          13
+        ],
+        "calibrated_plain": [],
+        "calibrated_graph": []
+      }
+    },
+    {
+      "document": 33,
+      "question": "nda-7",
+      "rule": 35,
+      "qualification": 37,
+      "scope": "disclosure permission with the necessary purpose limit",
+      "missing": {
+        "bge": [
+          37
+        ],
+        "calibrated_plain": [],
+        "calibrated_graph": []
+      }
+    },
+    {
+      "document": 37,
+      "question": "nda-20",
+      "rule": 93,
+      "qualification": 97,
+      "scope": "return or destruction with retention for law or audit",
+      "missing": {
+        "bge": [
+          97
+        ],
+        "calibrated_plain": [],
+        "calibrated_graph": []
+      }
+    },
+    {
+      "document": 64,
+      "question": "nda-20",
+      "rule": 56,
+      "qualification": 58,
+      "scope": "return with work-product and required retention exception",
+      "missing": {
+        "bge": [
+          56,
+          58
+        ],
+        "calibrated_plain": [],
+        "calibrated_graph": []
+      }
+    },
+    {
+      "document": 547,
+      "question": "nda-20",
+      "rule": 33,
+      "qualification": 35,
+      "scope": "return or destruction with automated backup exception",
+      "missing": {
+        "bge": [
+          35
+        ],
+        "calibrated_plain": [],
+        "calibrated_graph": []
+      }
+    },
+    {
+      "document": 590,
+      "question": "nda-20",
+      "rule": 85,
+      "qualification": 86,
+      "scope": "return or destruction with one counsel copy exception",
+      "missing": {
+        "bge": [
+          86
+        ],
+        "calibrated_plain": [],
+        "calibrated_graph": []
+      }
+    }
+  ]
+}

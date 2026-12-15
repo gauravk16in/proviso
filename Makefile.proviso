@@ -1,0 +1,37 @@
+.DEFAULT_GOAL := eval
+PYTHON ?= python3
+PROVISO_MAKE := $(abspath $(lastword $(MAKEFILE_LIST)))
+PROVISO_DIR := $(dir $(PROVISO_MAKE))
+export PROVISO_LIVE := $(LIVE)
+export PROVISO_FREE_TIER_CONFIRMED := $(FREE_TIER_CONFIRMED)
+export PROVISO_MAX_CALLS := $(MAX_CALLS)
+
+.PHONY: eval eval-saved eval-sample-live eval-diagnostic-live demo check-graph
+eval:
+	$(PYTHON) "$(PROVISO_DIR)tools/proviso_eval.py" --root "$(CURDIR)" offline
+eval-saved:
+	$(PYTHON) "$(PROVISO_DIR)tools/proviso_eval.py" --root "$(CURDIR)" offline --require-sample
+eval-sample-live:
+	$(PYTHON) "$(PROVISO_DIR)tools/proviso_eval.py" --root "$(CURDIR)" sample
+eval-diagnostic-live:
+	$(PYTHON) "$(PROVISO_DIR)tools/proviso_eval.py" --root "$(CURDIR)" diagnostic
+demo:
+	cd "$(PROVISO_DIR)" && $(PYTHON) -m proviso_app --demo
+check-graph:
+	$(PYTHON) "$(PROVISO_DIR)tools/check_graph.py" --root "$(CURDIR)"
+
+.PHONY: run test eval-product smoke
+run:
+	$(PYTHON) -m proviso_app
+test:
+	$(PYTHON) -m pytest -q proviso_app/tests
+eval-product:
+	$(PYTHON) -u -m experiments.eval_decision_dev --limit-docs 5
+smoke:
+	PROVISO_DEFAULT_VIEW=review $(PYTHON) -m experiments.smoke_browser
+
+.PHONY: eval-dev eval-live-dev
+eval-dev:
+	$(PYTHON) -m experiments.study_retrieval dev --data data/contract-nli --run replay-dev
+eval-live-dev:
+	$(PYTHON) -m experiments.live_study --data data/contract-nli

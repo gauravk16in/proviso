@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Proviso — contract intelligence</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/what-if.css">
+  <script src="/static/app.js" defer></script>
+  <script src="/static/matter.js" defer></script>
+  <link rel="stylesheet" href="/static/matter.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 8h10l6 6v10H8z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M18 8v7h6M12 20h8M12 16h3" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="8" cy="8" r="3" fill="currentColor"/><circle cx="24" cy="24" r="3" fill="currentColor"/></svg><span>proviso<span class="brand-dot">.</span></span></div>
+    <nav aria-label="Workspace navigation"><a class="nav nav-ask" href="/">Ask</a><button class="nav active" id="nav-workspace">Workspace</button><button class="nav" id="nav-benchmark">Evaluation</button></nav>
+    <div class="connection"><span class="status-dot"></span><span id="api-status">Local workspace</span></div>
+  </header>
+  <main id="workspace">
+    <aside class="library" id="document-library">
+      <div class="library-head"><span class="eyebrow">LIBRARY</span><button class="small-icon" id="upload-button" aria-label="Upload a contract" title="Upload a contract">+</button><input id="upload-input" type="file" accept=".pdf,.txt,.md" hidden></div>
+      <input class="search" id="doc-search" placeholder="Find a contract…" aria-label="Search contracts">
+      <div class="library-label" id="library-count">Loading contracts…</div>
+      <div id="doc-list" class="doc-list"></div>
+      <div class="library-foot"><div class="eyebrow">LOCAL BY DESIGN</div><p>Documents stay on this machine until you explicitly request a Gemini answer.</p><span>PDF / TXT / MD · up to 5 MB</span></div>
+    </aside>
+    <section class="reading" id="contract-pane" aria-labelledby="doc-title">
+      <header class="pane-header"><div><div class="eyebrow" id="doc-source">CONTRACT</div><h1 id="doc-title">Choose a contract</h1><div id="doc-meta" class="muted"></div></div><button class="secondary compact" id="raw-toggle" disabled>Full text</button></header>
+      <div class="document-toolbar"><div class="retrieval-legend"><span class="legend-dot vector"></span>Baseline <span class="legend-dot graph"></span>Proviso <span class="legend-dot both"></span>Both</div><details id="what-if-documents" hidden><summary>Documents</summary></details><button id="return-review" class="citation" title="Return to the citation (Escape)" hidden>Back to review ↗</button><span id="reading-status">Indexed spans</span></div>
+      <div id="document-body" class="document-body"><div class="empty">Choose a document from your library.</div></div>
+    </section>
+    <section class="analysis-pane" id="analysis-pane">
+      <header class="pane-header analysis-head"><div><div class="eyebrow">EVIDENCE WORKBENCH</div><h1>Decision desk</h1><div class="muted">Know the conditions before you act.</div></div><span class="chip">LOCAL</span></header>
+      <div class="analysis-scroll">
+        <div class="desk-tabs" role="group" aria-label="Analysis mode"><button id="tab-decision" class="desk-tab active" aria-pressed="true">Clause review</button><button id="tab-what-if" class="desk-tab" aria-pressed="false">What-if</button><button id="tab-matter" class="desk-tab" aria-pressed="false">Matter review</button><button id="tab-research" class="desk-tab" aria-pressed="false">Research tools</button></div>
+        <div id="decision-desk">
+          <section class="section decision-form"><div class="section-head"><div><h2>What are you planning to do?</h2></div></div>
+            <label id="standard-label" hidden>Standard review question <select id="standard-question"><option value="">Choose a question</option></select></label>
+            <label for="action" class="sr-only">Describe your intended action</label><textarea id="action" rows="3" maxlength="1200" placeholder="I want to share technical information with a consultant."></textarea>
+            <div class="example-actions"><button class="example-action" data-action="I want to share technical information with a professional consultant.">Share with a consultant</button><button class="example-action" data-action="I want to disclose source code to a consultant without written consent.">Disclose source code</button><button class="example-action" data-action="I want to retain confidential information after termination.">Retain information</button></div>
+            <button id="inspect-action" class="primary full" disabled>Inspect action <span aria-hidden="true">↗</span></button><p class="fine">Inspect contract evidence locally.</p>
+          </section>
+          <section class="section decision-result"><div class="section-head"><div><h2 id="review-heading">Clauses to review</h2></div><span id="assessment-state" class="chip">Not assessed</span></div><div id="decision-output" aria-live="polite"><div class="decision-empty"><span class="decision-icon">↳</span><div><strong>Evidence first.</strong><p>Inspect an action to find the clauses, conditions and exceptions that could change the answer.</p></div></div></div><button class="primary full" id="assess-action" disabled>Assess with Gemini <span aria-hidden="true">↗</span></button><p id="assessment-note" class="fine">Gemini is disabled. Local evidence exploration remains available.</p></section>
+          <section class="section"><div class="section-head"><div><span class="eyebrow">03 / DEPENDENCIES</span><h2>Follow the evidence</h2></div><span class="chip" id="decision-path-count">—</span></div><div id="decision-paths" class="decision-paths"><p class="muted">Connected clauses will appear here.</p></div><div id="decision-trace-meta" class="fine"></div></section>
+          <section class="section"><div class="section-head"><div><span class="eyebrow">04 / SOURCES</span><h2>Retrieved source clauses</h2></div><span class="chip" id="decision-evidence-count">—</span></div><div id="decision-sources" class="result-list"><p class="muted">No evidence selected.</p></div><details class="comparison-details"><summary>Compare with baseline retrieval</summary><div id="decision-comparison" class="fine">No comparison yet.</div></details></section>
+          <section class="section decision-intel"><div class="section-head"><div><span class="eyebrow">CONTRACT INTELLIGENCE</span><h2>What this contract contains</h2></div><span id="intel-total" class="chip">—</span></div><div id="intel-roles" class="role-grid"><p class="muted">Choose a contract to inspect its clauses.</p></div><div id="intel-clauses" class="intel-clauses" hidden></div><p class="fine">Textual candidates, not verified legal conclusions. Select a category to jump to the source.</p></section>
+          <footer>Research prototype · Contract text only, not legal advice. Verify every condition independently.</footer>
+        </div>
+        <div id="what-if-desk" hidden>
+          <section class="simulator" aria-labelledby="what-if-title">
+            <header class="sim-intro">
+              <span class="sim-scope">Illustrative NDA</span>
+              <h2 id="what-if-title">Disclose to an external consultant</h2>
+            </header>
+            <div id="what-if-unavailable" class="sim-unavailable" hidden>
+              <p>The What-if simulator uses the illustrative consultant NDA.</p>
+              <button class="secondary" id="what-if-open" type="button">Open the illustrative NDA</button>
+            </div>
+            <div id="what-if-form" hidden>
+              <fieldset class="what-if-facts" id="what-if-facts">
+                <legend>Circumstances</legend>
+                <div id="what-if-facts-grid" class="sim-facts-grid"></div>
+              </fieldset>
+              <section class="sim-outcome" aria-labelledby="sim-outcome-label">
+                <h3 id="sim-outcome-label" class="sim-section-label">Contract outcome</h3>
+                <div id="what-if-summary" role="status" aria-live="polite" aria-atomic="true"></div>
+                <p id="what-if-error" class="simulator-error" role="alert" hidden></p>
+              </section>
+              <div class="receipt-actions" aria-label="Decision receipt">
+                <button type="button" class="secondary compact" id="receipt-export" disabled>Export receipt</button>
+                <button type="button" class="secondary compact" id="receipt-replay">Replay receipt</button>
+                <input type="file" id="receipt-file" accept=".json,application/json" hidden>
+                <p class="fine" id="receipt-status" role="status"></p>
+              </div>
+              <div id="what-if-conditions"></div>
+              <section class="team-policy" aria-labelledby="policy-title">
+                <div class="policy-header">
+                  <div><h3 id="policy-title">Team policy</h3><p>Internal review guidance</p></div>
+                  <button class="secondary compact" id="playbook-edit" type="button">Edit playbook</button>
+                </div>
+                <div id="policy-result" aria-live="polite"></div>
+                <p class="fine" id="playbook-notice" role="status"></p>
+              </section>
+              <details class="sim-evidence" id="what-if-evidence">
+                <summary>Scope and technical evidence</summary>
+                <div id="what-if-evidence-body"></div>
+                <div class="sim-tools">
+                  <button type="button" class="secondary compact" id="sim-research">Research tools</button>
+                  <button type="button" class="secondary compact" id="sim-evaluation">Evaluation</button>
+                </div>
+              </details>
+            </div>
+          </section>
+          <dialog class="playbook-dialog" id="playbook-dialog" aria-labelledby="playbook-editor-title">
+            <form id="playbook-editor">
+              <div class="playbook-editor-header">
+                <h2 id="playbook-editor-title">Edit NDA playbook</h2>
+                <p>Choose how your team handles each situation. These preferences are internal guidance.</p>
+              </div>
+              <p id="playbook-editor-error" class="simulator-error" role="alert" hidden></p>
+              <div id="playbook-rules"></div>
+              <div class="playbook-editor-actions">
+                <button type="button" class="secondary" id="playbook-cancel">Cancel</button>
+                <button type="submit" class="primary" id="playbook-save" disabled>Save playbook</button>
+              </div>
+            </form>
+          </dialog>
+        </div>
+        <div id="matter-desk" hidden>
+          <section class="simulator matter-workspace" aria-labelledby="matter-title">
+            <header class="sim-intro">
+              <span class="sim-scope">Illustrative matters</span>
+              <h2 id="matter-title">Matter review</h2>
+            </header>
+            <div class="matter-tabs" role="group" aria-label="Matter review view">
+              <button type="button" id="matter-tab-versions" class="secondary compact" aria-pressed="true">Versions</button>
+              <button type="button" id="matter-tab-feedback" class="secondary compact" aria-pressed="false">Reviewer notes</button>
+              <button type="button" id="matter-tab-conflict" class="secondary compact" aria-pressed="false">Conflicts</button>
+            </div>
+            <div id="versions-view">
+              <div id="version-overview"></div>
+              <section class="matter-impact" aria-labelledby="matter-impact-title">
+                <h3 id="matter-impact-title">Decision impact</h3>
+                <div id="version-impact-list"></div>
+                <button type="button" id="check-old-receipt" class="secondary compact">Check a prior receipt</button>
+                <input type="file" id="version-receipt-file" accept=".json,application/json" hidden>
+                <div id="version-receipt-result" aria-live="polite"></div>
+              </section>
+              <div id="version-changes"></div>
+            </div>
+            <div id="feedback-view" hidden>
+              <h3>Reviewer notes</h3>
+              <p>Save a local note on the exact clause you reviewed. Suggestions appear alongside the original wording.</p>
+              <label class="matter-consent"><input type="checkbox" id="feedback-opt-in"> Save reviewer notes on this device</label>
+              <label class="matter-field" for="feedback-document">Document revision</label>
+              <select id="feedback-document"></select>
+              <label class="matter-field" for="feedback-passage">Source passage</label>
+              <select id="feedback-passage"></select>
+              <div id="feedback-exact"></div>
+              <form id="feedback-form">
+                <label class="matter-field" for="feedback-disposition">Reviewer disposition</label>
+                <select id="feedback-disposition">
+                  <option value="accept">Accept</option>
+                  <option value="correct">Suggest correction</option>
+                  <option value="reject">Reject</option>
+                </select>
+                <label class="matter-field" for="feedback-note">Reviewer note</label>
+                <textarea id="feedback-note" rows="3" maxlength="320"></textarea>
+                <div class="sim-tools">
+                  <button type="submit" id="feedback-save" class="primary compact" disabled>Save note</button>
+                  <button type="button" id="feedback-remove" class="secondary compact" hidden>Remove note</button>
+                </div>
+              </form>
+              <p id="feedback-message" role="status"></p>
+              <div id="feedback-saved"></div>
+            </div>
+            <div id="conflict-view" hidden>
+              <h3>Deletion and retention</h3>
+              <p>Project Atlas · Illustrative schedules</p>
+              <form id="conflict-form">
+                <fieldset class="conflict-fieldset">
+                  <legend>Choose two schedules</legend>
+                  <label class="matter-field" for="conflict-deletion">Deletion schedule</label>
+                  <select id="conflict-deletion" required></select>
+                  <label class="matter-field" for="conflict-retention">Retention schedule</label>
+                  <select id="conflict-retention" required></select>
+                </fieldset>
+                <fieldset class="conflict-fieldset">
+                  <legend>Confirm applicability</legend>
+                  <div id="conflict-questions"></div>
+                  <div class="conflict-dates">
+                    <div>
+                      <label class="matter-field" for="conflict-termination-on">Common termination date</label>
+                      <input id="conflict-termination-on" type="date">
+                    </div>
+                    <div>
+                      <label class="matter-field" for="conflict-planned-on">Planned deletion date (optional)</label>
+                      <input id="conflict-planned-on" type="date">
+                    </div>
+                  </div>
+                </fieldset>
+                <button type="submit" id="inspect-conflict" class="primary">Compare schedules</button>
+              </form>
+              <div id="conflict-summary" aria-live="polite"></div>
+              <div id="conflict-evidence"></div>
+            </div>
+            <p class="simulator-error" id="matter-error" role="alert" hidden></p>
+          </section>
+        </div>
+        <div id="research-desk" hidden>
+        <section class="question-block">
+          <label for="question" class="field-label">Statement to verify</label>
+          <textarea id="question" rows="3" maxlength="1200" placeholder="The receiving party may disclose confidential information to employees."></textarea>
+          <label for="preset" class="sr-only">Choose a benchmark hypothesis</label><select id="preset"><option value="">Use a ContractNLI statement…</option></select>
+          <div class="mode-row"><div><label for="mode" class="field-label">Retrieval strategy</label><select id="mode"><option value="frozen">Frozen · subclauses</option><option value="explore">Explore · all legal links</option></select></div><button class="primary" id="trace-button" disabled>Trace evidence <span aria-hidden="true">↗</span></button></div>
+          <p class="fine" id="mode-note">Frozen ranking: two seeds, one hop, alpha 0.75. Workspace preview uses up to five spans, not the benchmark's token cap.</p>
+
+        </section>
+        <section class="section graph-section">
+          <div class="section-head"><div><span class="eyebrow">01 / GRAPH</span><h2>Evidence relationships</h2></div><span class="chip" id="edge-count">—</span></div>
+          <div class="graph-stage" id="graph-stage"><div class="empty">Trace a statement to discover its connected evidence.</div></div>
+          <div id="edge-list" class="edge-list"></div>
+          <div id="trace-meta" class="fine"></div>
+        </section>
+        <section class="section">
+          <div class="section-head"><div><span class="eyebrow">02 / RETRIEVAL</span><h2>Compare evidence</h2></div><span id="diff-chip" class="chip">—</span></div>
+          <div class="compare"><div><div class="compare-title"><span class="legend-dot vector"></span>Baseline RAG</div><div id="vector-list" class="result-list"><p class="muted">No trace yet.</p></div></div><div><div class="compare-title"><span class="legend-dot graph"></span>Proviso</div><div id="proviso-list" class="result-list"><p class="muted">No trace yet.</p></div></div></div>
+        </section>
+        <section class="section answer-section">
+          <div class="section-head"><div><span class="eyebrow">03 / REASONING</span><h2>Compare answers</h2></div><button class="secondary compact" id="answer-button" disabled>Generate both</button></div>
+          <div id="answer-note" class="fine">Gemini is disabled by default. Tracing uses no Gemini API quota.</div>
+          <div id="answer-results" class="compare answer-results"></div>
+        </section>
+        <footer>Research prototype · Not legal advice. Verify source clauses independently.</footer>
+        </div>
+      </div>
+      <div class="work-status"><div id="error" role="alert" hidden></div><div id="busy" class="busy" role="status" hidden></div></div>
+    </section>
+  </main>
+  <main id="evaluation" hidden><section class="evaluation-inner"><div class="eyebrow">PROVISO RESEARCH</div><h1>Evaluation</h1><p class="muted">The grouped holdout measures evidence retrieval. Archived official-test and answer reports appear here when available.</p><button class="secondary compact" id="refresh-benchmark">Refresh reports</button><div id="benchmark-content"></div></section></main>
+</body>
+</html>

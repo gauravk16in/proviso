@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fcfcfb">
+  <title>Private matters · Proviso</title>
+  <link rel="stylesheet" href="/static/ask.css">
+  <link rel="stylesheet" href="/static/contracts.css">
+  <script type="module" src="/static/contracts.js"></script>
+</head>
+<body>
+  <header class="ask-top">
+    <div class="ask-top-inner">
+      <a class="ask-brand" href="/" aria-label="Proviso Ask home">proviso<span>.</span></a>
+      <nav aria-label="Workspace">
+        <a class="ask-light" href="/">Ask</a>
+        <button type="button" id="pilot-sign-out" class="ask-light" hidden>Sign out</button>
+      </nav>
+    </div>
+  </header>
+  <main class="contract-workspace">
+    <aside aria-labelledby="matters-title" class="contract-sidebar">
+      <h1 id="matters-title">Private matters</h1>
+      <p class="contract-note" id="matter-account">Matters are saved on this machine and accessed from this browser profile.</p>
+      <form id="pilot-sign-in" class="contract-form" hidden>
+        <label for="pilot-username">Pilot username</label>
+        <input id="pilot-username" name="username" autocomplete="username" required maxlength="40">
+        <label for="pilot-password">Password</label>
+        <input id="pilot-password" type="password" name="password" autocomplete="current-password" required maxlength="128">
+        <button class="contract-primary" type="submit">Sign in</button>
+      </form>
+      <form id="new-matter" class="contract-form">
+        <label for="matter-name">Matter name</label>
+        <input id="matter-name" name="name" required maxlength="100" placeholder="Vendor NDA">
+        <button class="contract-primary" type="submit" disabled>Create matter</button>
+      </form>
+      <nav id="matters" aria-label="Your matters"></nav>
+    </aside>
+    <section class="contract-content" aria-labelledby="matter-title">
+      <h2 id="matter-title">Documents</h2>
+      <p id="empty-matter" class="contract-note">Create or select a matter to open its documents.</p>
+      <form id="upload-form" class="contract-form contract-upload" hidden>
+        <label for="revision-target">Save as</label>
+        <select id="revision-target"><option value="">New document</option></select>
+        <label for="contract-file">Contract file</label>
+        <input type="file" id="contract-file" required accept=".pdf,.txt,.md" aria-describedby="upload-formats">
+        <p class="contract-note" id="upload-formats">Text-based PDF, TXT or Markdown, up to 5 MB. Files stay on this machine.</p>
+        <button class="contract-primary" type="submit">Upload document</button>
+      </form>
+      <p id="contract-status" class="contract-status" role="status"></p>
+      <div id="documents" class="contract-documents"></div>
+      <section id="matter-reviewers" class="contract-passages" aria-labelledby="matter-reviewers-title" hidden>
+        <h3 id="matter-reviewers-title">Matter reviewers</h3>
+        <form id="add-reviewer" class="contract-form">
+          <label for="reviewer-username">Reviewer's pilot username</label>
+          <input id="reviewer-username" name="username" required maxlength="40">
+          <button class="contract-primary" type="submit">Grant reviewer access</button>
+        </form>
+        <ul id="reviewer-list"></ul>
+      </section>
+      <section id="saved-reviews" class="contract-passages" aria-labelledby="saved-reviews-title" hidden>
+        <h3 id="saved-reviews-title">Saved reviews</h3>
+        <ul id="saved-review-list"></ul>
+      </section>
+      <section id="passages" class="contract-passages" hidden aria-labelledby="passages-title">
+        <div class="contract-section-heading">
+          <h3 id="passages-title"></h3>
+          <div class="contract-document-actions">
+            <a class="ask-light" id="ask-document">Ask about this revision</a>
+            <a class="ask-light" id="original-file">Download original</a>
+            <button type="button" class="ask-light" id="delete-document" hidden>Delete document</button>
+          </div>
+        </div>
+        <div id="page-passages"></div>
+      </section>
+    </section>
+  </main>
+  <dialog id="delete-confirmation" class="contract-confirm" aria-labelledby="delete-title">
+    <h2 id="delete-title">Delete this document?</h2>
+    <p>This removes every revision and saved reviews that cite this document. Downloaded reports and backup copies are separate files.</p>
+    <form id="delete-document-form">
+      <button type="button" class="ask-light" id="cancel-delete">Cancel</button>
+      <button type="submit" class="contract-primary">Delete all revisions</button>
+    </form>
+  </dialog>
+  <dialog id="contract-reader" class="ask-reader" aria-labelledby="contract-source-title">
+    <header class="ask-reader-head">
+      <button type="button" id="contract-reader-close" class="ask-light">← Back to document</button>
+      <p class="ask-kicker">Contract source</p>
+      <h2 id="contract-source-title"></h2>
+      <p id="contract-source-meta" class="contract-note"></p>
+    </header>
+    <div id="contract-source-body" class="ask-source-body"></div>
+  </dialog>
+</body>
+</html>

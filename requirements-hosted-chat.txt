@@ -1,0 +1,2 @@
+-r proviso_app/requirements.txt
+httpx>=0.28,<1

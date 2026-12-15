@@ -1,0 +1,346 @@
+{
+  "scope": "Previously inspected role audit, regression replay only",
+  "counts": {
+    "baseline": {
+      "governing": 20,
+      "qualifier": 17,
+      "both": 17
+    },
+    "candidate": {
+      "governing": 21,
+      "qualifier": 19,
+      "both": 19
+    }
+  },
+  "rows": [
+    {
+      "document": 585,
+      "hypothesis": "nda-5",
+      "baseline": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      }
+    },
+    {
+      "document": 127,
+      "hypothesis": "nda-5",
+      "baseline": {
+        "governing_missing": [
+          24
+        ],
+        "qualifier_missing": [
+          21
+        ]
+      },
+      "candidate": {
+        "governing_missing": [
+          24
+        ],
+        "qualifier_missing": [
+          21
+        ]
+      }
+    },
+    {
+      "document": 26,
+      "hypothesis": "nda-5",
+      "baseline": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      }
+    },
+    {
+      "document": 521,
+      "hypothesis": "nda-5",
+      "baseline": {
+        "governing_missing": [],
+        "qualifier_missing": [
+          25,
+          26
+        ]
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": [
+          25,
+          26
+        ]
+      }
+    },
+    {
+      "document": 523,
+      "hypothesis": "nda-5",
+      "baseline": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      }
+    },
+    {
+      "document": 218,
+      "hypothesis": "nda-5",
+      "baseline": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      }
+    },
+    {
+      "document": 564,
+      "hypothesis": "nda-7",
+      "baseline": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      }
+    },
+    {
+      "document": 53,
+      "hypothesis": "nda-7",
+      "baseline": {
+        "governing_missing": [
+          42
+        ],
+        "qualifier_missing": [
+          43
+        ]
+      },
+      "candidate": {
+        "governing_missing": [
+          42
+        ],
+        "qualifier_missing": [
+          43
+        ]
+      }
+    },
+    {
+      "document": 21,
+      "hypothesis": "nda-7",
+      "baseline": {
+        "governing_missing": [],
+        "qualifier_missing": [
+          16
+        ]
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      }
+    },
+    {
+      "document": 57,
+      "hypothesis": "nda-7",
+      "baseline": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      }
+    },
+    {
+      "document": 558,
+      "hypothesis": "nda-7",
+      "baseline": {
+        "governing_missing": [],
+        "qualifier_missing": [
+          5
+        ]
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": [
+          5
+        ]
+      }
+    },
+    {
+      "document": 60,
+      "hypothesis": "nda-7",
+      "baseline": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      }
+    },
+    {
+      "document": 493,
+      "hypothesis": "nda-8",
+      "baseline": {
+        "governing_missing": [
+          17,
+          18
+        ],
+        "qualifier_missing": [
+          19
+        ]
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      }
+    },
+    {
+      "document": 546,
+      "hypothesis": "nda-8",
+      "baseline": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      }
+    },
+    {
+      "document": 42,
+      "hypothesis": "nda-8",
+      "baseline": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      }
+    },
+    {
+      "document": 537,
+      "hypothesis": "nda-8",
+      "baseline": {
+        "governing_missing": [
+          82
+        ],
+        "qualifier_missing": [
+          81
+        ]
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      }
+    },
+    {
+      "document": 53,
+      "hypothesis": "nda-8",
+      "baseline": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      }
+    },
+    {
+      "document": 498,
+      "hypothesis": "nda-8",
+      "baseline": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      },
+      "candidate": {
+        "governing_missing": [
+          32
+        ],
+        "qualifier_missing": [
+          36
+        ]
+      }
+    },
+    {
+      "document": 58,
+      "hypothesis": "nda-20",
+      "baseline": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      }
+    },
+    {
+      "document": 546,
+      "hypothesis": "nda-20",
+      "baseline": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      }
+    },
+    {
+      "document": 23,
+      "hypothesis": "nda-20",
+      "baseline": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      }
+    },
+    {
+      "document": 611,
+      "hypothesis": "nda-20",
+      "baseline": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      }
+    },
+    {
+      "document": 65,
+      "hypothesis": "nda-20",
+      "baseline": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      }
+    },
+    {
+      "document": 99,
+      "hypothesis": "nda-20",
+      "baseline": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      },
+      "candidate": {
+        "governing_missing": [],
+        "qualifier_missing": []
+      }
+    }
+  ]
+}

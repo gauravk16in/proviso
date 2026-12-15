@@ -1,0 +1,8 @@
+{
+  "stage": "frozen on discovery before holdout",
+  "sparse_only": false,
+  "candidate": "calibrated_graph",
+  "control": "calibrated_plain",
+  "generic_family": "calibrated",
+  "promote": false
+}

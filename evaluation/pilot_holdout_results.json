@@ -1,0 +1,310 @@
+{
+  "cases": 12,
+  "positive": 11,
+  "negative": 1,
+  "counts": {
+    "candidate": {
+      "governing": 11,
+      "qualifiers": 10,
+      "both": 10,
+      "extraneous": 0,
+      "negative_abstentions": 1
+    },
+    "baseline": {
+      "governing": 7,
+      "qualifiers": 1,
+      "both": 1,
+      "extraneous": 0,
+      "negative_abstentions": 0
+    }
+  },
+  "rows": [
+    {
+      "id": "h01-recipients-clause",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      },
+      "baseline": {
+        "governing": true,
+        "qualifiers": false,
+        "both": false,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": [
+          "employees assigned to the audit and outside advisers bound"
+        ]
+      }
+    },
+    {
+      "id": "h02-recipients-representatives",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      },
+      "baseline": {
+        "governing": true,
+        "qualifiers": false,
+        "both": false,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": [
+          "employees, agents and professional accountants"
+        ]
+      }
+    },
+    {
+      "id": "h03-recipients-auditors",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      },
+      "baseline": {
+        "governing": true,
+        "qualifiers": false,
+        "both": false,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": [
+          "external auditors named in a signed confidentiality letter"
+        ]
+      }
+    },
+    {
+      "id": "h04-recipients-group",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      },
+      "baseline": {
+        "governing": true,
+        "qualifiers": false,
+        "both": false,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": [
+          "employees assigned to the finance and compliance teams"
+        ]
+      }
+    },
+    {
+      "id": "h05-recipients-letter",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      },
+      "baseline": {
+        "governing": true,
+        "qualifiers": false,
+        "both": false,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": [
+          "independent advisers under an agreement"
+        ]
+      }
+    },
+    {
+      "id": "h06-recipients-definition-format",
+      "candidate": {
+        "governing": true,
+        "qualifiers": false,
+        "both": false,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": [
+          "named engineers and counsel in the engagement letter"
+        ]
+      },
+      "baseline": {
+        "governing": true,
+        "qualifiers": false,
+        "both": false,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": [
+          "named engineers and counsel in the engagement letter"
+        ]
+      }
+    },
+    {
+      "id": "h07-notice-subpoena",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      },
+      "baseline": {
+        "governing": false,
+        "qualifiers": false,
+        "both": false,
+        "extraneous": [],
+        "abstained": true,
+        "missing_governing": [
+          "shall notify the discloser immediately"
+        ],
+        "missing_qualifiers": [
+          "ordered by subpoena",
+          "where legally permitted",
+          "seeking a protective order"
+        ]
+      }
+    },
+    {
+      "id": "h08-notice-regulation",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      },
+      "baseline": {
+        "governing": false,
+        "qualifiers": false,
+        "both": false,
+        "extraneous": [],
+        "abstained": true,
+        "missing_governing": [
+          "prompt written notice"
+        ],
+        "missing_qualifiers": [
+          "required by regulation",
+          "to the extent not prohibited"
+        ]
+      }
+    },
+    {
+      "id": "h09-notice-split",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      },
+      "baseline": {
+        "governing": false,
+        "qualifiers": false,
+        "both": false,
+        "extraneous": [],
+        "abstained": true,
+        "missing_governing": [
+          "shall notify the owner before complying"
+        ],
+        "missing_qualifiers": [
+          "court order requires disclosure",
+          "seek a protective order"
+        ]
+      }
+    },
+    {
+      "id": "h10-notice-address",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      },
+      "baseline": {
+        "governing": false,
+        "qualifiers": false,
+        "both": false,
+        "extraneous": [],
+        "abstained": true,
+        "missing_governing": [
+          "must give prompt notice"
+        ],
+        "missing_qualifiers": [
+          "governmental demand requires disclosure",
+          "only the minimum portion required"
+        ]
+      }
+    },
+    {
+      "id": "h11-notice-negative",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": true,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      },
+      "baseline": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      }
+    },
+    {
+      "id": "h12-retention-control",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      },
+      "baseline": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      }
+    }
+  ]
+}

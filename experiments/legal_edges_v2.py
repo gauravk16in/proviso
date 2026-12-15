@@ -1,7 +1,5 @@
-
 import re
 from collections import defaultdict
-
 
 LIST = re.compile(r"^\([a-zA-Z0-9]+\)\s*")
 
@@ -22,7 +20,6 @@ DEFINITION = re.compile(
     r'(?:shall\s+mean|means|refers\s+to|is\s+defined\s+as)\b',
     re.IGNORECASE
 )
-
 
 def extract_edges(spans):
 

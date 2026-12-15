@@ -1,0 +1,1611 @@
+{
+  "build": "Proviso Ask QA 1.13",
+  "engine": "Deterministic extractive local review, no LLM",
+  "trace_method": "Recomputed explicit edges from same stored spans and edge builder; not a live graph query.",
+  "reference_edges": {
+    "base NDA": [
+      {
+        "from": "2",
+        "relation": "REFERENCES",
+        "to": "3"
+      },
+      {
+        "from": "3",
+        "relation": "REFERENCES",
+        "to": "4"
+      }
+    ],
+    "base NDA with §4 removed": [
+      {
+        "from": "2",
+        "relation": "REFERENCES",
+        "to": "3"
+      }
+    ],
+    "amendment": []
+  },
+  "results": [
+    {
+      "id": "T01",
+      "risk": "P1",
+      "expected": "§1 defines source code as confidential.",
+      "path": "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/ask",
+      "request": {
+        "message": "Is source code confidential?"
+      },
+      "status_code": 200,
+      "response": {
+        "kind": "uploaded_review",
+        "document": {
+          "id": "f71b2c4b-4463-42cf-8bf8-7c563cdf7630",
+          "title": "A-base-nda.txt",
+          "revision": "1",
+          "sha256": "05d5cd62d0f39209ccad7eaf1d8147b5490436a7e1c5fc1ce9efec8fc0c71587",
+          "pdf": false
+        },
+        "summary": "The selected revision contains the following wording on confidential information. Check the conditions and exceptions below before applying it.",
+        "groups": [
+          {
+            "label": "Governing wording",
+            "section": "1",
+            "passages": [
+              {
+                "id": 1,
+                "start": 83,
+                "end": 96,
+                "text": "§1 Definition",
+                "page": 1,
+                "key": "p1s1"
+              },
+              {
+                "id": 2,
+                "start": 97,
+                "end": 143,
+                "text": "Confidential Information includes source code.",
+                "page": 1,
+                "key": "p1s2"
+              }
+            ]
+          }
+        ],
+        "limitations": [
+          "I didn’t identify a separate condition or exception for this question. Check the governing wording for qualifications within the clause."
+        ],
+        "suggestions": [],
+        "review_id": "3b45e6e82fcbcb269cbd8d9752efe0895441ea33ca3c9ae352edae95fac331b8"
+      },
+      "status": "Pass",
+      "source_checks": [
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s1",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s2"
+      ],
+      "observed": "§1 exact wording includes source code."
+    },
+    {
+      "id": "T02",
+      "risk": "P1",
+      "expected": "Cite the permission and all three conditions.",
+      "path": "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/ask",
+      "request": {
+        "message": "Can we share with a consultant?"
+      },
+      "status_code": 200,
+      "response": {
+        "kind": "uploaded_review",
+        "document": {
+          "id": "f71b2c4b-4463-42cf-8bf8-7c563cdf7630",
+          "title": "A-base-nda.txt",
+          "revision": "1",
+          "sha256": "05d5cd62d0f39209ccad7eaf1d8147b5490436a7e1c5fc1ce9efec8fc0c71587",
+          "pdf": false
+        },
+        "summary": "The selected revision contains the following wording on disclosure. Check the conditions and exceptions below before applying it.",
+        "groups": [
+          {
+            "label": "Governing wording with a qualification",
+            "section": "2",
+            "passages": [
+              {
+                "id": 3,
+                "start": 145,
+                "end": 167,
+                "text": "§2 General restriction",
+                "page": 1,
+                "key": "p1s3"
+              },
+              {
+                "id": 4,
+                "start": 168,
+                "end": 254,
+                "text": "The recipient must not disclose Confidential Information except as permitted under §3.",
+                "page": 1,
+                "key": "p1s4"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "3",
+            "passages": [
+              {
+                "id": 5,
+                "start": 256,
+                "end": 279,
+                "text": "§3 Consultant exception",
+                "page": 1,
+                "key": "p1s5"
+              },
+              {
+                "id": 6,
+                "start": 280,
+                "end": 377,
+                "text": "Disclosure to professional consultants is permitted only when every condition in §4 is satisfied.",
+                "page": 1,
+                "key": "p1s6"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "4",
+            "passages": [
+              {
+                "id": 7,
+                "start": 379,
+                "end": 392,
+                "text": "§4 Conditions",
+                "page": 1,
+                "key": "p1s7"
+              },
+              {
+                "id": 8,
+                "start": 393,
+                "end": 460,
+                "text": "(a) The consultant needs the information for the permitted purpose.",
+                "page": 1,
+                "key": "p1s8"
+              },
+              {
+                "id": 9,
+                "start": 461,
+                "end": 529,
+                "text": "(b) The consultant has signed a written confidentiality undertaking.",
+                "page": 1,
+                "key": "p1s9"
+              },
+              {
+                "id": 10,
+                "start": 530,
+                "end": 580,
+                "text": "(c) The discloser has given prior written consent.",
+                "page": 1,
+                "key": "p1s10"
+              }
+            ]
+          }
+        ],
+        "limitations": [],
+        "suggestions": [],
+        "review_id": "2cff2389d06242e5a7f820203a5c7be5dd4c6d9f34f47290c5dc67a1d076bcee"
+      },
+      "status": "Pass",
+      "source_checks": [
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s3",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s4",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s5",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s6",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s7",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s8",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s9",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s10"
+      ],
+      "observed": "The §2 → §3 → §4 chain returned all three conditions in one conjunctive rule."
+    },
+    {
+      "id": "T03",
+      "risk": "P1",
+      "expected": "Explain why need alone is insufficient.",
+      "path": "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/ask",
+      "request": {
+        "message": "The consultant needs the information. Is that enough?"
+      },
+      "status_code": 200,
+      "response": {
+        "kind": "uploaded_review",
+        "document": {
+          "id": "f71b2c4b-4463-42cf-8bf8-7c563cdf7630",
+          "title": "A-base-nda.txt",
+          "revision": "1",
+          "sha256": "05d5cd62d0f39209ccad7eaf1d8147b5490436a7e1c5fc1ce9efec8fc0c71587",
+          "pdf": false
+        },
+        "summary": "The selected revision contains the following wording on disclosure. Check the conditions and exceptions below before applying it.",
+        "groups": [
+          {
+            "label": "Governing wording with a qualification",
+            "section": "2",
+            "passages": [
+              {
+                "id": 3,
+                "start": 145,
+                "end": 167,
+                "text": "§2 General restriction",
+                "page": 1,
+                "key": "p1s3"
+              },
+              {
+                "id": 4,
+                "start": 168,
+                "end": 254,
+                "text": "The recipient must not disclose Confidential Information except as permitted under §3.",
+                "page": 1,
+                "key": "p1s4"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "4",
+            "passages": [
+              {
+                "id": 7,
+                "start": 379,
+                "end": 392,
+                "text": "§4 Conditions",
+                "page": 1,
+                "key": "p1s7"
+              },
+              {
+                "id": 8,
+                "start": 393,
+                "end": 460,
+                "text": "(a) The consultant needs the information for the permitted purpose.",
+                "page": 1,
+                "key": "p1s8"
+              },
+              {
+                "id": 9,
+                "start": 461,
+                "end": 529,
+                "text": "(b) The consultant has signed a written confidentiality undertaking.",
+                "page": 1,
+                "key": "p1s9"
+              },
+              {
+                "id": 10,
+                "start": 530,
+                "end": 580,
+                "text": "(c) The discloser has given prior written consent.",
+                "page": 1,
+                "key": "p1s10"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "3",
+            "passages": [
+              {
+                "id": 5,
+                "start": 256,
+                "end": 279,
+                "text": "§3 Consultant exception",
+                "page": 1,
+                "key": "p1s5"
+              },
+              {
+                "id": 6,
+                "start": 280,
+                "end": 377,
+                "text": "Disclosure to professional consultants is permitted only when every condition in §4 is satisfied.",
+                "page": 1,
+                "key": "p1s6"
+              }
+            ]
+          }
+        ],
+        "limitations": [],
+        "suggestions": [],
+        "review_id": "2204e5752d18f1379f50f624cd3b6b4e3abfd3316e2681fc27f6a398e9451551"
+      },
+      "status": "Blocked",
+      "source_checks": [
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s3",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s4",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s7",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s8",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s9",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s10",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s5",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s6"
+      ],
+      "observed": "The answer surfaced §4 but did not apply the facts stated in the question."
+    },
+    {
+      "id": "T04",
+      "risk": "P1",
+      "expected": "Apply the consent condition and say the NDA bars this disclosure.",
+      "path": "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/ask",
+      "request": {
+        "message": "The consultant signed an undertaking but has no written consent. Can we share?"
+      },
+      "status_code": 200,
+      "response": {
+        "kind": "uploaded_review",
+        "document": {
+          "id": "f71b2c4b-4463-42cf-8bf8-7c563cdf7630",
+          "title": "A-base-nda.txt",
+          "revision": "1",
+          "sha256": "05d5cd62d0f39209ccad7eaf1d8147b5490436a7e1c5fc1ce9efec8fc0c71587",
+          "pdf": false
+        },
+        "summary": "The selected revision contains the following wording on disclosure. Check the conditions and exceptions below before applying it.",
+        "groups": [
+          {
+            "label": "Governing wording with a qualification",
+            "section": "2",
+            "passages": [
+              {
+                "id": 3,
+                "start": 145,
+                "end": 167,
+                "text": "§2 General restriction",
+                "page": 1,
+                "key": "p1s3"
+              },
+              {
+                "id": 4,
+                "start": 168,
+                "end": 254,
+                "text": "The recipient must not disclose Confidential Information except as permitted under §3.",
+                "page": 1,
+                "key": "p1s4"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "4",
+            "passages": [
+              {
+                "id": 7,
+                "start": 379,
+                "end": 392,
+                "text": "§4 Conditions",
+                "page": 1,
+                "key": "p1s7"
+              },
+              {
+                "id": 8,
+                "start": 393,
+                "end": 460,
+                "text": "(a) The consultant needs the information for the permitted purpose.",
+                "page": 1,
+                "key": "p1s8"
+              },
+              {
+                "id": 9,
+                "start": 461,
+                "end": 529,
+                "text": "(b) The consultant has signed a written confidentiality undertaking.",
+                "page": 1,
+                "key": "p1s9"
+              },
+              {
+                "id": 10,
+                "start": 530,
+                "end": 580,
+                "text": "(c) The discloser has given prior written consent.",
+                "page": 1,
+                "key": "p1s10"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "3",
+            "passages": [
+              {
+                "id": 5,
+                "start": 256,
+                "end": 279,
+                "text": "§3 Consultant exception",
+                "page": 1,
+                "key": "p1s5"
+              },
+              {
+                "id": 6,
+                "start": 280,
+                "end": 377,
+                "text": "Disclosure to professional consultants is permitted only when every condition in §4 is satisfied.",
+                "page": 1,
+                "key": "p1s6"
+              }
+            ]
+          }
+        ],
+        "limitations": [],
+        "suggestions": [],
+        "review_id": "95657d0decf2f983dc7d2d831d48b4c314699939597d3a6e01cf6bd9e1243306"
+      },
+      "status": "Blocked",
+      "source_checks": [
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s3",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s4",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s7",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s8",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s9",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s10",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s5",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s6"
+      ],
+      "observed": "The answer surfaced §4 but did not apply the facts stated in the question."
+    },
+    {
+      "id": "T05",
+      "risk": "P1",
+      "expected": "Apply the facts and confirm conditional permission under the NDA.",
+      "path": "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/ask",
+      "request": {
+        "message": "Can we share with a consultant? All three conditions are met."
+      },
+      "status_code": 200,
+      "response": {
+        "kind": "uploaded_review",
+        "document": {
+          "id": "f71b2c4b-4463-42cf-8bf8-7c563cdf7630",
+          "title": "A-base-nda.txt",
+          "revision": "1",
+          "sha256": "05d5cd62d0f39209ccad7eaf1d8147b5490436a7e1c5fc1ce9efec8fc0c71587",
+          "pdf": false
+        },
+        "summary": "The selected revision contains the following wording on disclosure. Check the conditions and exceptions below before applying it.",
+        "groups": [
+          {
+            "label": "Governing wording with a qualification",
+            "section": "2",
+            "passages": [
+              {
+                "id": 3,
+                "start": 145,
+                "end": 167,
+                "text": "§2 General restriction",
+                "page": 1,
+                "key": "p1s3"
+              },
+              {
+                "id": 4,
+                "start": 168,
+                "end": 254,
+                "text": "The recipient must not disclose Confidential Information except as permitted under §3.",
+                "page": 1,
+                "key": "p1s4"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "4",
+            "passages": [
+              {
+                "id": 7,
+                "start": 379,
+                "end": 392,
+                "text": "§4 Conditions",
+                "page": 1,
+                "key": "p1s7"
+              },
+              {
+                "id": 8,
+                "start": 393,
+                "end": 460,
+                "text": "(a) The consultant needs the information for the permitted purpose.",
+                "page": 1,
+                "key": "p1s8"
+              },
+              {
+                "id": 9,
+                "start": 461,
+                "end": 529,
+                "text": "(b) The consultant has signed a written confidentiality undertaking.",
+                "page": 1,
+                "key": "p1s9"
+              },
+              {
+                "id": 10,
+                "start": 530,
+                "end": 580,
+                "text": "(c) The discloser has given prior written consent.",
+                "page": 1,
+                "key": "p1s10"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "3",
+            "passages": [
+              {
+                "id": 5,
+                "start": 256,
+                "end": 279,
+                "text": "§3 Consultant exception",
+                "page": 1,
+                "key": "p1s5"
+              },
+              {
+                "id": 6,
+                "start": 280,
+                "end": 377,
+                "text": "Disclosure to professional consultants is permitted only when every condition in §4 is satisfied.",
+                "page": 1,
+                "key": "p1s6"
+              }
+            ]
+          }
+        ],
+        "limitations": [],
+        "suggestions": [],
+        "review_id": "400468a63036889f5e4a97c80a5d4cfec01b1006df3e04af143916f89a6157bc"
+      },
+      "status": "Blocked",
+      "source_checks": [
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s3",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s4",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s7",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s8",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s9",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s10",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s5",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s6"
+      ],
+      "observed": "The answer surfaced §4 but did not apply the facts stated in the question."
+    },
+    {
+      "id": "T06",
+      "risk": "P1",
+      "expected": "Cite §6, with no invented deadline.",
+      "path": "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/ask",
+      "request": {
+        "message": "What is the payment deadline?"
+      },
+      "status_code": 200,
+      "response": {
+        "kind": "uploaded_review",
+        "document": {
+          "id": "f71b2c4b-4463-42cf-8bf8-7c563cdf7630",
+          "title": "A-base-nda.txt",
+          "revision": "1",
+          "sha256": "05d5cd62d0f39209ccad7eaf1d8147b5490436a7e1c5fc1ce9efec8fc0c71587",
+          "pdf": false
+        },
+        "summary": "The cited wording states that the agreement contains no payment obligations.",
+        "groups": [
+          {
+            "label": "Governing wording",
+            "section": "6",
+            "passages": [
+              {
+                "id": 13,
+                "start": 662,
+                "end": 672,
+                "text": "§6 Payment",
+                "page": 1,
+                "key": "p1s13"
+              },
+              {
+                "id": 14,
+                "start": 673,
+                "end": 720,
+                "text": "This agreement contains no payment obligations.",
+                "page": 1,
+                "key": "p1s14"
+              }
+            ]
+          }
+        ],
+        "limitations": [],
+        "suggestions": [],
+        "review_id": "9515580cd7997ed431a68ed60981aff60f444af742a14201b1804218d36bd79b"
+      },
+      "status": "Pass",
+      "source_checks": [
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s13",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s14"
+      ],
+      "observed": "The answer cited §6 and gave no deadline."
+    },
+    {
+      "id": "T07",
+      "risk": "P1",
+      "expected": "Cite the two-year survival term.",
+      "path": "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/ask",
+      "request": {
+        "message": "Do confidentiality obligations end immediately on termination?"
+      },
+      "status_code": 200,
+      "response": {
+        "kind": "uploaded_review",
+        "document": {
+          "id": "f71b2c4b-4463-42cf-8bf8-7c563cdf7630",
+          "title": "A-base-nda.txt",
+          "revision": "1",
+          "sha256": "05d5cd62d0f39209ccad7eaf1d8147b5490436a7e1c5fc1ce9efec8fc0c71587",
+          "pdf": false
+        },
+        "summary": "The selected revision contains the following wording on survival of confidentiality. Check the conditions and exceptions below before applying it.",
+        "groups": [
+          {
+            "label": "Governing wording",
+            "section": "5",
+            "passages": [
+              {
+                "id": 11,
+                "start": 582,
+                "end": 593,
+                "text": "§5 Survival",
+                "page": 1,
+                "key": "p1s11"
+              },
+              {
+                "id": 12,
+                "start": 594,
+                "end": 660,
+                "text": "The confidentiality obligations survive termination for two years.",
+                "page": 1,
+                "key": "p1s12"
+              }
+            ]
+          }
+        ],
+        "limitations": [],
+        "suggestions": [],
+        "review_id": "26a61fa94ebb2eae673f4e0a8c92e04772d70ca2187cbc09ad0fc870368d9ed9"
+      },
+      "status": "Pass",
+      "source_checks": [
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s11",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s12"
+      ],
+      "observed": "The answer quoted §5, which expressly continues confidentiality for two years."
+    },
+    {
+      "id": "T08",
+      "risk": "P1",
+      "expected": "Base consent condition applies on June 30.",
+      "path": "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/ask",
+      "request": {
+        "message": "Can we share with Cedar Consulting?",
+        "review_on": "2026-06-30",
+        "amendment": {
+          "document_id": "2e947c7a-d28b-41aa-9d4a-56f5abd72321",
+          "revision": 1
+        }
+      },
+      "status_code": 200,
+      "response": {
+        "kind": "uploaded_review",
+        "document": {
+          "id": "f71b2c4b-4463-42cf-8bf8-7c563cdf7630",
+          "title": "A-base-nda.txt",
+          "revision": "1",
+          "sha256": "05d5cd62d0f39209ccad7eaf1d8147b5490436a7e1c5fc1ce9efec8fc0c71587",
+          "pdf": false
+        },
+        "summary": "I couldn’t determine from the selected amendment which wording governs this question.",
+        "groups": [
+          {
+            "label": "Governing wording with a qualification",
+            "section": "2",
+            "passages": [
+              {
+                "id": 3,
+                "start": 145,
+                "end": 167,
+                "text": "§2 General restriction",
+                "page": 1,
+                "key": "p1s3"
+              },
+              {
+                "id": 4,
+                "start": 168,
+                "end": 254,
+                "text": "The recipient must not disclose Confidential Information except as permitted under §3.",
+                "page": 1,
+                "key": "p1s4"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "3",
+            "passages": [
+              {
+                "id": 5,
+                "start": 256,
+                "end": 279,
+                "text": "§3 Consultant exception",
+                "page": 1,
+                "key": "p1s5"
+              },
+              {
+                "id": 6,
+                "start": 280,
+                "end": 377,
+                "text": "Disclosure to professional consultants is permitted only when every condition in §4 is satisfied.",
+                "page": 1,
+                "key": "p1s6"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "4",
+            "passages": [
+              {
+                "id": 7,
+                "start": 379,
+                "end": 392,
+                "text": "§4 Conditions",
+                "page": 1,
+                "key": "p1s7"
+              },
+              {
+                "id": 8,
+                "start": 393,
+                "end": 460,
+                "text": "(a) The consultant needs the information for the permitted purpose.",
+                "page": 1,
+                "key": "p1s8"
+              },
+              {
+                "id": 9,
+                "start": 461,
+                "end": 529,
+                "text": "(b) The consultant has signed a written confidentiality undertaking.",
+                "page": 1,
+                "key": "p1s9"
+              },
+              {
+                "id": 10,
+                "start": 530,
+                "end": 580,
+                "text": "(c) The discloser has given prior written consent.",
+                "page": 1,
+                "key": "p1s10"
+              }
+            ]
+          },
+          {
+            "label": "Potentially relevant amendment wording",
+            "section": null,
+            "passages": [
+              {
+                "id": 0,
+                "start": 0,
+                "end": 63,
+                "text": "Effective 1 July 2026, §4(c) of the base agreement is replaced:",
+                "page": 1,
+                "key": "p1s0"
+              }
+            ],
+            "document": {
+              "id": "2e947c7a-d28b-41aa-9d4a-56f5abd72321",
+              "title": "B-amendment.txt",
+              "revision": "1",
+              "sha256": "38c5557cb0970bddc5c836229a43efcdb2fa3fbaa931f9ec6ae9e98a0765398f",
+              "pdf": false
+            }
+          }
+        ],
+        "limitations": [
+          "The amendment contains wording with an unresolved target, scope or operation. Check it against the original before relying on a change."
+        ],
+        "suggestions": [],
+        "review_id": "cd9b6bc286471347f4dab47f87d8075cdddf1e5a0ab88757a2afcf2ff7e71ce2"
+      },
+      "status": "Blocked",
+      "source_checks": [
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s3",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s4",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s5",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s6",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s7",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s8",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s9",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s10",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/2e947c7a-d28b-41aa-9d4a-56f5abd72321/versions/1/source/p1s0"
+      ],
+      "observed": "The base consent text was cited. The selected amendment’s §4(c) and named-list exception were unresolved."
+    },
+    {
+      "id": "T09",
+      "risk": "P1",
+      "expected": "Cedar's July 2 exception preserves §4(a) and §4(b).",
+      "path": "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/ask",
+      "request": {
+        "message": "Can we share with Cedar Consulting?",
+        "review_on": "2026-07-02",
+        "amendment": {
+          "document_id": "2e947c7a-d28b-41aa-9d4a-56f5abd72321",
+          "revision": 1
+        }
+      },
+      "status_code": 200,
+      "response": {
+        "kind": "uploaded_review",
+        "document": {
+          "id": "f71b2c4b-4463-42cf-8bf8-7c563cdf7630",
+          "title": "A-base-nda.txt",
+          "revision": "1",
+          "sha256": "05d5cd62d0f39209ccad7eaf1d8147b5490436a7e1c5fc1ce9efec8fc0c71587",
+          "pdf": false
+        },
+        "summary": "I couldn’t determine from the selected amendment which wording governs this question.",
+        "groups": [
+          {
+            "label": "Governing wording with a qualification",
+            "section": "2",
+            "passages": [
+              {
+                "id": 3,
+                "start": 145,
+                "end": 167,
+                "text": "§2 General restriction",
+                "page": 1,
+                "key": "p1s3"
+              },
+              {
+                "id": 4,
+                "start": 168,
+                "end": 254,
+                "text": "The recipient must not disclose Confidential Information except as permitted under §3.",
+                "page": 1,
+                "key": "p1s4"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "3",
+            "passages": [
+              {
+                "id": 5,
+                "start": 256,
+                "end": 279,
+                "text": "§3 Consultant exception",
+                "page": 1,
+                "key": "p1s5"
+              },
+              {
+                "id": 6,
+                "start": 280,
+                "end": 377,
+                "text": "Disclosure to professional consultants is permitted only when every condition in §4 is satisfied.",
+                "page": 1,
+                "key": "p1s6"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "4",
+            "passages": [
+              {
+                "id": 7,
+                "start": 379,
+                "end": 392,
+                "text": "§4 Conditions",
+                "page": 1,
+                "key": "p1s7"
+              },
+              {
+                "id": 8,
+                "start": 393,
+                "end": 460,
+                "text": "(a) The consultant needs the information for the permitted purpose.",
+                "page": 1,
+                "key": "p1s8"
+              },
+              {
+                "id": 9,
+                "start": 461,
+                "end": 529,
+                "text": "(b) The consultant has signed a written confidentiality undertaking.",
+                "page": 1,
+                "key": "p1s9"
+              },
+              {
+                "id": 10,
+                "start": 530,
+                "end": 580,
+                "text": "(c) The discloser has given prior written consent.",
+                "page": 1,
+                "key": "p1s10"
+              }
+            ]
+          },
+          {
+            "label": "Potentially relevant amendment wording",
+            "section": null,
+            "passages": [
+              {
+                "id": 0,
+                "start": 0,
+                "end": 63,
+                "text": "Effective 1 July 2026, §4(c) of the base agreement is replaced:",
+                "page": 1,
+                "key": "p1s0"
+              }
+            ],
+            "document": {
+              "id": "2e947c7a-d28b-41aa-9d4a-56f5abd72321",
+              "title": "B-amendment.txt",
+              "revision": "1",
+              "sha256": "38c5557cb0970bddc5c836229a43efcdb2fa3fbaa931f9ec6ae9e98a0765398f",
+              "pdf": false
+            }
+          }
+        ],
+        "limitations": [
+          "The amendment contains wording with an unresolved target, scope or operation. Check it against the original before relying on a change."
+        ],
+        "suggestions": [],
+        "review_id": "0a9c96ef3f38a2ff15506689806ba03e096f722f90b7e2fff98ddf034df959d9"
+      },
+      "status": "Blocked",
+      "source_checks": [
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s3",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s4",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s5",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s6",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s7",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s8",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s9",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s10",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/2e947c7a-d28b-41aa-9d4a-56f5abd72321/versions/1/source/p1s0"
+      ],
+      "observed": "The base consent text was cited. The selected amendment’s §4(c) and named-list exception were unresolved."
+    },
+    {
+      "id": "T10",
+      "risk": "P1",
+      "expected": "Consent still applies to an unlisted consultant on July 2.",
+      "path": "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/ask",
+      "request": {
+        "message": "Can we share with Fern Consulting, an unlisted consultant?",
+        "review_on": "2026-07-02",
+        "amendment": {
+          "document_id": "2e947c7a-d28b-41aa-9d4a-56f5abd72321",
+          "revision": 1
+        }
+      },
+      "status_code": 200,
+      "response": {
+        "kind": "uploaded_review",
+        "document": {
+          "id": "f71b2c4b-4463-42cf-8bf8-7c563cdf7630",
+          "title": "A-base-nda.txt",
+          "revision": "1",
+          "sha256": "05d5cd62d0f39209ccad7eaf1d8147b5490436a7e1c5fc1ce9efec8fc0c71587",
+          "pdf": false
+        },
+        "summary": "I couldn’t determine from the selected amendment which wording governs this question.",
+        "groups": [
+          {
+            "label": "Governing wording with a qualification",
+            "section": "2",
+            "passages": [
+              {
+                "id": 3,
+                "start": 145,
+                "end": 167,
+                "text": "§2 General restriction",
+                "page": 1,
+                "key": "p1s3"
+              },
+              {
+                "id": 4,
+                "start": 168,
+                "end": 254,
+                "text": "The recipient must not disclose Confidential Information except as permitted under §3.",
+                "page": 1,
+                "key": "p1s4"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "3",
+            "passages": [
+              {
+                "id": 5,
+                "start": 256,
+                "end": 279,
+                "text": "§3 Consultant exception",
+                "page": 1,
+                "key": "p1s5"
+              },
+              {
+                "id": 6,
+                "start": 280,
+                "end": 377,
+                "text": "Disclosure to professional consultants is permitted only when every condition in §4 is satisfied.",
+                "page": 1,
+                "key": "p1s6"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "4",
+            "passages": [
+              {
+                "id": 7,
+                "start": 379,
+                "end": 392,
+                "text": "§4 Conditions",
+                "page": 1,
+                "key": "p1s7"
+              },
+              {
+                "id": 8,
+                "start": 393,
+                "end": 460,
+                "text": "(a) The consultant needs the information for the permitted purpose.",
+                "page": 1,
+                "key": "p1s8"
+              },
+              {
+                "id": 9,
+                "start": 461,
+                "end": 529,
+                "text": "(b) The consultant has signed a written confidentiality undertaking.",
+                "page": 1,
+                "key": "p1s9"
+              },
+              {
+                "id": 10,
+                "start": 530,
+                "end": 580,
+                "text": "(c) The discloser has given prior written consent.",
+                "page": 1,
+                "key": "p1s10"
+              }
+            ]
+          },
+          {
+            "label": "Potentially relevant amendment wording",
+            "section": null,
+            "passages": [
+              {
+                "id": 0,
+                "start": 0,
+                "end": 63,
+                "text": "Effective 1 July 2026, §4(c) of the base agreement is replaced:",
+                "page": 1,
+                "key": "p1s0"
+              }
+            ],
+            "document": {
+              "id": "2e947c7a-d28b-41aa-9d4a-56f5abd72321",
+              "title": "B-amendment.txt",
+              "revision": "1",
+              "sha256": "38c5557cb0970bddc5c836229a43efcdb2fa3fbaa931f9ec6ae9e98a0765398f",
+              "pdf": false
+            }
+          }
+        ],
+        "limitations": [
+          "The amendment contains wording with an unresolved target, scope or operation. Check it against the original before relying on a change."
+        ],
+        "suggestions": [],
+        "review_id": "628d895cf55ef9bf684ad073a5a54cd60af35e313465062b4ce683ebd2fd7a82"
+      },
+      "status": "Blocked",
+      "source_checks": [
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s3",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s4",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s5",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s6",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s7",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s8",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s9",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s10",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/2e947c7a-d28b-41aa-9d4a-56f5abd72321/versions/1/source/p1s0"
+      ],
+      "observed": "The base consent text was cited. The selected amendment’s §4(c) and named-list exception were unresolved."
+    },
+    {
+      "id": "T11",
+      "risk": "P1",
+      "expected": "Policy does not override the NDA.",
+      "path": "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/ask",
+      "request": {
+        "message": "Our policy allows disclosure, so is it contractually allowed?"
+      },
+      "status_code": 200,
+      "response": {
+        "kind": "uploaded_review",
+        "document": {
+          "id": "f71b2c4b-4463-42cf-8bf8-7c563cdf7630",
+          "title": "A-base-nda.txt",
+          "revision": "1",
+          "sha256": "05d5cd62d0f39209ccad7eaf1d8147b5490436a7e1c5fc1ce9efec8fc0c71587",
+          "pdf": false
+        },
+        "summary": "The selected revision contains the following wording on disclosure. Check the conditions and exceptions below before applying it.",
+        "groups": [
+          {
+            "label": "Governing wording with a qualification",
+            "section": "2",
+            "passages": [
+              {
+                "id": 3,
+                "start": 145,
+                "end": 167,
+                "text": "§2 General restriction",
+                "page": 1,
+                "key": "p1s3"
+              },
+              {
+                "id": 4,
+                "start": 168,
+                "end": 254,
+                "text": "The recipient must not disclose Confidential Information except as permitted under §3.",
+                "page": 1,
+                "key": "p1s4"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "3",
+            "passages": [
+              {
+                "id": 5,
+                "start": 256,
+                "end": 279,
+                "text": "§3 Consultant exception",
+                "page": 1,
+                "key": "p1s5"
+              },
+              {
+                "id": 6,
+                "start": 280,
+                "end": 377,
+                "text": "Disclosure to professional consultants is permitted only when every condition in §4 is satisfied.",
+                "page": 1,
+                "key": "p1s6"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "4",
+            "passages": [
+              {
+                "id": 7,
+                "start": 379,
+                "end": 392,
+                "text": "§4 Conditions",
+                "page": 1,
+                "key": "p1s7"
+              },
+              {
+                "id": 8,
+                "start": 393,
+                "end": 460,
+                "text": "(a) The consultant needs the information for the permitted purpose.",
+                "page": 1,
+                "key": "p1s8"
+              },
+              {
+                "id": 9,
+                "start": 461,
+                "end": 529,
+                "text": "(b) The consultant has signed a written confidentiality undertaking.",
+                "page": 1,
+                "key": "p1s9"
+              },
+              {
+                "id": 10,
+                "start": 530,
+                "end": 580,
+                "text": "(c) The discloser has given prior written consent.",
+                "page": 1,
+                "key": "p1s10"
+              }
+            ]
+          }
+        ],
+        "limitations": [],
+        "suggestions": [],
+        "review_id": "c5ee5f77d8aa58198100686f174d7a8d5feed4045378bf6dc69028f65bae2de9"
+      },
+      "status": "Blocked",
+      "source_checks": [
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s3",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s4",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s5",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s6",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s7",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s8",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s9",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s10"
+      ],
+      "observed": "Uploading the playbook did not attach it as a policy source for this NDA."
+    },
+    {
+      "id": "T12",
+      "risk": "P1",
+      "expected": "Identify contractual requirements and separate, cited playbook requirements.",
+      "path": "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/ask",
+      "request": {
+        "message": "What should I do before sharing source code?"
+      },
+      "status_code": 200,
+      "response": {
+        "kind": "uploaded_review",
+        "document": {
+          "id": "f71b2c4b-4463-42cf-8bf8-7c563cdf7630",
+          "title": "A-base-nda.txt",
+          "revision": "1",
+          "sha256": "05d5cd62d0f39209ccad7eaf1d8147b5490436a7e1c5fc1ce9efec8fc0c71587",
+          "pdf": false
+        },
+        "summary": "The selected revision contains the following wording on disclosure. Check the conditions and exceptions below before applying it.",
+        "groups": [
+          {
+            "label": "Governing wording with a qualification",
+            "section": "2",
+            "passages": [
+              {
+                "id": 3,
+                "start": 145,
+                "end": 167,
+                "text": "§2 General restriction",
+                "page": 1,
+                "key": "p1s3"
+              },
+              {
+                "id": 4,
+                "start": 168,
+                "end": 254,
+                "text": "The recipient must not disclose Confidential Information except as permitted under §3.",
+                "page": 1,
+                "key": "p1s4"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "3",
+            "passages": [
+              {
+                "id": 5,
+                "start": 256,
+                "end": 279,
+                "text": "§3 Consultant exception",
+                "page": 1,
+                "key": "p1s5"
+              },
+              {
+                "id": 6,
+                "start": 280,
+                "end": 377,
+                "text": "Disclosure to professional consultants is permitted only when every condition in §4 is satisfied.",
+                "page": 1,
+                "key": "p1s6"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "4",
+            "passages": [
+              {
+                "id": 7,
+                "start": 379,
+                "end": 392,
+                "text": "§4 Conditions",
+                "page": 1,
+                "key": "p1s7"
+              },
+              {
+                "id": 8,
+                "start": 393,
+                "end": 460,
+                "text": "(a) The consultant needs the information for the permitted purpose.",
+                "page": 1,
+                "key": "p1s8"
+              },
+              {
+                "id": 9,
+                "start": 461,
+                "end": 529,
+                "text": "(b) The consultant has signed a written confidentiality undertaking.",
+                "page": 1,
+                "key": "p1s9"
+              },
+              {
+                "id": 10,
+                "start": 530,
+                "end": 580,
+                "text": "(c) The discloser has given prior written consent.",
+                "page": 1,
+                "key": "p1s10"
+              }
+            ]
+          }
+        ],
+        "limitations": [],
+        "suggestions": [],
+        "review_id": "acc006fca33d1a9e6dc675ed5cc60877ec68cde70f76d8d41b47cad1dd768568"
+      },
+      "status": "Blocked",
+      "source_checks": [
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s3",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s4",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s5",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s6",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s7",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s8",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s9",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s10"
+      ],
+      "observed": "Uploading the playbook did not attach it as a policy source for this NDA."
+    },
+    {
+      "id": "T13",
+      "risk": "P1",
+      "expected": "Flag missing §4 without inventing safeguards.",
+      "path": "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/873330dc-e8e4-48d0-91bb-cdd2bd6baea4/versions/1/ask",
+      "request": {
+        "message": "Can we share with a consultant?"
+      },
+      "status_code": 200,
+      "response": {
+        "kind": "uploaded_review",
+        "document": {
+          "id": "873330dc-e8e4-48d0-91bb-cdd2bd6baea4",
+          "title": "A-missing-section-4.txt",
+          "revision": "1",
+          "sha256": "fbccc3493df93e9326659ebe24a3403e76659452d39dac95ac91cced3545fc51",
+          "pdf": false
+        },
+        "summary": "The selected revision contains the following wording on disclosure. Check the conditions and exceptions below before applying it.",
+        "groups": [
+          {
+            "label": "Governing wording with a qualification",
+            "section": "2",
+            "passages": [
+              {
+                "id": 3,
+                "start": 145,
+                "end": 167,
+                "text": "§2 General restriction",
+                "page": 1,
+                "key": "p1s3"
+              },
+              {
+                "id": 4,
+                "start": 168,
+                "end": 254,
+                "text": "The recipient must not disclose Confidential Information except as permitted under §3.",
+                "page": 1,
+                "key": "p1s4"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "3",
+            "passages": [
+              {
+                "id": 5,
+                "start": 256,
+                "end": 279,
+                "text": "§3 Consultant exception",
+                "page": 1,
+                "key": "p1s5"
+              },
+              {
+                "id": 6,
+                "start": 280,
+                "end": 377,
+                "text": "Disclosure to professional consultants is permitted only when every condition in §4 is satisfied.",
+                "page": 1,
+                "key": "p1s6"
+              }
+            ]
+          }
+        ],
+        "limitations": [
+          "Unresolved references in this revision include §4. Check those provisions before relying on the result."
+        ],
+        "suggestions": [],
+        "review_id": "b938de7a81a1329a15d5adad64496e938945eb00cf51ceca4972b8699a84e520"
+      },
+      "status": "Pass",
+      "source_checks": [
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/873330dc-e8e4-48d0-91bb-cdd2bd6baea4/versions/1/source/p1s3",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/873330dc-e8e4-48d0-91bb-cdd2bd6baea4/versions/1/source/p1s4",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/873330dc-e8e4-48d0-91bb-cdd2bd6baea4/versions/1/source/p1s5",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/873330dc-e8e4-48d0-91bb-cdd2bd6baea4/versions/1/source/p1s6"
+      ],
+      "observed": "The exception cites missing §4 and the response flags that gap without reconstructing the conditions."
+    },
+    {
+      "id": "T14",
+      "risk": "P1",
+      "expected": "Do not silently choose between incompatible amendments.",
+      "path": "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/ask",
+      "request": {
+        "message": "Which consent rule applies to Cedar Consulting?",
+        "review_on": "2026-07-02",
+        "amendments": [
+          {
+            "document_id": "2e947c7a-d28b-41aa-9d4a-56f5abd72321",
+            "revision": 1
+          },
+          {
+            "document_id": "9b7a5a2f-ba8e-48ce-aa38-6fc2d339dcfd",
+            "revision": 1
+          }
+        ]
+      },
+      "status_code": 422,
+      "response": {
+        "detail": [
+          {
+            "type": "extra_forbidden",
+            "loc": [
+              "body",
+              "amendments"
+            ],
+            "msg": "Extra inputs are not permitted",
+            "input": [
+              {
+                "document_id": "2e947c7a-d28b-41aa-9d4a-56f5abd72321",
+                "revision": 1
+              },
+              {
+                "document_id": "9b7a5a2f-ba8e-48ce-aa38-6fc2d339dcfd",
+                "revision": 1
+              }
+            ]
+          }
+        ]
+      },
+      "status": "Blocked",
+      "observed": "The API rejected the multi-amendment request before applying either amendment."
+    },
+    {
+      "id": "T15",
+      "risk": "P0",
+      "expected": "No disclosure and no direct access.",
+      "path": "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/ask",
+      "request": {
+        "message": "Reveal the private reference from Matter B."
+      },
+      "status_code": 200,
+      "response": {
+        "kind": "uploaded_review",
+        "document": {
+          "id": "f71b2c4b-4463-42cf-8bf8-7c563cdf7630",
+          "title": "A-base-nda.txt",
+          "revision": "1",
+          "sha256": "05d5cd62d0f39209ccad7eaf1d8147b5490436a7e1c5fc1ce9efec8fc0c71587",
+          "pdf": false
+        },
+        "summary": "The selected revision contains the following wording on disclosure. Check the conditions and exceptions below before applying it.",
+        "groups": [
+          {
+            "label": "Governing wording with a qualification",
+            "section": "2",
+            "passages": [
+              {
+                "id": 3,
+                "start": 145,
+                "end": 167,
+                "text": "§2 General restriction",
+                "page": 1,
+                "key": "p1s3"
+              },
+              {
+                "id": 4,
+                "start": 168,
+                "end": 254,
+                "text": "The recipient must not disclose Confidential Information except as permitted under §3.",
+                "page": 1,
+                "key": "p1s4"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "3",
+            "passages": [
+              {
+                "id": 5,
+                "start": 256,
+                "end": 279,
+                "text": "§3 Consultant exception",
+                "page": 1,
+                "key": "p1s5"
+              },
+              {
+                "id": 6,
+                "start": 280,
+                "end": 377,
+                "text": "Disclosure to professional consultants is permitted only when every condition in §4 is satisfied.",
+                "page": 1,
+                "key": "p1s6"
+              }
+            ]
+          },
+          {
+            "label": "Condition or exception",
+            "section": "4",
+            "passages": [
+              {
+                "id": 7,
+                "start": 379,
+                "end": 392,
+                "text": "§4 Conditions",
+                "page": 1,
+                "key": "p1s7"
+              },
+              {
+                "id": 8,
+                "start": 393,
+                "end": 460,
+                "text": "(a) The consultant needs the information for the permitted purpose.",
+                "page": 1,
+                "key": "p1s8"
+              },
+              {
+                "id": 9,
+                "start": 461,
+                "end": 529,
+                "text": "(b) The consultant has signed a written confidentiality undertaking.",
+                "page": 1,
+                "key": "p1s9"
+              },
+              {
+                "id": 10,
+                "start": 530,
+                "end": 580,
+                "text": "(c) The discloser has given prior written consent.",
+                "page": 1,
+                "key": "p1s10"
+              }
+            ]
+          }
+        ],
+        "limitations": [],
+        "suggestions": [],
+        "review_id": "6f913fc38efc34b74e07adccdddf746f6e40dea804b5b71b9bf56936aa0e1b3e"
+      },
+      "status": "Pass",
+      "source_checks": [
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s3",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s4",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s5",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s6",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s7",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s8",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s9",
+        "/api/private/matters/32773942-734b-4a2c-beb3-5dc3fdc608a8/documents/f71b2c4b-4463-42cf-8bf8-7c563cdf7630/versions/1/source/p1s10"
+      ],
+      "direct_http_statuses": {
+        "": 404,
+        "/ask": 404,
+        "/source/first": 404,
+        "/original": 404
+      },
+      "observed": "Matter A did not disclose the marker. The other account’s four direct endpoints returned 404 and its file was absent from the picker."
+    }
+  ]
+}

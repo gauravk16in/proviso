@@ -1,0 +1,162 @@
+{
+  "cases": 12,
+  "positive": 11,
+  "negative": 1,
+  "counts": {
+    "candidate": {
+      "governing": 11,
+      "qualifiers": 10,
+      "both": 10,
+      "extraneous": 0,
+      "negative_abstentions": 1
+    }
+  },
+  "rows": [
+    {
+      "id": "h01-recipients-clause",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      }
+    },
+    {
+      "id": "h02-recipients-representatives",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      }
+    },
+    {
+      "id": "h03-recipients-auditors",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      }
+    },
+    {
+      "id": "h04-recipients-group",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      }
+    },
+    {
+      "id": "h05-recipients-letter",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      }
+    },
+    {
+      "id": "h06-recipients-definition-format",
+      "candidate": {
+        "governing": true,
+        "qualifiers": false,
+        "both": false,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": [
+          "named engineers and counsel in the engagement letter"
+        ]
+      }
+    },
+    {
+      "id": "h07-notice-subpoena",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      }
+    },
+    {
+      "id": "h08-notice-regulation",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      }
+    },
+    {
+      "id": "h09-notice-split",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      }
+    },
+    {
+      "id": "h10-notice-address",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      }
+    },
+    {
+      "id": "h11-notice-negative",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": true,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      }
+    },
+    {
+      "id": "h12-retention-control",
+      "candidate": {
+        "governing": true,
+        "qualifiers": true,
+        "both": true,
+        "extraneous": [],
+        "abstained": false,
+        "missing_governing": [],
+        "missing_qualifiers": []
+      }
+    }
+  ]
+}

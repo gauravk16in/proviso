@@ -1,0 +1,121 @@
+{
+  "questions": 1258,
+  "evidence": 757,
+  "multi": 424,
+  "documents": 74,
+  "pool_oracle": 0.965372397307668,
+  "all_oracle": 0.9882918160659244,
+  "missing": 290,
+  "edge_recoverable": 104,
+  "window_recoverable": 173,
+  "reachable_in_pool": 75,
+  "control": "adjacent",
+  "methods": {
+    "own": {
+      "recall": 0.9007501415361387,
+      "all_gold": 0.7846763540290621,
+      "multi": 0.8369524932614555,
+      "improved": 28,
+      "worsened": 53,
+      "delta_ci": [
+        -0.02397320644280619,
+        -0.0017345576856
+      ]
+    },
+    "adjacent": {
+      "recall": 0.9135832756704618,
+      "all_gold": 0.8150594451783355,
+      "multi": 0.8575059898173105,
+      "improved": 0,
+      "worsened": 0,
+      "delta_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "window_neighbor": {
+      "recall": 0.9169901029544357,
+      "all_gold": 0.8229854689564069,
+      "multi": 0.8659469526804433,
+      "improved": 24,
+      "worsened": 12,
+      "delta_ci": [
+        -0.0015385287694265359,
+        0.008388280040637998
+      ]
+    },
+    "bundle": {
+      "recall": 0.9127728502233126,
+      "all_gold": 0.8044914134742405,
+      "multi": 0.8584175651392633,
+      "improved": 37,
+      "worsened": 36,
+      "delta_ci": [
+        -0.011511040353431812,
+        0.010001113051322638
+      ]
+    },
+    "window_bundle": {
+      "recall": 0.921303809943176,
+      "all_gold": 0.8295904887714664,
+      "multi": 0.8712900569032646,
+      "improved": 22,
+      "worsened": 6,
+      "delta_ci": [
+        0.0020065564892447975,
+        0.014303972341635766
+      ]
+    },
+    "typed": {
+      "recall": 0.9089073410077374,
+      "all_gold": 0.7992073976221928,
+      "multi": 0.8467991913746631,
+      "improved": 31,
+      "worsened": 44,
+      "delta_ci": [
+        -0.015876792944357402,
+        0.007356630141645998
+      ]
+    },
+    "combined": {
+      "recall": 0.9173607179551696,
+      "all_gold": 0.8177014531043593,
+      "multi": 0.861891659179395,
+      "improved": 17,
+      "worsened": 12,
+      "delta_ci": [
+        -0.0016181138063931075,
+        0.009961986749075327
+      ]
+    },
+    "combined_bundle": {
+      "recall": 0.9184122790463609,
+      "all_gold": 0.8243064729194187,
+      "multi": 0.8661275831087151,
+      "improved": 27,
+      "worsened": 17,
+      "delta_ci": [
+        -0.002528211265887176,
+        0.012990310089318642
+      ]
+    }
+  },
+  "edges": {
+    "HAS_LIST_ITEM": 420,
+    "INTRODUCES_ITEM": 690,
+    "LIST_INTRO": 690,
+    "PART_OF": 569,
+    "CONTINUES_FRAGMENT": 135,
+    "CONTINUED_FROM": 135,
+    "HAS_SUBCLAUSE": 149,
+    "HAS_OVERRIDE": 3,
+    "REFERENCES": 130,
+    "OVERRIDES_REFERENCE": 3,
+    "SUBJECT_TO": 12,
+    "USES_DEFINITION": 770,
+    "HAS_CONDITION": 38,
+    "EXCEPTION_REF": 5,
+    "HAS_EXCEPTION": 26
+  },
+  "sparse_only": true
+}

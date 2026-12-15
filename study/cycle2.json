@@ -1,0 +1,34 @@
+{
+  "split": "train",
+  "questions": 1360,
+  "evidence_questions": 807,
+  "multi_questions": 393,
+  "summary": {
+    "vector": {
+      "recall": 0.5487225771612388,
+      "all_gold": 0.4138785625774473,
+      "multi": 0.37104101722422334,
+      "mean_ms": 0.028600118382352942,
+      "changed": 0,
+      "improved": 0,
+      "worsened": 0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "parent": {
+      "recall": 0.5530596279666912,
+      "all_gold": 0.42379182156133827,
+      "multi": 0.38503592816569915,
+      "mean_ms": 0.030424680882352943,
+      "changed": 60,
+      "improved": 13,
+      "worsened": 3,
+      "ci95": [
+        -0.0027742274277669766,
+        0.010347899979663715
+      ]
+    }
+  }
+}

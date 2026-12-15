@@ -1,0 +1,21 @@
+{
+  "name": "proviso-ask-publisher-mount",
+  "version": "1.7.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild ../proviso_app/static/ask.ts --bundle --tsconfig=tsconfig.json --minify --legal-comments=linked --jsx=automatic --platform=browser --format=iife --outfile=../proviso_app/static/ask.js && tailwindcss -i ./publisher-theme.css -o ../proviso_app/static/ask-publisher.css --minify"
+  },
+  "dependencies": {
+    "clsx": "2.1.1",
+    "lucide-react": "0.468.0",
+    "motion": "12.23.26",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "tailwind-merge": "3.4.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.1.18",
+    "esbuild": "0.25.12",
+    "tailwindcss": "4.1.18"
+  }
+}

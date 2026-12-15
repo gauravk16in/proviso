@@ -1,0 +1,21 @@
+Fictional NDA between Larkspur Labs (Discloser) and Northwind Studio (Recipient).
+
+§1 Definition
+Confidential Information includes source code.
+
+§2 General restriction
+The recipient must not disclose Confidential Information except as permitted under §3.
+
+§3 Consultant exception
+Disclosure to professional consultants is permitted only when every condition in §4 is satisfied.
+
+§4 Conditions
+(a) The consultant needs the information for the permitted purpose.
+(b) The consultant has signed a written confidentiality undertaking.
+(c) The discloser has given prior written consent.
+
+§5 Survival
+The confidentiality obligations survive termination for two years.
+
+§6 Payment
+This agreement contains no payment obligations.

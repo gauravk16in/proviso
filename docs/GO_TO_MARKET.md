@@ -1,0 +1,11 @@
+# Go-to-market
+
+**First buyer:** A lean commercial legal team that handles recurring third-party NDAs for sales or procurement. A contract manager champions the pilot; the Head of Legal owns the budget. Sell at the point where a deal is waiting on first-pass review. Proviso supplies a checkable evidence packet alongside the team's contract system, not a replacement for it. [Intercom's Ironclad case study](https://ironcladapp.com/resources/customer-stories/intercom) illustrates an existing need to streamline routine NDA workflows. It is not evidence of demand for Proviso.
+
+**First use:** Review disclosure, permitted use and return-of-information obligations. The reviewer opens the underlying passages, then confirms, corrects or escalates in their existing process. No automatic approvals or signing.
+
+**First 30 days:** Interview ten reviewers and recruit two design partners. Compare current process versus Proviso on about 30 approved public, synthetic or de-identified documents per partner, with order counterbalanced. Measure active reviewer time, sufficient evidence, missed material conditions and inappropriate escalations. The proposed pilot target is at least 25% lower median active review time without more missed material conditions on the pilot set. Also compare the same UI with and without the relationship path. These targets are not outcomes or evidence of broad safety.
+
+**Business model to test:** USD 1,000–2,000 for a fixed-scope pilot, then USD 300–500/month per team with an included volume. Price against reviewer time saved, not model tokens. No revenue, signed pilots or validated willingness to pay are claimed. Add workflow integrations and enterprise controls only if the pilot supports them. Agree on access, retention and isolation before accepting private documents.
+
+**Why graph:** Give the reviewer one place to see the cited provision and language that qualifies it, then measure active review time and missed material conditions against the same interface with text-only ranking. The grouped holdout shows a small retrieval gain. The development audit includes a missed confidentiality qualification in the graph arm, making missed conditions a pilot metric. [Technical review](PRODUCT_REVIEW.md)

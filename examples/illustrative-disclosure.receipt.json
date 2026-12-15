@@ -1,0 +1,142 @@
+{
+  "schema": "proviso.decision-receipt.v1",
+  "software_release": "1.1.0",
+  "document": {
+    "id": "demo:consultant-nda",
+    "title": "Consultant disclosure NDA (illustrative)",
+    "sha256": "8e680ac0361e5152442807d84c412d70d27623f97f469359e79fd7ae8636074e"
+  },
+  "action": "Disclose confidential information to a professional external consultant",
+  "assumptions": [
+    {
+      "text": "The illustrative NDA is in effect. The recipient is a professional external consultant and the disclosure is solely to evaluate the proposed transaction.",
+      "citations": [
+        "s6"
+      ]
+    }
+  ],
+  "facts": {
+    "need_to_know": "true",
+    "undertaking_signed": "true",
+    "includes_source_code": "true",
+    "prior_written_consent": "unknown"
+  },
+  "result": {
+    "status": "unknown",
+    "consequence": "More facts are needed to determine whether the cited conditions are satisfied.",
+    "anchor": "s4",
+    "findings": [
+      {
+        "label": "Legitimate need to know",
+        "state": "met",
+        "detail": "Legitimate need to know confirmed.",
+        "citations": [
+          "s8"
+        ]
+      },
+      {
+        "label": "Written confidentiality undertaking",
+        "state": "met",
+        "detail": "Written confidentiality undertaking confirmed.",
+        "citations": [
+          "s9"
+        ]
+      },
+      {
+        "label": "Prior written consent",
+        "state": "unknown",
+        "detail": "Confirm prior written consent from the discloser before sharing source code.",
+        "citations": [
+          "s11",
+          "s11q1"
+        ]
+      }
+    ],
+    "exact_evidence": {
+      "s4": {
+        "key": "s4",
+        "span_id": 4,
+        "role": "Permission",
+        "text": "2.2 The Recipient may disclose Confidential Information to professional consultants, subject to Section 4.",
+        "start": 270,
+        "end": 376
+      },
+      "s6": {
+        "key": "s6",
+        "span_id": 6,
+        "role": "Obligation",
+        "text": "The Recipient shall use Confidential Information solely to evaluate the proposed transaction.",
+        "start": 394,
+        "end": 487
+      },
+      "s7": {
+        "key": "s7",
+        "span_id": 7,
+        "role": "Clause",
+        "text": "4. Safeguards",
+        "start": 488,
+        "end": 501
+      },
+      "s8": {
+        "key": "s8",
+        "span_id": 8,
+        "role": "Obligation",
+        "text": "4.1 Each consultant must have a legitimate need to know the information for the proposed transaction.",
+        "start": 502,
+        "end": 603
+      },
+      "s9": {
+        "key": "s9",
+        "span_id": 9,
+        "role": "Obligation",
+        "text": "4.2 Before any disclosure, the Recipient must obtain a written confidentiality undertaking from the consultant, subject to Section 5.",
+        "start": 604,
+        "end": 737
+      },
+      "s11": {
+        "key": "s11",
+        "span_id": 11,
+        "role": "Prohibition",
+        "text": "5.1 Notwithstanding Section 2.2, the Recipient shall not disclose source code to any consultant unless the Discloser gives prior written consent.",
+        "start": 761,
+        "end": 906
+      },
+      "s11q1": {
+        "key": "s11q1",
+        "span_id": 11,
+        "role": "Exception",
+        "text": "unless the Discloser gives prior written consent.",
+        "start": 857,
+        "end": 906
+      }
+    },
+    "dependencies": [
+      [
+        "s4",
+        "SUBJECT_TO",
+        "s7"
+      ],
+      [
+        "s7",
+        "HAS_SUBCLAUSE",
+        "s8"
+      ],
+      [
+        "s7",
+        "HAS_SUBCLAUSE",
+        "s9"
+      ],
+      [
+        "s4",
+        "HAS_OVERRIDE",
+        "s11"
+      ],
+      [
+        "s11",
+        "HAS_EXCEPTION",
+        "s11q1"
+      ]
+    ]
+  },
+  "receipt_id": "83f77eb5b3066fb4705ea90ff318e6c9f2b1ba6f74b2131a13b3b000c309e047"
+}

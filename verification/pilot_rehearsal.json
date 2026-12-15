@@ -1,0 +1,22 @@
+[
+  {
+    "width": 1440,
+    "browser_workflow_seconds": 7.13,
+    "uploads": 2,
+    "corrections": 1,
+    "exports": 1,
+    "isolation_checks": 2,
+    "dependent_review_removed": true,
+    "human_participants": 0
+  },
+  {
+    "width": 390,
+    "browser_workflow_seconds": 6.77,
+    "uploads": 2,
+    "corrections": 1,
+    "exports": 1,
+    "isolation_checks": 2,
+    "dependent_review_removed": true,
+    "human_participants": 0
+  }
+]

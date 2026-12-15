@@ -1,0 +1,77 @@
+{
+  "questions": 1258,
+  "evidence": 757,
+  "multi": 424,
+  "documents": 74,
+  "pool_oracle": 0.965372397307668,
+  "all_oracle": 0.9882918160659244,
+  "missing": 290,
+  "edge_recoverable": 104,
+  "window_recoverable": 173,
+  "reachable_in_pool": 75,
+  "control": "own",
+  "methods": {
+    "bm25": {
+      "recall": 0.5486375836111635,
+      "all_gold": 0.37912813738441214,
+      "multi": 0.4252798367774783,
+      "improved": 7,
+      "worsened": 414,
+      "delta_ci": [
+        -0.3849271104996213,
+        -0.31842560342794246
+      ]
+    },
+    "own": {
+      "recall": 0.9007501415361387,
+      "all_gold": 0.7846763540290621,
+      "multi": 0.8369524932614555,
+      "improved": 0,
+      "worsened": 0,
+      "delta_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "adjacent": {
+      "recall": 0.9135832756704618,
+      "all_gold": 0.8150594451783355,
+      "multi": 0.8575059898173105,
+      "improved": 53,
+      "worsened": 28,
+      "delta_ci": [
+        0.001734557685599995,
+        0.02397320644280618
+      ]
+    },
+    "bundle": {
+      "recall": 0.9127728502233126,
+      "all_gold": 0.8044914134742405,
+      "multi": 0.8584175651392633,
+      "improved": 30,
+      "worsened": 5,
+      "delta_ci": [
+        0.005551217648757628,
+        0.019787690168726342
+      ]
+    }
+  },
+  "edges": {
+    "HAS_LIST_ITEM": 420,
+    "INTRODUCES_ITEM": 690,
+    "LIST_INTRO": 690,
+    "PART_OF": 569,
+    "CONTINUES_FRAGMENT": 135,
+    "CONTINUED_FROM": 135,
+    "HAS_SUBCLAUSE": 149,
+    "HAS_OVERRIDE": 3,
+    "REFERENCES": 130,
+    "OVERRIDES_REFERENCE": 3,
+    "SUBJECT_TO": 12,
+    "USES_DEFINITION": 770,
+    "HAS_CONDITION": 38,
+    "EXCEPTION_REF": 5,
+    "HAS_EXCEPTION": 26
+  },
+  "sparse_only": true
+}

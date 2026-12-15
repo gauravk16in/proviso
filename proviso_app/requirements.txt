@@ -1,0 +1,5 @@
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+pypdf>=5,<7
+# The existing Proviso venv already supplies selfgraph, sentence-transformers,
+# google-genai and pydantic. Keep its tested versions intact.

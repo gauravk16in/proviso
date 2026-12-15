@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fcfcfb">
+  <title>Proviso Ask</title>
+  <link rel="stylesheet" href="/static/ask-publisher.css">
+  <link rel="stylesheet" href="/static/ask.css">
+  <script src="/static/ask.js" defer></script>
+</head>
+<body>
+  <header class="ask-top">
+    <div class="ask-top-inner">
+      <a class="ask-brand" href="/" aria-label="Proviso Ask home">proviso<span>.</span></a>
+      <nav class="chat-only ask-chat-nav" aria-label="Conversation">
+        <button type="button" class="ask-light" id="chat-library" disabled>Documents</button>
+        <button type="button" class="ask-light" id="chat-new" disabled>New chat</button>
+      </nav>
+      <nav class="ask-legacy-nav" aria-label="Matter workspace">
+        <label class="visually-hidden" for="ask-matter">Matter</label>
+        <select id="ask-matter" disabled>
+          <option value="atlas">Project Atlas</option>
+          <option value="consultant">Consultant NDA</option>
+        </select>
+        <details class="ask-workspace" id="ask-workspace">
+          <summary aria-label="Workspace menu" title="Workspace menu"><span aria-hidden="true">···</span></summary>
+          <div class="ask-menu">
+            <a class="ask-menu-action" href="/?view=contracts">Private matters</a>
+            <button type="button" id="ask-new" class="ask-menu-action" disabled>＋ New thread</button>
+            <a id="ask-legacy-review" class="ask-menu-action" href="/?view=review" target="_blank" rel="noopener">Review workspace <span aria-hidden="true">↗</span></a>
+            <details class="ask-context" id="ask-context">
+              <summary>Selected documents</summary>
+              <ul id="ask-documents"></ul>
+              <div id="ask-schedule-select">
+                <label for="ask-deletion-doc">Deletion schedule for the next check</label>
+                <select id="ask-deletion-doc"></select>
+              </div>
+              <button type="button" id="ask-unknown" class="ask-text-button">Start from unknown facts</button>
+              <button type="button" id="ask-prepare" class="ask-light" hidden>Prepare selected sources</button>
+              <p id="ask-context-status" role="status"></p>
+            </details>
+            <section id="ask-amendment-panel" class="ask-context" aria-label="Amendment review" hidden>
+              <form id="ask-amendment-form">
+                <label for="ask-amendment">Amendment revision</label>
+                <select id="ask-amendment" required></select>
+                <label for="ask-review-date">Review date (optional)</label>
+                <input id="ask-review-date" type="date">
+                <button class="ask-light" type="submit">Start comparison</button>
+                <button id="ask-clear-amendment" class="ask-text-button" type="button" hidden>Review NDA alone</button>
+                <a class="ask-light" id="ask-amendment-upload" hidden>Open Private matters</a>
+                <p id="ask-amendment-status" class="ask-card-meta" role="status"></p>
+              </form>
+            </section>
+            <div class="ask-recent">
+              <h2>Threads</h2>
+              <div id="ask-threads"></div>
+            </div>
+            <span class="ask-local" id="ask-graph-mode">Local workspace</span>
+          </div>
+        </details>
+      </nav>
+    </div>
+  </header>
+  <main class="ask-column ask-main" aria-labelledby="ask-title">
+    <header class="ask-intro-block">
+      <p id="ask-matter-caption" class="ask-kicker">Project Atlas · Illustrative matter</p>
+      <h1 id="ask-title">Answers you can check.</h1>
+      <p id="ask-intro">Check a decision against the selected contracts. Open any citation to see the exact wording.</p>
+    </header>
+    <form id="chat-login" class="chat-only ask-chat-login" hidden>
+      <label for="chat-username">Username</label>
+      <input id="chat-username" name="username" autocomplete="username" required minlength="3" maxlength="40">
+      <label for="chat-password">Password</label>
+      <input id="chat-password" type="password" name="password" autocomplete="current-password" required maxlength="256">
+      <button class="ask-primary" type="submit">Sign in</button>
+      <p class="ask-error" id="chat-login-error" role="status"></p>
+    </form>
+    <div id="ask-starts" class="ask-starts" aria-label="Starter questions"></div>
+    <div id="ask-log" class="ask-log" role="log" aria-label="Conversation" aria-live="polite"></div>
+    <div id="ask-composer" class="ask-publisher-controls" aria-label="Matter and question tools">
+      <section id="ask-palette" class="ask-palette" aria-labelledby="ask-palette-title" hidden>
+        <h2 id="ask-palette-title"></h2>
+        <ul id="ask-palette-options"></ul>
+        <p id="ask-palette-empty" hidden>No matching options.</p>
+      </section>
+      <div class="ask-prompt-tools">
+        <input type="file" id="chat-file" accept=".pdf,.txt,.md" hidden>
+        <button type="button" id="chat-attach" class="chat-only ask-tool-chip" disabled>＋ Attach document</button>
+        <button type="button" id="ask-source-options" class="ask-scope-chip" aria-label="Sources" aria-controls="ask-palette" aria-expanded="false" disabled><span class="ask-doc-icon" aria-hidden="true"></span><span id="ask-composer-matter"></span><span id="ask-scope-count" class="ask-scope-count" aria-hidden="true"></span></button>
+        <button type="button" id="ask-command-options" class="ask-tool-chip" aria-label="Actions" title="Supported questions" aria-controls="ask-palette" aria-expanded="false" disabled>/ Actions</button>
+        <button type="button" id="chat-what-if" class="chat-only ask-tool-chip" hidden>What if…</button>
+        <button type="button" id="ask-amendment-options" class="ask-tool-chip" aria-controls="ask-amendment-panel" hidden>Compare amendment</button>
+      </div>
+      <p id="chat-status" class="chat-only ask-card-meta" role="status"></p>
+      <span id="ask-thread-case" class="ask-note"></span>
+    </div>
+  </main>
+  <dialog id="chat-documents" class="ask-reader" aria-labelledby="chat-documents-title">
+    <header class="ask-reader-head">
+      <button type="button" id="chat-documents-close" class="ask-light">← Back to conversation</button>
+      <h2 id="chat-documents-title">Documents</h2>
+    </header>
+    <div class="ask-source-body ask-chat-document-list">
+      <div class="ask-card-tools">
+        <button type="button" id="chat-drawer-attach" class="ask-light">Attach document</button>
+        <button type="button" id="chat-revise" class="ask-light" hidden>Upload new revision</button>
+        <a id="chat-original" class="ask-light" hidden>Download original</a>
+      </div>
+      <p id="chat-drawer-status" class="ask-card-meta" role="status"></p>
+      <div id="chat-version-slot"></div>
+      <div id="chat-amendment-slot"></div>
+      <section id="chat-policy-panel" hidden aria-labelledby="chat-policy-title">
+        <h3 id="chat-policy-title">Team policy</h3>
+        <div class="ask-card-tools">
+          <button type="button" id="chat-policy-file" class="ask-light">Attach team policy</button>
+          <button type="button" id="chat-policy-clear" class="ask-text-button" hidden>Remove from chat</button>
+        </div>
+        <p class="ask-card-meta" id="chat-policy-status"></p>
+      </section>
+      <section id="chat-saved-panel" hidden aria-labelledby="chat-saved-title">
+        <h3 id="chat-saved-title">Saved reviews</h3>
+        <div id="chat-saved-reviews" class="ask-recent"></div>
+      </section>
+      <button type="button" id="chat-logout" class="ask-light" hidden>Sign out</button>
+    </div>
+  </dialog>
+  <dialog id="ask-reader" class="ask-reader" aria-labelledby="ask-source-title">
+    <header class="ask-reader-head">
+      <button type="button" id="ask-reader-close" class="ask-light"><span aria-hidden="true">←</span> Back to conversation</button>
+      <div class="ask-kicker">Contract source</div>
+      <h2 id="ask-source-title"></h2>
+      <div id="ask-source-meta"></div>
+    </header>
+    <div id="ask-source-body" class="ask-source-body"></div>
+  </dialog>
+</body>
+</html>
