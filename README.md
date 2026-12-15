@@ -1,154 +1,164 @@
-# Proviso Decision Desk
+# Proviso
 
-## Chat release candidate
+**Proviso helps reviewers check a planned action against a nondisclosure agreement (NDA), one cited clause at a time.**
 
-[Proviso Chat 1.15](docs/CHAT_RELEASE.md) puts attachments, version selection, amendments,
-policy, evidence and reviews in one conversation. The guide lists supported workflows,
-staging configuration, live-release blockers, and the test register.
+[Quickstart](#quickstart) · [Walkthrough](#review-a-disclosure) · [Architecture](#architecture) · [Test results](#test-results) · [Retrieval study](#does-the-graph-help) · [1.15 release notes](docs/CHAT_RELEASE.md)
 
-## Supervised pilot
+A team wants to share source code with a consultant. A search for *consultant* finds §3 of the sample NDA, which permits disclosure. The requirement for **prior written consent** is one section away, in §4(c).
 
-For the signed-in local workspace, provision named accounts and start with
-`python -m proviso_app --pilot`. The [pilot guide](docs/PILOT.md) includes exact
-commands, the reviewer walkthrough, and document-deletion behavior. See the
-[pilot retrieval results](evaluation/README.md) and [public release preparation](docs/PUBLIC_RELEASE.md).
+Proviso follows those references in chat. Open a citation to verify the wording, compare the agreement with team policy, then export your decision with the original evidence.
 
-## Ask fixture checks
+![The sample NDA restricts disclosure in §2. Section 3 permits professional consultants only when all of §4 holds — need for the permitted purpose, a signed confidentiality undertaking and prior written consent.](docs/images/clause-map.png)
 
-See [the Ask test register](verification/ask-qa/Proviso-Ask-QA-1.13.md) for the
-four fictional documents, T01–T15 findings, and replay steps. These checks cover
-the local pilot build and the illustrative Ask interface.
+**Proviso Chat 1.15 is a staging candidate.** The local preview retrieves and quotes evidence without an API key. A reviewer still needs to establish the facts and decide whether the conditions are met.
 
-## Review findings and export a report
+## Quickstart
 
-Run an uploaded NDA or amendment question, then choose **Review findings** below
-the answer. Select the summary or a finding, enter a confirmation, correction,
-or rejection, and optionally select the result citations for that decision.
-Proviso keeps the original finding and records each saved decision with its
-time and revision. Return to it from **Saved reviews** in the same private matter.
+Use Python 3.11 or 3.12. The repository includes the compiled interface. The local demo runs without Node.js, Docker, HydraDB or a model service.
 
-Choose **Export report** under the answer to download a printable HTML file.
-It includes the question, document revisions, original findings, current and
-earlier decisions, and exact source excerpts. The excerpts are readable offline.
-**Open exact source in Proviso** opens the cited revision and passage while the
-local app is running and the browser profile has access to that matter. The
-report contains the quoted contract text and reviewer notes.
-
-Run `make smoke-review-reports` to exercise review, reopen, export, and source
-navigation in Chromium.
-
-## Compare an NDA with an amendment
-
-Upload the NDA and amendment as separate documents in the same **Private matters**
-workspace. Open the NDA revision and select **Ask about this revision**. Choose
-**Compare amendment**, select the amendment revision, and optionally enter a review
-date. Then ask your question in the existing composer.
-
-The review links explicit replacements, additions, and deletions to numbered
-sections of the selected NDA. It cites the old and new wording and any effective-date
-passage used to assess timing. Ask flags missing or duplicate targets, ambiguous
-changes, and effective dates contingent on conditions such as signature.
-
-A comparison uses one NDA revision and one amendment revision. Choosing a different
-pair or date starts a new thread. Follow a citation to open the exact extracted
-passage from its document and PDF page. The comparison uses the text on this
-machine and leaves applicability open when the evidence is incomplete.
-
-Run `make smoke-amendment-ask` for the desktop and mobile comparison walkthrough.
-
-## Ask about an uploaded NDA
-
-Launch `python -m proviso_app --demo`, then open **Workspace menu → Private matters**.
-Create a matter and upload a text-based PDF, UTF-8 TXT, or Markdown document.
-Open a passage to highlight its exact wording. PDF passages show their original page
-number. The browser address can reopen the cited revision and passage after a reload.
-Choose **New revision** under **Save as** to attach updated bytes to an existing document.
-Use **Download original** to retrieve the file for the revision on screen.
-
-Select **Ask about this revision** to open that file in the existing Proviso chat.
-You can also choose a private revision in Ask’s matter selector. Ask retrieves
-governing wording and related conditions, exceptions and definitions from the
-selected revision. Numbered citations reopen the exact extracted passage and
-identify the version and PDF page. Try asking when an NDA permits disclosure,
-which information is excluded, whether confidentiality survives termination,
-what use is permitted, or what must be returned or destroyed. Questions can
-also name a numbered clause.
-
-This is a local, extractive review using text matching and clause relationships.
-It shows passages and flags unresolved references or missing coverage.
-It does not infer whether you meet a condition or determine whether the
-agreement is enforceable. It does not send uploads or questions to a model.
-
-The preview is loopback-only. A persistent cookie in the current browser profile
-controls access. Clearing that cookie removes the browser's access to its matters.
-The originals and extracted text are stored on the machine in
-`workspace/private-matters/matters.sqlite3`. Set `PROVISO_MATTERS_DB` for an isolated run.
-Scanned PDFs need OCR before upload. The bundled illustrative matters are also available in Ask.
-
-Run `make test`, `make smoke-private-matters` and `make smoke-uploaded-ask` to verify the workflow.
-The browser checks use Playwright and Chromium. Set `CHROME_PATH` to use a local Chromium executable.
-
-To replay the public Common Paper PDF check, download the
-[combined cover page and standard terms](https://commonpaper.com/wp-content/uploads/2021/12/Mutual-NDA-public-2page.pdf)
-and run `python -m experiments.smoke_uploaded_ask --common-paper-pdf /path/to/file.pdf`.
-The contractor question should return the full Section 2 evidence, with a single
-citation that highlights all cited lines on the same page.
-
-
-Describe a planned disclosure. Read the provision, the language that qualifies it, and its safeguards. Each citation opens the exact wording in the contract pane. **Back to review** returns to the citation you opened. The app includes an illustrative NDA and an unsigned public standard. [Common Paper Mutual NDA](https://github.com/CommonPaper/Mutual-NDA/blob/main/Mutual-NDA.md)
-
-## Start with Proviso Ask
-
-Run `python -m proviso_app --demo` and open [Proviso Ask](http://127.0.0.1:8765/). Choose an illustrative matter, use a starter question, and open any numbered citation in the exact source reader. Ask mounts the original DHxWhy cited-chat component. [Publisher provenance](docs/21ST-PUBLISHER.md) The Atlas example starts with stated fictional dates and scope facts. Change them under **Consequences and facts**, or choose **Start from unknown facts** under **Selected documents** in the workspace menu. The full app is available through [Review workspace](http://127.0.0.1:8765/?view=review). [Supported questions, live graph preparation and reproducible checks](docs/ASK.md)
-
-## Try What-if
-
-Start the offline demo below and open [What-if](http://127.0.0.1:8765/?view=what-if). The simulator uses the bundled **illustrative consultant NDA**. Set each circumstance to **True**, **False**, or **Unknown**. Change prior written consent while source code is included to see how §5.1 changes the outcome. Open a citation to highlight the exact contract wording.
-
-**Export receipt** saves the facts, assumptions, source versions and outcome as JSON. **Replay receipt** rechecks the same result against the current release and source, including the exact citations. Try [the bundled example receipt](examples/illustrative-disclosure.receipt.json). [Rule scope, live launch, and verification](docs/WHAT_IF.md)
-
-## Edit the NDA playbook
-
-Under **Team policy** in What-if, choose **Edit playbook** to set a requirement, fallback, or escalation. The contract findings and team guidance appear in separate panels. New receipts pin the saved playbook revision and the earlier contract-only receipts still replay. [Playbook setup and verification](docs/PLAYBOOK.md)
-
-## Review an illustrative matter
-
-Start the offline demo and open [Matter review](http://127.0.0.1:8765/?view=matter). Compare two NDA revisions, keep optional local notes on exact citations, and check whether selected Project Atlas schedules impose incompatible deletion and retention requirements. The fixture matters have reviewed clause mappings and limited, explicit decision rules. [Setup, walkthrough, and verification](docs/MATTER_REVIEW.md)
-
-## Start the offline demo
-
-From the extracted folder, use Python 3.11 or 3.12:
-
-```sh
+```bash
+git clone https://github.com/gauravk16in/proviso.git
+cd proviso
 python3 -m venv .venv
-. .venv/bin/activate
-python -m pip install -r proviso_app/requirements.txt
+source .venv/bin/activate
+python -m pip install -r requirements-hosted-chat.txt
 python -m proviso_app --demo
 ```
 
-Open http://127.0.0.1:8765 for Ask, or choose **Review workspace** from the workspace menu for Clause Review. Dependency installation needs internet. The Decision Desk demo itself runs on loopback using lexical overlap and an in-memory graph constructed from the selected document. Use the Workbench for review and the Evaluation tab for the grouped holdout.
+Leave the server running and open **[http://127.0.0.1:8765/?view=chat](http://127.0.0.1:8765/?view=chat)**. The `?view=chat` parameter opens the upload workflow. The root URL opens the earlier Ask examples.
 
-## Ninety-second walkthrough
+On Windows PowerShell, create the environment with `py -3.12 -m venv .venv` and activate it with `.\.venv\Scripts\Activate.ps1`.
 
-1. On the illustrative NDA, choose **Inspect action**. Read §2.2, the §5.1 override and the prior written consent wording under **Clauses to review**. Select its citation to highlight the exact words, then **Back to review**. Section 4 contains the need-to-know and written undertaking safeguards.
-2. Open **Follow the evidence** and choose a source in the **qualified by override** path. The illustrative scenario leaves consent unestablished.
-3. Select **Common Paper Mutual NDA v1.0**, enter “Disclose confidential information to employees and contractors” and inspect. Open the representative-disclosure exception. Read its need-to-know criteria and protections for representatives. The standard terms incorporate a cover page. [Version and attribution](https://commonpaper.com/standards/mutual-nda/1.0/)
-4. In offline mode enter “Authorize lunar teleportation.” The app clears prior evidence and reports no matching terms. A live free-form lookup can return similarity-ranked candidates with zero paths. Verify applicability and the facts of the proposed action.
+## Review a disclosure
 
-## Live graph
+1. Choose **Attach document** and select [A-base-nda.txt](verification/ask-qa/fixtures/A-base-nda.txt) from `verification/ask-qa/fixtures/`. The first upload starts a private matter automatically.
+2. Ask **Can we share with a consultant?** Look for the restriction in §2, the exception in §3 and all three conditions in §4. Expand **Clause links** to follow the references.
+3. Open citation **3**. Check the highlighted text against §4(a)–(c), including who must give consent. Press **Esc** to return to the citation.
 
-For a fresh local Docker volume and token in this isolated folder follow the container commands in [Integration](docs/INTEGRATION.md). Install the original project's tested SelfGraph and sentence-transformers versions in an isolated environment, or use its existing environment to launch this extracted copy. The graph client reads .hydradb/auth-token here, and uses Bolt on localhost:7687. Inspecting writes document-specific entities and relations, so use a disposable graph. Check readiness, SDK import and availability of BAAI/bge-small-en-v1.5 weights. Launch with `python -m proviso_app`. A successful inspection should say **Live HydraDB via SelfGraph**. Missing services fail explicitly. Exact historical package and image pins were unavailable. [SelfGraph](https://github.com/hydra-db/selfgraph) · [HydraDB](https://github.com/hydra-db/hydradb)
+![Proviso Chat displaying the three cited provisions alongside revision 1 of the sample NDA, with all three conditions highlighted in the source drawer.](docs/images/chat-evidence.png)
 
-## Verification and evaluation
+### Take the review further
 
-Install optional test dependencies with `python -m pip install pytest httpx playwright`; then `python -m playwright install chromium`, `make test`, and `make smoke-product`. Set CHROME_PATH to a compatible local Chromium executable if needed. The browser walkthrough starts a loopback server and exercises both NDAs, exact source highlights, citation return, abstention and the Evaluation tab.
+| What you want to check | What to do in Chat |
+| --- | --- |
+| Does our team require another approval? | In **Documents**, choose **Attach team policy** and select [C-team-playbook.txt](verification/ask-qa/fixtures/C-team-playbook.txt). Ask *What should I do before sharing source code?* Internal security approval appears under **Team policy**. The NDA still requires the discloser’s consent. |
+| Which draft am I reviewing? | Choose **Upload new revision** and switch versions in **Documents**. Each earlier citation stays tied to its original revision and page. |
+| Did an amendment change the rule? | Choose **Attach amendment**, select one amendment and set a review date. The app compares explicit numbered changes. The [Cedar Consulting example](verification/ask-qa/fixtures/B-amendment.txt) exposes a known gap around §4(c) and Schedule A. |
+| How do I record my judgment? | Choose **Review findings**, select a finding, confirm, correct or reject it, and **Save decision**. Reopen it under **Documents → Saved reviews** to see the original finding and decision history. |
+| What can another reviewer verify? | **Export report** downloads printable HTML with the question, revisions, findings, reviewer notes and quoted passages. Excerpts work offline. Opening a source in Proviso requires access to that revision. |
 
-`make eval` runs the recovered offline official scorer. Supply data/contract-nli/test.json and runs/test_retrieval.json from the same frozen run. Supply the archived answer cache and manifest for paired answer accuracy, cost estimates and generation latency. No historic inputs are bundled. The wrapper uses a temporary staging directory. See [benchmark protocol and historical results](docs/BENCHMARK.md). For the updated architecture place Stanford dev.json in data/contract-nli/, configure the isolated live graph and run `make eval-product` (five dev documents). Use a fresh folder for each run. [Stanford ContractNLI](https://stanfordnlp.github.io/contract-nli/)
+| Cited answer | Reviewer correction | Exported report |
+| :---: | :---: | :---: |
+| [![Chat showing three inline citations on a phone-sized screen](docs/images/chat-mobile.png)](docs/images/chat-mobile.png) | [![A reviewer records why contractual consent and security approval must be checked separately](docs/images/review-mobile.png)](docs/images/review-mobile.png) | [![HTML report including the two document revisions and the saved correction](docs/images/report-mobile.png)](docs/images/report-mobile.png) |
 
-Read [technical review](docs/REVIEW.md), [pilot plan](docs/GO_TO_MARKET.md), and [submission draft](docs/SUBMISSION.md). PROVISO_DECISION_README.md records the incoming upgrade's architecture and original verification. Follow this README for the isolated release.
+*Captured in Chromium at 390 px using the fictional NDA and team policy. Select any image to enlarge it.*
 
-## Measured retrieval
+<details>
+<summary><strong>Supported documents and local storage</strong></summary>
 
-On a grouped ContractNLI training-partition holdout of 106 NDAs and 1,802 queries, evidence recall@5 rose from **93.6852%** with a matched text ranker to **94.3449%** with typed graph features. The paired 95% gain interval was **+0.168 to +1.208 percentage points**. These results measure retrieval. The official-test answer sample is a separate historical study. [Reproduction and scope](docs/HOLDOUT_REVIEW.md)
+Upload a searchable PDF, UTF-8 TXT or Markdown file. Each file can contain up to 120,000 extracted characters and 800 text spans. The upload limit is 5 MiB per file and 100 pages per PDF. Image-only PDFs need OCR first.
 
-The development rule-and-qualification audit scored **8/8** for the matched text ranker and **7/8** with graph features. On the broader development slice, all-gold retrieval moved from **38/61** to **40/61**. Run `make eval-clause-pairs`. [Technical notes and comparable builds](docs/PRODUCT_REVIEW.md)
+Demo access follows the current browser profile. Clearing its session cookie can remove access to saved matters. Originals and extracted text stay in `workspace/private-matters/matters.sqlite3` by default. Set `PROVISO_MATTERS_DB` to choose another path. Exported reports contain the quoted text and reviewer notes.
+
+</details>
+
+## Architecture
+
+![Chat exchanges files and questions with FastAPI, which checks access to SQLite-backed revisions. A shared retrieval step selects evidence for local extraction or a validated hosted draft. Both lead to human review and export.](docs/images/architecture.png)
+
+1. **Scope the request.** FastAPI checks access to the matter and each selected revision. Uploads preserve the original bytes, SHA-256 digest, page text and character offsets. An invalid first upload leaves no empty matter. [Document and access routes](proviso_app/private_matters.py)
+2. **Find the rule and its qualifications.** A clause number or question topic identifies candidate provisions. The retriever follows explicit references, list items, subclauses and definitions for up to three rounds. It flags unresolved references, duplicate numbers and incomplete coverage. [NDA retrieval](proviso_app/nda_ask.py) · [Typed links](experiments/legal_edges_v2.py) · [Amendments](proviso_app/nda_amendment.py)
+3. **Keep the evidence auditable.** The reader checks the cited text against its stored offsets before highlighting it. Saving a correction preserves the original finding and appends a reviewer decision. [Source reader](proviso_app/static/source-passage.js) · [Review and report logic](proviso_app/private_review.py)
+
+### Operating modes
+
+| Mode | Entry point | Processing and access |
+| --- | --- | --- |
+| Local preview | `python -m proviso_app --demo` → [Chat](http://127.0.0.1:8765/?view=chat) | Browser-scoped documents and local quoted evidence. |
+| Supervised pilot | Provision accounts, then run `python -m proviso_app --pilot` | Owners grant and revoke reviewer access. Reviewers can inspect evidence, annotate findings and export reports. [Pilot setup](docs/PILOT.md) |
+| Hosted staging | Configured HTTPS origin at `/` | Named accounts and server-side Gemini drafting when evidence is available. [Configuration and release gates](docs/CHAT_RELEASE.md#signed-in-https-staging) |
+
+In hosted staging, the server sends the question, up to four earlier questions, retrieval limitations and up to 24,000 characters of selected evidence. Gemini has no tools. The server validates the response schema, citation IDs and contract-versus-policy labels. A reviewer must still check whether the cited words support the claim. Hosted tests used a mock provider. Live Gemini quality, deployed access controls and independent legal review remain open. [Draft validation](proviso_app/chat_model.py)
+
+## Test results
+
+**23 automated tests passed** on the 1.15 application. Chromium checks passed at **1440 px and 390 px**. The separate synthetic suite recorded **8 passes and 7 blocked cases** across 15 scenarios.
+
+| Check | Verified behavior |
+| --- | --- |
+| [Application tests](proviso_app/tests/) | Upload rollback, revision boundaries, reviewer access, citation validation, provider timeout, retry and cancellation. |
+| [Chat](experiments/smoke_chat_release.py) and [PDF evidence](experiments/smoke_uploaded_ask.py) | Recovery after an invalid upload, exact multi-line highlights, page-two exceptions and keyboard return. |
+| [Amendments](experiments/smoke_amendment_ask.py) and [reports](experiments/smoke_review_reports.py) | Dated section replacement, ambiguous changes, saved corrections and links from an exported report back to the cited page. |
+| [Account isolation](experiments/smoke_pilot.py) | Reviewer access and revocation, isolation between accounts and deletion of dependent review records. |
+
+### What the synthetic cases reveal
+
+The replay checked **101 citation occurrences** against the stored document identity, revision digest, page, text and offsets. Correctly locating a quote and applying it to a factual scenario are separate checks.
+
+| Cases | Result | Behavior |
+| --- | --- | --- |
+| T01–T02 | Pass | Source code falls within §1. The disclosure answer retrieves the §2 → §3 → §4 chain. |
+| T03–T05 | Blocked | The answer finds §4 but cannot reliably apply the consultant facts supplied in the question. |
+| T06–T07 | Pass | The answer identifies no payment obligation and a two-year survival period. |
+| T08–T10 | Blocked | The date and named-consultant exception to §4(c) remain unresolved. |
+| T11–T13 | Pass | The selected policy has separate citations. A missing §4 is flagged. |
+| T14 | Blocked | The API rejects multiple amendments with HTTP 422. |
+| T15 | Pass | Another account’s document, source, original and question endpoints all return 404. |
+
+The runner exits successfully when it reproduces the expected blocked states. Check the per-case status. [Recorded requests and evidence](verification/chat-release/T01-T15-chat-traces.json) · [Release test register](docs/CHAT_RELEASE.md#test-register)
+
+<details>
+<summary><strong>Reproduce the checks</strong></summary>
+
+Run these commands from the project root with the quickstart environment active. The browser checks start their own local servers. Set `CHROME_PATH` to an existing Chromium executable to skip the browser download.
+
+```bash
+python -m pip install pytest playwright
+python -m playwright install chromium
+python -m pytest -q proviso_app/tests
+python -m experiments.smoke_chat_release
+python -m experiments.verify_ask_fixtures --chat --output /tmp/proviso-chat-cases.json
+make smoke-uploaded-ask smoke-amendment-ask smoke-review-reports smoke-pilot
+```
+
+The last command requires Make. See the [Makefile](Makefile) for equivalent Python commands. The [staging harness](experiments/measure_chat_staging.py) uses a simulated provider to exercise concurrency limits.
+
+</details>
+
+## Does the graph help?
+
+An incomplete exception can change a review. We measured how often the retriever returned **every annotated passage** for a question. Adding typed graph features to the matched text ranker recovered the complete evidence for **14 more questions** overall.
+
+| Grouped ContractNLI holdout | Text ranker | Same ranker + graph |
+| --- | ---: | ---: |
+| All required evidence retrieved | 957 / 1,114 (85.91%) | **971 / 1,114 (87.16%)** |
+| Mean evidence recall at five passages | 93.69% | **94.34%** |
+| Recall on 575 multi-passage questions | 89.16% | **90.09%** |
+
+The study held out 106 NDAs from the ContractNLI **training split**, keeping near-duplicates together in 101 groups. Of 1,802 questions, 1,114 had annotated evidence. Both rankers used the same 20 candidates, five-passage limit and 512-WordPiece budget. The paired 95% interval for the recall gain was **+0.168 to +1.208 percentage points**. [Study design](study2/DESIGN.md) · [Frozen results](study2/final_holdout.json)
+
+In a separate eight-case development audit, the text ranker retrieved both the permission and its qualification in 8/8 cases. The graph ranker did so in 7/8. On NDA 16 it retained the permission and dropped a confidentiality requirement. [Case analysis](docs/PRODUCT_REVIEW.md#matched-development-audit)
+
+These figures measure retrieval in the research pipeline. Uploaded Chat uses local clause links. A separate live replay through SelfGraph and HydraDB reproduced the frozen graph ranker’s selections on all 1,802 questions. Gemini answer accuracy remains unmeasured for this release. [Live replay data](study2/final_holdout-live.json)
+
+<details>
+<summary><strong>Replay the frozen comparison</strong></summary>
+
+Use a separate Python 3.12 environment. This command checks the frozen inputs and uses cached scores and weights. Choose a fresh output name to preserve earlier runs.
+
+```bash
+python3.12 -m venv .venv-study
+source .venv-study/bin/activate
+python -m pip install -r requirements-review.txt
+python -m experiments.final_review holdout readme_replay
+```
+
+Inspect `study2/readme_replay.json` and `study2/readme_replay.rows.gz`. The live graph path has a separate setup. [Holdout protocol](docs/HOLDOUT_REVIEW.md) · [HydraDB and SelfGraph](docs/INTEGRATION.md) · [Historical answer evaluation](docs/BENCHMARK.md)
+
+</details>
+
+## Explore the project
+
+- **Illustrative workflows.** The local [What-if simulator](http://127.0.0.1:8765/?view=what-if) evaluates four facts against a bundled NDA. [Replay a receipt](docs/WHAT_IF.md), [edit a playbook](docs/PLAYBOOK.md) or [compare the Atlas deletion and retention schedules](docs/MATTER_REVIEW.md). These examples rely on reviewed fixture rules.
+- **Development.** Start with the [code map](agent.md#code-map). To rebuild the chat interface after editing TypeScript or CSS, run `npm --prefix frontend ci` followed by `npm --prefix frontend run build`. [Publisher components](docs/21ST-PUBLISHER.md) · [Third-party notices](frontend/THIRD-PARTY-NOTICES.txt)
+- **Research data.** [ContractNLI](https://stanfordnlp.github.io/contract-nli/) by Koreeda and Manning, dataset by Hitachi America, Ltd., distributed under [CC BY 4.0](data/contract-nli/LICENSE). [Dataset terms](data/contract-nli/TERMS) · [Common Paper Mutual NDA](https://commonpaper.com/standards/mutual-nda/1.0/)
